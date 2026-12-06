@@ -6,6 +6,7 @@ import { fer202Subject } from './fer202';
 import { fer202PastSubject } from './fer202-past';
 import { swtSubject } from './swt';
 import { swtPastSubject } from './swt-past';
+import { wduPastSubject } from './wdu-past';
 
 export const BUILT_IN_SUBJECTS: Subject[] = [
   swrSubject,
@@ -15,6 +16,7 @@ export const BUILT_IN_SUBJECTS: Subject[] = [
   swtPastSubject,
   fer202Subject,
   fer202PastSubject,
+  wduPastSubject,
 ];
 
 export {
@@ -24,6 +26,7 @@ export {
   swtPastSubject,
   fer202Subject,
   fer202PastSubject,
+  wduPastSubject,
 };
 
 

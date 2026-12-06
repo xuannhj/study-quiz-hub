@@ -118,5 +118,11 @@ describe('BUILT_IN_SUBJECTS integrity', () => {
     expect(swtPast!.practicalExams).toBeDefined();
     expect(swtPast!.practicalExams!.length).toBe(8);
   });
+
+  it('registers WDU-PAST subject with 4 term chapters, 200 crawled questions, and 4 FE exam packs', () => {
+    const wduPast = BUILT_IN_SUBJECTS.find((s) => s.id === 'wdu-past');
+    expect(wduPast).toBeDefined();
+    assertSubjectIntegrity(wduPast!, 4, 200, 0, 4);
+  });
 });
 
