@@ -9,7 +9,7 @@ export const wduPastQuestions: Question[] = [
     "examTarget": "both",
     "difficulty": "understand",
     "type": "single",
-    "prompt": "Which of the following is NOT a type of passive inputo",
+    "prompt": "Which of the following is NOT a type of passive input?",
     "options": [
       {
         "id": "A",
@@ -31,9 +31,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "C"
     ],
-    "explanation": "**Đáp án đúng: C** (Picture taken by the user using the phone camera). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/su26-fe-re/q_01.webp",
-    "imageCaption": "Đề 01: Kì SU26 RE — Câu 1 (Đề gốc)"
+    "explanation": "**Đáp án đúng: C** (Picture taken by the user using the phone camera). Passive input (đầu vào thụ động) là dữ liệu hệ thống tự thu thập từ cảm biến hoặc ngữ cảnh (vị trí GPS, thời tiết, dữ liệu sức khỏe/lịch) mà người dùng không cần thao tác trực tiếp. Ảnh do người dùng chủ động bấm chụp bằng camera là active/user-entered input."
   },
   {
     "id": "wdu-past-exam-01-q02",
@@ -65,9 +63,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "B"
     ],
-    "explanation": "**Đáp án đúng: B** (Brainstorming). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/su26-fe-re/q_02.webp",
-    "imageCaption": "Đề 01: Kì SU26 RE — Câu 2 (Đề gốc)"
+    "explanation": "**Đáp án đúng: B** (Brainstorming). Brainstorming là kỹ thuật lên ý tưởng (ideation) tập trung vào số lượng và tốc độ để tạo ra thật nhiều ý tưởng trong thời gian ngắn trước khi đánh giá/chọn lọc."
   },
   {
     "id": "wdu-past-exam-01-q03",
@@ -103,9 +99,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "C"
     ],
-    "explanation": "**Đáp án đúng: C** (The number of personas should match the number of classes of target users that the designers have identified in the formative work). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/su26-fe-re/q_03.webp",
-    "imageCaption": "Đề 01: Kì SU26 RE — Câu 3 (Đề gốc)"
+    "explanation": "**Đáp án đúng: C** (The number of personas should match the number of classes of target users that the designers have identified in the formative work). Số lượng persona nên tương ứng với số nhóm/lớp người dùng mục tiêu (classes of target users) đã được xác định từ nghiên cứu tiền kỳ (formative research), tránh tạo thừa hoặc thiếu."
   },
   {
     "id": "wdu-past-exam-01-q04",
@@ -131,15 +125,13 @@ export const wduPastQuestions: Question[] = [
       },
       {
         "id": "D",
-        "text": "Is the color scheme visually appealingO"
+        "text": "Is the color scheme visually appealing?"
       }
     ],
     "correctOptionIds": [
       "D"
     ],
-    "explanation": "**Đáp án đúng: D** (Is the color scheme visually appealingO). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/su26-fe-re/q_04.webp",
-    "imageCaption": "Đề 01: Kì SU26 RE — Câu 4 (Đề gốc)"
+    "explanation": "**Đáp án đúng: D** (Is the color scheme visually appealing?). Wireframe tập trung vào bố cục (layout), thành phần chức năng và điều hướng ở mức độ phác thảo; nó KHÔNG dùng để đánh giá tính thẩm mỹ của bảng màu (color scheme)."
   },
   {
     "id": "wdu-past-exam-01-q05",
@@ -163,9 +155,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "A"
     ],
-    "explanation": "**Đáp án đúng: A** (True). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/su26-fe-re/q_05.webp",
-    "imageCaption": "Đề 01: Kì SU26 RE — Câu 5 (Đề gốc)"
+    "explanation": "**Đáp án đúng: A** (True). Đúng. Wireframe giúp kiểm thử các ý tưởng thiết kế và so sánh nhiều phương án thiết kế cho cùng một chức năng trước khi đầu tư vào chi tiết."
   },
   {
     "id": "wdu-past-exam-01-q06",
@@ -189,9 +179,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "B"
     ],
-    "explanation": "**Đáp án đúng: B** (False). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/su26-fe-re/q_06.webp",
-    "imageCaption": "Đề 01: Kì SU26 RE — Câu 6 (Đề gốc)"
+    "explanation": "**Đáp án đúng: B** (False). Sai. Kiểm thử lo-fi prototype thường cần nhiều hơn 1 người (ví dụ: một người đóng vai 'máy tính' tráo màn hình giấy, một người điều phối/ghi chép)."
   },
   {
     "id": "wdu-past-exam-01-q07",
@@ -215,9 +203,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "A"
     ],
-    "explanation": "**Đáp án đúng: A** (True). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/su26-fe-re/q_07.webp",
-    "imageCaption": "Đề 01: Kì SU26 RE — Câu 7 (Đề gốc)"
+    "explanation": "**Đáp án đúng: A** (True). Đúng. Nguyên tắc cốt lõi của brainstorming là không phán xét hay chỉ trích ý tưởng trong giai đoạn phát triển ý tưởng để khuyến khích sự sáng tạo."
   },
   {
     "id": "wdu-past-exam-01-q08",
@@ -241,9 +227,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "A"
     ],
-    "explanation": "**Đáp án đúng: A** (True). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/su26-fe-re/q_08.webp",
-    "imageCaption": "Đề 01: Kì SU26 RE — Câu 8 (Đề gốc)"
+    "explanation": "**Đáp án đúng: A** (True). Đúng. \"Pull\" output cho phép người dùng chủ động yêu cầu thông tin khi cần (trái với \"Push\" output là hệ thống tự đẩy thông báo), nhờ đó người dùng có mức độ kiểm soát cao."
   },
   {
     "id": "wdu-past-exam-01-q09",
@@ -253,7 +237,7 @@ export const wduPastQuestions: Question[] = [
     "examTarget": "both",
     "difficulty": "understand",
     "type": "single",
-    "prompt": "Which new technological trend IS not requiring designers to change how they prototype and test their systemsO",
+    "prompt": "Which new technological trend IS not requiring designers to change how they prototype and test their systems?",
     "options": [
       {
         "id": "A",
@@ -273,15 +257,13 @@ export const wduPastQuestions: Question[] = [
       },
       {
         "id": "E",
-        "text": "None of the others 'Elam"
+        "text": "None of the others"
       }
     ],
     "correctOptionIds": [
       "E"
     ],
-    "explanation": "**Đáp án đúng: E** (None of the others 'Elam). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/su26-fe-re/q_09.webp",
-    "imageCaption": "Đề 01: Kì SU26 RE — Câu 9 (Đề gốc)"
+    "explanation": "**Đáp án đúng: E** (None of the others). Tất cả các xu hướng được liệt kê (đa màn hình, môi trường có cảm biến, AI, VR/AR) đều buộc nhà thiết kế phải thay đổi cách tạo mẫu và kiểm thử, nên đáp án là None of the others."
   },
   {
     "id": "wdu-past-exam-01-q10",
@@ -291,7 +273,7 @@ export const wduPastQuestions: Question[] = [
     "examTarget": "both",
     "difficulty": "understand",
     "type": "single",
-    "prompt": "What technique helps designers generate ideas from existing frustrationsO",
+    "prompt": "What technique helps designers generate ideas from existing frustrations?",
     "options": [
       {
         "id": "A",
@@ -313,9 +295,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "B"
     ],
-    "explanation": "**Đáp án đúng: B** (Bug listing). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/su26-fe-re/q_10.webp",
-    "imageCaption": "Đề 01: Kì SU26 RE — Câu 10 (Đề gốc)"
+    "explanation": "**Đáp án đúng: B** (Bug listing). Bug listing là kỹ thuật liệt kê các điểm khó chịu/lỗi hiện có trong trải nghiệm người dùng để làm chất liệu nảy sinh ý tưởng cải tiến."
   },
   {
     "id": "wdu-past-exam-01-q11",
@@ -347,9 +327,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "B"
     ],
-    "explanation": "**Đáp án đúng: B** (To understand the needs, behaviors, and goals of target users). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/su26-fe-re/q_11.webp",
-    "imageCaption": "Đề 01: Kì SU26 RE — Câu 11 (Đề gốc)"
+    "explanation": "**Đáp án đúng: B** (To understand the needs, behaviors, and goals of target users). Persona là hình mẫu đại diện cho người dùng mục tiêu, giúp đội ngũ thiết kế thấu hiểu nhu cầu, hành vi và mục tiêu của họ."
   },
   {
     "id": "wdu-past-exam-01-q12",
@@ -381,9 +359,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "B"
     ],
-    "explanation": "**Đáp án đúng: B** (Value, Usability, Adaptability and Desirability). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/su26-fe-re/q_12.webp",
-    "imageCaption": "Đề 01: Kì SU26 RE — Câu 12 (Đề gốc)"
+    "explanation": "**Đáp án đúng: B** (Value, Usability, Adaptability and Desirability). 4 yếu tố cốt lõi của Trải nghiệm người dùng (UX) trong khóa học gồm: Value (Giá trị), Usability (Tính khả dụng), Adoptability/Adaptability (Khả năng tiếp nhận) và Desirability (Tính hấp dẫn)."
   },
   {
     "id": "wdu-past-exam-01-q13",
@@ -415,9 +391,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "C"
     ],
-    "explanation": "**Đáp án đúng: C** (Reification). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/su26-fe-re/q_13.webp",
-    "imageCaption": "Đề 01: Kì SU26 RE — Câu 13 (Đề gốc)"
+    "explanation": "**Đáp án đúng: C** (Reification). Reification (cụ thể hóa) nghĩa là biến một ý tưởng trừu tượng thành một hình mẫu cụ thể, hữu hình."
   },
   {
     "id": "wdu-past-exam-01-q14",
@@ -427,7 +401,7 @@ export const wduPastQuestions: Question[] = [
     "examTarget": "both",
     "difficulty": "understand",
     "type": "single",
-    "prompt": "Bill Buxton claims that learning.",
+    "prompt": "Bill Buxton claims that _______ is not just a byproduct of design, but is central to design thinking and learning.",
     "options": [
       {
         "id": "A",
@@ -443,15 +417,13 @@ export const wduPastQuestions: Question[] = [
       },
       {
         "id": "D",
-        "text": "User Testing is not just a byproduct of design, but is central to design thinking and"
+        "text": "User Testing"
       }
     ],
     "correctOptionIds": [
       "A"
     ],
-    "explanation": "**Đáp án đúng: A** (Sketching). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/su26-fe-re/q_14.webp",
-    "imageCaption": "Đề 01: Kì SU26 RE — Câu 14 (Đề gốc)"
+    "explanation": "**Đáp án đúng: A** (Sketching). Theo Bill Buxton, Sketching (phác thảo) không chỉ là sản phẩm phụ mà là trung tâm của tư duy thiết kế và quá trình học hỏi/khám phá."
   },
   {
     "id": "wdu-past-exam-01-q15",
@@ -483,9 +455,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "B"
     ],
-    "explanation": "**Đáp án đúng: B** (To reflect, explore, and communicate design concepts). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/su26-fe-re/q_15.webp",
-    "imageCaption": "Đề 01: Kì SU26 RE — Câu 15 (Đề gốc)"
+    "explanation": "**Đáp án đúng: B** (To reflect, explore, and communicate design concepts). Phác thảo (sketching) trong UX giúp nhà thiết kế suy ngẫm (reflect), khám phá nhiều phương án và giao tiếp ý tưởng nhanh chóng."
   },
   {
     "id": "wdu-past-exam-01-q16",
@@ -495,7 +465,7 @@ export const wduPastQuestions: Question[] = [
     "examTarget": "both",
     "difficulty": "understand",
     "type": "single",
-    "prompt": "What does Norman's model of action help designers doo",
+    "prompt": "What does Norman's model of action help designers do?",
     "options": [
       {
         "id": "A",
@@ -517,9 +487,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "B"
     ],
-    "explanation": "**Đáp án đúng: B** (Understand user behavior step-by-step and improve user interfaces accordingly). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/su26-fe-re/q_16.webp",
-    "imageCaption": "Đề 01: Kì SU26 RE — Câu 16 (Đề gốc)"
+    "explanation": "**Đáp án đúng: B** (Understand user behavior step-by-step and improve user interfaces accordingly). Mô hình hành động của Don Norman (7 giai đoạn hành động) giúp nhà thiết kế hiểu từng bước tương tác và nhận thức của người dùng để cải thiện giao diện."
   },
   {
     "id": "wdu-past-exam-01-q17",
@@ -551,9 +519,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "B"
     ],
-    "explanation": "**Đáp án đúng: B** (Prototype). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/su26-fe-re/q_17.webp",
-    "imageCaption": "Đề 01: Kì SU26 RE — Câu 17 (Đề gốc)"
+    "explanation": "**Đáp án đúng: B** (Prototype). Theo Bill Moggridge, Prototype (nguyên mẫu) là \"một bản thể hiện của thiết kế được tạo ra trước khi giải pháp cuối cùng tồn tại\"."
   },
   {
     "id": "wdu-past-exam-01-q18",
@@ -563,7 +529,7 @@ export const wduPastQuestions: Question[] = [
     "examTarget": "both",
     "difficulty": "understand",
     "type": "single",
-    "prompt": "A team proposes bypassing heuristic evaluation and moving directly to user testing for a website design. How would you assess this decision based on UX evaluation principlesO",
+    "prompt": "A team proposes bypassing heuristic evaluation and moving directly to user testing for a website design. How would you assess this decision based on UX evaluation principles?",
     "options": [
       {
         "id": "A",
@@ -585,9 +551,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "B"
     ],
-    "explanation": "**Đáp án đúng: B** (Oppose it, as heuristic evaluation is faster and finds different issues). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/su26-fe-re/q_18.webp",
-    "imageCaption": "Đề 01: Kì SU26 RE — Câu 18 (Đề gốc)"
+    "explanation": "**Đáp án đúng: B** (Oppose it, as heuristic evaluation is faster and finds different issues). Nên phản đối việc bỏ qua Heuristic Evaluation vì đánh giá heuristic nhanh, ít tốn kém và phát hiện được những nhóm lỗi giao diện khác với user testing."
   },
   {
     "id": "wdu-past-exam-01-q19",
@@ -611,9 +575,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "B"
     ],
-    "explanation": "**Đáp án đúng: B** (False). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/su26-fe-re/q_19.webp",
-    "imageCaption": "Đề 01: Kì SU26 RE — Câu 19 (Đề gốc)"
+    "explanation": "**Đáp án đúng: B** (False). Sai. Thiết kế trong UX bao gồm công năng, luồng tương tác, tính khả dụng và trải nghiệm tổng thể, không chỉ dừng lại ở thẩm mỹ."
   },
   {
     "id": "wdu-past-exam-01-q20",
@@ -637,9 +599,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "B"
     ],
-    "explanation": "**Đáp án đúng: B** (False). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/su26-fe-re/q_20.webp",
-    "imageCaption": "Đề 01: Kì SU26 RE — Câu 20 (Đề gốc)"
+    "explanation": "**Đáp án đúng: B** (False). Sai. Sketching trong UX chỉ cần truyền đạt được ý tưởng và cấu trúc nhanh gọn, không đòi hỏi kỹ năng vẽ đẹp."
   },
   {
     "id": "wdu-past-exam-01-q21",
@@ -649,7 +609,7 @@ export const wduPastQuestions: Question[] = [
     "examTarget": "both",
     "difficulty": "understand",
     "type": "single",
-    "prompt": "Besides usability testing, what is another research method that can be conducted remotelyO",
+    "prompt": "Besides usability testing, what is another research method that can be conducted remotely?",
     "options": [
       {
         "id": "A",
@@ -671,9 +631,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "B"
     ],
-    "explanation": "**Đáp án đúng: B** (Diary studies). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/su26-fe-re/q_21.webp",
-    "imageCaption": "Đề 01: Kì SU26 RE — Câu 21 (Đề gốc)"
+    "explanation": "**Đáp án đúng: B** (Diary studies). Diary studies (nhật ký người dùng) có thể thực hiện hoàn toàn từ xa vì người dùng tự ghi lại trải nghiệm của họ theo thời gian."
   },
   {
     "id": "wdu-past-exam-01-q22",
@@ -683,7 +641,7 @@ export const wduPastQuestions: Question[] = [
     "examTarget": "both",
     "difficulty": "understand",
     "type": "single",
-    "prompt": "Which of the following is the MOST TRUE about social exchange theoryO",
+    "prompt": "Which of the following is the MOST TRUE about social exchange theory?",
     "options": [
       {
         "id": "A",
@@ -705,9 +663,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "D"
     ],
-    "explanation": "**Đáp án đúng: D** (People use trust as a basis to make a cost/benefit guess on the value of a social exchange). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/su26-fe-re/q_22.webp",
-    "imageCaption": "Đề 01: Kì SU26 RE — Câu 22 (Đề gốc)"
+    "explanation": "**Đáp án đúng: D** (People use trust as a basis to make a cost/benefit guess on the value of a social exchange). Theo Thuyết trao đổi xã hội (Social Exchange Theory), người dùng dựa vào niềm tin (trust) để ước lượng chi phí/lợi ích khi quyết định tham gia khảo sát hay tương tác xã hội."
   },
   {
     "id": "wdu-past-exam-01-q23",
@@ -739,9 +695,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "C"
     ],
-    "explanation": "**Đáp án đúng: C** (If you want to be able to conduct more complicated statistical analyses.). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/su26-fe-re/q_23.webp",
-    "imageCaption": "Đề 01: Kì SU26 RE — Câu 23 (Đề gốc)"
+    "explanation": "**Đáp án đúng: C** (If you want to be able to conduct more complicated statistical analyses.). Tỷ lệ phản hồi cao giúp giảm sai số không phản hồi, tăng độ tin cậy khi phát hiện khác biệt nhỏ hoặc trên quần thể đa dạng; nó không phải điều kiện để thực hiện các phép phân tích thống kê phức tạp hơn."
   },
   {
     "id": "wdu-past-exam-01-q24",
@@ -773,9 +727,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "A"
     ],
-    "explanation": "**Đáp án đúng: A** (A social media site, like Twitter). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/su26-fe-re/q_24.webp",
-    "imageCaption": "Đề 01: Kì SU26 RE — Câu 24 (Đề gốc)"
+    "explanation": "**Đáp án đúng: A** (A social media site, like Twitter). Sampling frame (khung lấy mẫu) phải là danh sách cụ thể các cá thể trong quần thể mục tiêu (như danh bạ email, số điện thoại). Một mạng xã hội chung chung như Twitter không phải là danh sách định danh đầy đủ để lấy mẫu."
   },
   {
     "id": "wdu-past-exam-01-q25",
@@ -807,9 +759,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "A"
     ],
-    "explanation": "**Đáp án đúng: A** (User control and freedom). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/su26-fe-re/q_25.webp",
-    "imageCaption": "Đề 01: Kì SU26 RE — Câu 25 (Đề gốc)"
+    "explanation": "**Đáp án đúng: A** (User control and freedom). Việc không cho phép người dùng chỉnh sửa hoặc xóa bản ghi đã nhập vi phạm nguyên tắc User control and freedom (Quyền kiểm soát và tự do của người dùng, hỗ trợ Undo/Redo)."
   },
   {
     "id": "wdu-past-exam-01-q26",
@@ -831,19 +781,17 @@ export const wduPastQuestions: Question[] = [
       },
       {
         "id": "C",
-        "text": "Emailing a random sample of employees who started at the company this year based on a list provided by"
+        "text": "Emailing a random sample of employees who started at the company this year based on a list provided by HR."
       },
       {
         "id": "D",
-        "text": "Asking one group of respondents to forward the survey invite to their social networks. l*xnrm 1)"
+        "text": "Asking one group of respondents to forward the survey invite to their social networks."
       }
     ],
     "correctOptionIds": [
       "B"
     ],
-    "explanation": "**Đáp án đúng: B** (Asking people who use a site's shopping cart how they feel about that experience.). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/su26-fe-re/q_26.webp",
-    "imageCaption": "Đề 01: Kì SU26 RE — Câu 26 (Đề gốc)"
+    "explanation": "**Đáp án đúng: B** (Asking people who use a site's shopping cart how they feel about that experience.). Purposive sampling (lấy mẫu có chủ đích) là chọn đúng đối tượng có trải nghiệm liên quan (ví dụ: hỏi những người đã dùng giỏ hàng của trang web)."
   },
   {
     "id": "wdu-past-exam-01-q27",
@@ -853,7 +801,7 @@ export const wduPastQuestions: Question[] = [
     "examTarget": "both",
     "difficulty": "understand",
     "type": "single",
-    "prompt": "What term is used to describe the actual questions you ask peopleO",
+    "prompt": "What term is used to describe the actual questions you ask people?",
     "options": [
       {
         "id": "A",
@@ -875,9 +823,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "B"
     ],
-    "explanation": "**Đáp án đúng: B** (Instrument). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/su26-fe-re/q_27.webp",
-    "imageCaption": "Đề 01: Kì SU26 RE — Câu 27 (Đề gốc)"
+    "explanation": "**Đáp án đúng: B** (Instrument). Trong nghiên cứu khảo sát, Instrument (công cụ đo) là bộ câu hỏi thực tế dùng để hỏi người tham gia."
   },
   {
     "id": "wdu-past-exam-01-q28",
@@ -887,7 +833,7 @@ export const wduPastQuestions: Question[] = [
     "examTarget": "both",
     "difficulty": "understand",
     "type": "single",
-    "prompt": "Which of the following is NOT something to think about if you are going to use Amazon's Mechanical Turk to recruit respondents Q",
+    "prompt": "Which of the following is NOT something to think about if you are going to use Amazon's Mechanical Turk to recruit respondents?",
     "options": [
       {
         "id": "A",
@@ -903,15 +849,13 @@ export const wduPastQuestions: Question[] = [
       },
       {
         "id": "D",
-        "text": "Response rates for Turkers låxac:n"
+        "text": "Response rates for Turkers"
       }
     ],
     "correctOptionIds": [
       "D"
     ],
-    "explanation": "**Đáp án đúng: D** (Response rates for Turkers låxac:n). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/su26-fe-re/q_28.webp",
-    "imageCaption": "Đề 01: Kì SU26 RE — Câu 28 (Đề gốc)"
+    "explanation": "**Đáp án đúng: D** (Response rates for Turkers). Khi tuyển người tham gia trên Amazon Mechanical Turk, điều quan trọng là trả thù lao công bằng, kiểm tra tính hợp lệ dữ liệu và độ tin cậy nhân khẩu học — không phải tỷ lệ phản hồi (response rate) vì đây là nền tảng trả phí theo lượt."
   },
   {
     "id": "wdu-past-exam-01-q29",
@@ -933,19 +877,17 @@ export const wduPastQuestions: Question[] = [
       },
       {
         "id": "C",
-        "text": "Avoid labeling response categones"
+        "text": "Avoid labeling response categories"
       },
       {
         "id": "D",
-        "text": "Choose beWeen unipolar and bipolar scales"
+        "text": "Choose between unipolar and bipolar scales"
       }
     ],
     "correctOptionIds": [
       "C"
     ],
-    "explanation": "**Đáp án đúng: C** (Avoid labeling response categones). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/su26-fe-re/q_29.webp",
-    "imageCaption": "Đề 01: Kì SU26 RE — Câu 29 (Đề gốc)"
+    "explanation": "**Đáp án đúng: C** (Avoid labeling response categories). Khi thiết kế câu hỏi đóng thứ bậc (ordinal closed-ended), cần dán nhãn rõ ràng cho các mức độ (tránh bỏ qua nhãn gây hiểu nhầm)."
   },
   {
     "id": "wdu-past-exam-01-q30",
@@ -955,7 +897,7 @@ export const wduPastQuestions: Question[] = [
     "examTarget": "both",
     "difficulty": "understand",
     "type": "single",
-    "prompt": "Which of the following is NOT a way to increase the perceived benefit of participating in a surveyO",
+    "prompt": "Which of the following is NOT a way to increase the perceived benefit of participating in a survey?",
     "options": [
       {
         "id": "A",
@@ -963,7 +905,7 @@ export const wduPastQuestions: Question[] = [
       },
       {
         "id": "B",
-        "text": "Identi$' the trustworthiness of the sponsoring organization"
+        "text": "Identify the trustworthiness of the sponsoring organization"
       },
       {
         "id": "C",
@@ -977,9 +919,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "C"
     ],
-    "explanation": "**Đáp án đúng: C** (Make the survey as short as possible). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/su26-fe-re/q_30.webp",
-    "imageCaption": "Đề 01: Kì SU26 RE — Câu 30 (Đề gốc)"
+    "explanation": "**Đáp án đúng: C** (Make the survey as short as possible). Rút ngắn độ dài khảo sát là cách giảm chi phí/gánh nặng (reduce cost/burden), không phải tăng lợi ích cảm nhận (perceived benefit)."
   },
   {
     "id": "wdu-past-exam-01-q31",
@@ -1012,9 +952,7 @@ export const wduPastQuestions: Question[] = [
       "A",
       "B"
     ],
-    "explanation": "**Đáp án đúng: A, B** (User interviews). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/su26-fe-re/q_31.webp",
-    "imageCaption": "Đề 01: Kì SU26 RE — Câu 31 (Đề gốc)"
+    "explanation": "**Đáp án đúng: A, B** (User interviews; Surveys). Phỏng vấn người dùng (User interviews) và khảo sát (Surveys) là hai phương pháp hiệu quả để thu thập nhu cầu người dùng."
   },
   {
     "id": "wdu-past-exam-01-q32",
@@ -1024,7 +962,7 @@ export const wduPastQuestions: Question[] = [
     "examTarget": "both",
     "difficulty": "understand",
     "type": "single",
-    "prompt": "Which of the following best describes the correct approach to note-takingO",
+    "prompt": "Which of the following best describes the correct approach to note-taking?",
     "options": [
       {
         "id": "A",
@@ -1046,9 +984,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "C"
     ],
-    "explanation": "**Đáp án đúng: C** (Accepting that there isn't a single correct method for taking notes.). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/su26-fe-re/q_32.webp",
-    "imageCaption": "Đề 01: Kì SU26 RE — Câu 32 (Đề gốc)"
+    "explanation": "**Đáp án đúng: C** (Accepting that there isn't a single correct method for taking notes.). Không có một cách ghi chép duy nhất đúng cho mọi người; người nghiên cứu cần chọn cách ghi chép phù hợp nhất với mình mà không làm gián đoạn cuộc phỏng vấn."
   },
   {
     "id": "wdu-past-exam-01-q33",
@@ -1058,7 +994,7 @@ export const wduPastQuestions: Question[] = [
     "examTarget": "both",
     "difficulty": "understand",
     "type": "single",
-    "prompt": "Which of the following is an essential component of a semi-structured interviewO",
+    "prompt": "Which of the following is an essential component of a semi-structured interview?",
     "options": [
       {
         "id": "A",
@@ -1080,9 +1016,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "B"
     ],
-    "explanation": "**Đáp án đúng: B** (A list of guiding questions with flexibility to explore unexpected responses). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/su26-fe-re/q_33.webp",
-    "imageCaption": "Đề 01: Kì SU26 RE — Câu 33 (Đề gốc)"
+    "explanation": "**Đáp án đúng: B** (A list of guiding questions with flexibility to explore unexpected responses). Phỏng vấn bán cấu trúc (Semi-structured interview) kết hợp danh sách câu hỏi định hướng sẵn với sự linh hoạt đào sâu theo câu trả lời bất ngờ của người dùng."
   },
   {
     "id": "wdu-past-exam-01-q34",
@@ -1114,9 +1048,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "A"
     ],
-    "explanation": "**Đáp án đúng: A** (Understanding user behavior in their natural environment). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/su26-fe-re/q_34.webp",
-    "imageCaption": "Đề 01: Kì SU26 RE — Câu 34 (Đề gốc)"
+    "explanation": "**Đáp án đúng: A** (Understanding user behavior in their natural environment). Quan sát tại chỗ (In-situ observation) giúp hiểu hành vi thực tế của người dùng ngay trong môi trường tự nhiên của họ."
   },
   {
     "id": "wdu-past-exam-01-q35",
@@ -1148,9 +1080,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "B"
     ],
-    "explanation": "**Đáp án đúng: B** (To understand the context in which a product is used and how it influences user behavior). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/su26-fe-re/q_35.webp",
-    "imageCaption": "Đề 01: Kì SU26 RE — Câu 35 (Đề gốc)"
+    "explanation": "**Đáp án đúng: B** (To understand the context in which a product is used and how it influences user behavior). Mục tiêu chính của Contextual Inquiry là thấu hiểu bối cảnh sử dụng thực tế và cách bối cảnh đó tác động đến hành vi người dùng."
   },
   {
     "id": "wdu-past-exam-01-q36",
@@ -1160,7 +1090,7 @@ export const wduPastQuestions: Question[] = [
     "examTarget": "both",
     "difficulty": "understand",
     "type": "single",
-    "prompt": "Among responses by interview participants that are relevant to your overarching question, what should you be paying particular attention too",
+    "prompt": "Among responses by interview participants that are relevant to your overarching question, what should you be paying particular attention to?",
     "options": [
       {
         "id": "A",
@@ -1182,9 +1112,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "B"
     ],
-    "explanation": "**Đáp án đúng: B** (Answers that are surprising or unexpected). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/su26-fe-re/q_36.webp",
-    "imageCaption": "Đề 01: Kì SU26 RE — Câu 36 (Đề gốc)"
+    "explanation": "**Đáp án đúng: B** (Answers that are surprising or unexpected). Khi phỏng vấn, hãy đặc biệt chú ý đến những câu trả lời bất ngờ hoặc ngoài dự đoán (surprising or unexpected) vì chúng mang lại insight mới giá trị nhất."
   },
   {
     "id": "wdu-past-exam-01-q37",
@@ -1194,7 +1122,7 @@ export const wduPastQuestions: Question[] = [
     "examTarget": "both",
     "difficulty": "understand",
     "type": "single",
-    "prompt": "Which of the following best describes qualitative research in the context of UXO",
+    "prompt": "Which of the following best describes qualitative research in the context of UX?",
     "options": [
       {
         "id": "A",
@@ -1216,9 +1144,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "B"
     ],
-    "explanation": "**Đáp án đúng: B** (Research aimed at understanding user behaviors and motivations through observation and interviews). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/su26-fe-re/q_37.webp",
-    "imageCaption": "Đề 01: Kì SU26 RE — Câu 37 (Đề gốc)"
+    "explanation": "**Đáp án đúng: B** (Research aimed at understanding user behaviors and motivations through observation and interviews). Nghiên cứu định tính (Qualitative research) tập trung vào việc thấu hiểu hành vi, động lực và trải nghiệm sâu sắc của người dùng thông qua quan sát và phỏng vấn."
   },
   {
     "id": "wdu-past-exam-01-q38",
@@ -1250,9 +1176,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "B"
     ],
-    "explanation": "**Đáp án đúng: B** (They can bias participant responses). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/su26-fe-re/q_38.webp",
-    "imageCaption": "Đề 01: Kì SU26 RE — Câu 38 (Đề gốc)"
+    "explanation": "**Đáp án đúng: B** (They can bias participant responses). Câu hỏi dẫn dắt (leading questions) làm sai lệch/định hướng câu trả lời của người tham gia (bias), làm mất tính khách quan."
   },
   {
     "id": "wdu-past-exam-01-q39",
@@ -1262,7 +1186,7 @@ export const wduPastQuestions: Question[] = [
     "examTarget": "both",
     "difficulty": "understand",
     "type": "single",
-    "prompt": "Which of the following are techniques that might be used in qualitative data analysisO l. Clustering II. Running a statistical regression Ill. Finding patterns",
+    "prompt": "Which of the following are techniques that might be used in qualitative data analysis? l. Clustering II. Running a statistical regression Ill. Finding patterns",
     "options": [
       {
         "id": "A",
@@ -1284,9 +1208,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "C"
     ],
-    "explanation": "**Đáp án đúng: C** (I and III). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/su26-fe-re/q_39.webp",
-    "imageCaption": "Đề 01: Kì SU26 RE — Câu 39 (Đề gốc)"
+    "explanation": "**Đáp án đúng: C** (I and III). Phân tích dữ liệu định tính sử dụng các kỹ thuật như phân cụm (clustering / affinity diagram) và tìm mẫu (finding patterns); hồi quy thống kê (statistical regression) thuộc phân tích định lượng."
   },
   {
     "id": "wdu-past-exam-01-q40",
@@ -1296,35 +1218,29 @@ export const wduPastQuestions: Question[] = [
     "examTarget": "both",
     "difficulty": "understand",
     "type": "single",
-    "prompt": "In a semi-structured interview, why would you want to avoid a question such as \"Was it because you didn't know about the 'undo' feature that you were unable to complete the task0\" l. It is leading — you are feeding a possible answer to the participant II. It is closed-ended this is a yes-or-no question. Ill.",
+    "prompt": "In a semi-structured interview, why would you want to avoid a question such as \"Was it because you didn't know about the 'undo' feature that you were unable to complete the task?\" I. It is leading — you are feeding a possible answer to the participant. II. It is closed-ended — this is a yes-or-no question. III. It is judgmental — you are suggesting that the participant's lack of knowledge was a problem.",
     "options": [
       {
         "id": "A",
-        "text": "It is judgmental you are suggesting that the participant's lack of knowledge was a problem."
-      },
-      {
-        "id": "B",
         "text": "I and II"
       },
       {
-        "id": "C",
+        "id": "B",
         "text": "I and III"
       },
       {
-        "id": "D",
+        "id": "C",
         "text": "II and III"
       },
       {
-        "id": "E",
+        "id": "D",
         "text": "I, II and III"
       }
     ],
     "correctOptionIds": [
       "D"
     ],
-    "explanation": "**Đáp án đúng: D** (II and III). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/su26-fe-re/q_40.webp",
-    "imageCaption": "Đề 01: Kì SU26 RE — Câu 40 (Đề gốc)"
+    "explanation": "**Đáp án đúng: D** (I, II and III). Câu hỏi này vừa dẫn dắt (gợi ý lý do 'undo'), vừa là câu hỏi đóng (Yes/No), lại vừa mang tính phán xét (đổ lỗi cho người dùng thiếu hiểu biết) — vi phạm cả 3 điểm I, II và III."
   },
   {
     "id": "wdu-past-exam-01-q41",
@@ -1334,7 +1250,7 @@ export const wduPastQuestions: Question[] = [
     "examTarget": "both",
     "difficulty": "understand",
     "type": "single",
-    "prompt": "Which of the following is an example of a good use of a post-test questionnaireO",
+    "prompt": "Which of the following is an example of a good use of a post-test questionnaire?",
     "options": [
       {
         "id": "A",
@@ -1356,9 +1272,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "C"
     ],
-    "explanation": "**Đáp án đúng: C** (Obtaining quantified measures of participants subjective reactions to using a system). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/su26-fe-re/q_41.webp",
-    "imageCaption": "Đề 01: Kì SU26 RE — Câu 41 (Đề gốc)"
+    "explanation": "**Đáp án đúng: C** (Obtaining quantified measures of participants subjective reactions to using a system). Bảng hỏi sau kiểm thử (Post-test questionnaire) phù hợp nhất để thu thập các chỉ số định lượng về cảm nhận chủ quan của người dùng sau khi dùng hệ thống."
   },
   {
     "id": "wdu-past-exam-01-q42",
@@ -1368,7 +1282,7 @@ export const wduPastQuestions: Question[] = [
     "examTarget": "both",
     "difficulty": "understand",
     "type": "single",
-    "prompt": "Which of the following actions is not essential when observing a user testing sessionO",
+    "prompt": "Which of the following actions is not essential when observing a user testing session?",
     "options": [
       {
         "id": "A",
@@ -1390,9 +1304,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "C"
     ],
-    "explanation": "**Đáp án đúng: C** (Interrupting to inform the user as soon as they complete a task). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/su26-fe-re/q_42.webp",
-    "imageCaption": "Đề 01: Kì SU26 RE — Câu 42 (Đề gốc)"
+    "explanation": "**Đáp án đúng: C** (Interrupting to inform the user as soon as they complete a task). Trong buổi kiểm thử, không nên ngắt lời người dùng ngay khi họ vừa xong một nhiệm vụ vì dễ làm gián đoạn dòng suy nghĩ tự nhiên."
   },
   {
     "id": "wdu-past-exam-01-q43",
@@ -1424,9 +1336,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "D"
     ],
-    "explanation": "**Đáp án đúng: D** (Informed Consent). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/su26-fe-re/q_43.webp",
-    "imageCaption": "Đề 01: Kì SU26 RE — Câu 43 (Đề gốc)"
+    "explanation": "**Đáp án đúng: D** (Informed Consent). Informed Consent (Sự đồng ý có hiểu biết) yêu cầu người tham gia biết rõ mục đích, nhiệm vụ, quyền rút lui và cách xử lý dữ liệu trước khi tham gia."
   },
   {
     "id": "wdu-past-exam-01-q44",
@@ -1458,9 +1368,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "B"
     ],
-    "explanation": "**Đáp án đúng: B** (Declining to provide a recommendation, admitting you have no good ideas). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/su26-fe-re/q_44.webp",
-    "imageCaption": "Đề 01: Kì SU26 RE — Câu 44 (Đề gốc)"
+    "explanation": "**Đáp án đúng: B** (Declining to provide a recommendation, admitting you have no good ideas). Khi đưa ra khuyến nghị khắc phục vấn đề usability, không bao giờ từ chối đưa ra đề xuất hoặc thừa nhận không có ý tưởng nào."
   },
   {
     "id": "wdu-past-exam-01-q45",
@@ -1492,9 +1400,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "B"
     ],
-    "explanation": "**Đáp án đúng: B** (They focus on finding usability issues and improving the design in future iterations). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/su26-fe-re/q_45.webp",
-    "imageCaption": "Đề 01: Kì SU26 RE — Câu 45 (Đề gốc)"
+    "explanation": "**Đáp án đúng: B** (They focus on finding usability issues and improving the design in future iterations). Kiểm thử hình thành (Formative testing) tập trung phát hiện các vấn đề usability để cải thiện thiết kế qua các vòng lặp tiếp theo."
   },
   {
     "id": "wdu-past-exam-01-q46",
@@ -1526,9 +1432,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "B"
     ],
-    "explanation": "**Đáp án đúng: B** (Prompt the participant with clarifying questions to understand the issue better). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/su26-fe-re/q_46.webp",
-    "imageCaption": "Đề 01: Kì SU26 RE — Câu 46 (Đề gốc)"
+    "explanation": "**Đáp án đúng: B** (Prompt the participant with clarifying questions to understand the issue better). Khi người tham gia bối rối, moderator nên đặt câu hỏi gợi mở/làm rõ để hiểu nguyên nhân vấn đề thay vì chỉ đáp án."
   },
   {
     "id": "wdu-past-exam-01-q47",
@@ -1560,9 +1464,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "C"
     ],
-    "explanation": "**Đáp án đúng: C** (To mirror real behavior and allow measurable outcomes). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/su26-fe-re/q_47.webp",
-    "imageCaption": "Đề 01: Kì SU26 RE — Câu 47 (Đề gốc)"
+    "explanation": "**Đáp án đúng: C** (To mirror real behavior and allow measurable outcomes). Nhiệm vụ kiểm thử cần sát thực tế để phản ánh đúng hành vi tự nhiên và có thể kiểm chứng/đo lường kết quả khách quan."
   },
   {
     "id": "wdu-past-exam-01-q48",
@@ -1594,9 +1496,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "B"
     ],
-    "explanation": "**Đáp án đúng: B** (To evaluate how effectively a design helps users accomplish their tasks). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/su26-fe-re/q_48.webp",
-    "imageCaption": "Đề 01: Kì SU26 RE — Câu 48 (Đề gốc)"
+    "explanation": "**Đáp án đúng: B** (To evaluate how effectively a design helps users accomplish their tasks). Mục tiêu chính của user testing là đánh giá mức độ hiệu quả mà thiết kế giúp người dùng hoàn thành công việc của họ."
   },
   {
     "id": "wdu-past-exam-01-q49",
@@ -1620,9 +1520,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "B"
     ],
-    "explanation": "**Đáp án đúng: B** (False). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/su26-fe-re/q_49.webp",
-    "imageCaption": "Đề 01: Kì SU26 RE — Câu 49 (Đề gốc)"
+    "explanation": "**Đáp án đúng: B** (False). Sai. Trong nghiên cứu hình thành (formative research), các phương pháp linh hoạt/không chính thức (informal) thường nhanh và hữu ích hơn."
   },
   {
     "id": "wdu-past-exam-01-q50",
@@ -1632,11 +1530,11 @@ export const wduPastQuestions: Question[] = [
     "examTarget": "both",
     "difficulty": "understand",
     "type": "single",
-    "prompt": "What does the concept of ademand characteristics\" warn us about when applied to user testing?",
+    "prompt": "What does the concept of \"demand characteristics\" warn us about when applied to user testing?",
     "options": [
       {
         "id": "A",
-        "text": "Participants will perform differently when obsetved than they would if they were on their own"
+        "text": "Participants will perform differently when observed than they would if they were on their own"
       },
       {
         "id": "B",
@@ -1654,9 +1552,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "B"
     ],
-    "explanation": "**Đáp án đúng: B** (Participants are likely to tell us what they think we want to hear). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/su26-fe-re/q_50.webp",
-    "imageCaption": "Đề 01: Kì SU26 RE — Câu 50 (Đề gốc)"
+    "explanation": "**Đáp án đúng: B** (Participants are likely to tell us what they think we want to hear). Hiệu ứng 'demand characteristics' cảnh báo rằng người tham gia có xu hướng trả lời hoặc hành xử theo cách họ nghĩ là nhà nghiên cứu muốn nghe."
   },
   {
     "id": "wdu-past-exam-02-q01",
@@ -1688,9 +1584,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "C"
     ],
-    "explanation": "**Đáp án đúng: C** (They should be realistic). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/su26-fe/q_01.webp",
-    "imageCaption": "Đề 02: Kì SU26 FE — Câu 1 (Đề gốc)"
+    "explanation": "**Đáp án đúng: C** (They should be realistic). Low-fidelity prototype KHÔNG cần phải giống thật (realistic) hay hoàn thiện giao diện; chúng cần làm nhanh để thử nghiệm luồng thao tác cốt lõi."
   },
   {
     "id": "wdu-past-exam-02-q02",
@@ -1726,9 +1620,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "E"
     ],
-    "explanation": "**Đáp án đúng: E** (All options on this list except GPS). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/su26-fe/q_02.webp",
-    "imageCaption": "Đề 02: Kì SU26 FE — Câu 2 (Đề gốc)"
+    "explanation": "**Đáp án đúng: E** (All options on this list except GPS). Text fields, các widget chọn lịch/công tắc và nhập liệu bằng giọng nói đều là user-entered inputs (người dùng chủ động nhập); GPS là passive input (cảm biến tự động thu thập)."
   },
   {
     "id": "wdu-past-exam-02-q03",
@@ -1738,7 +1630,7 @@ export const wduPastQuestions: Question[] = [
     "examTarget": "both",
     "difficulty": "understand",
     "type": "single",
-    "prompt": "Technical determinists believe that sometimes the propetties of technologies almost necessitate certain kinds of consequences",
+    "prompt": "Technical determinists believe that sometimes the properties of technologies almost necessitate certain kinds of consequences",
     "options": [
       {
         "id": "A",
@@ -1752,9 +1644,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "A"
     ],
-    "explanation": "**Đáp án đúng: A** (True). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/su26-fe/q_03.webp",
-    "imageCaption": "Đề 02: Kì SU26 FE — Câu 3 (Đề gốc)"
+    "explanation": "**Đáp án đúng: A** (True). Đúng. Chủ nghĩa quyết định công nghệ (Technical determinism) cho rằng đặc tính của công nghệ tất yếu dẫn đến những hệ quả xã hội nhất định."
   },
   {
     "id": "wdu-past-exam-02-q04",
@@ -1786,9 +1676,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "B"
     ],
-    "explanation": "**Đáp án đúng: B** (Paper prototyping). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/su26-fe/q_04.webp",
-    "imageCaption": "Đề 02: Kì SU26 FE — Câu 4 (Đề gốc)"
+    "explanation": "**Đáp án đúng: B** (Paper prototyping). Paper prototyping (làm mẫu trên giấy) là phương pháp phổ biến và kinh điển nhất để tạo lo-fi prototype."
   },
   {
     "id": "wdu-past-exam-02-q05",
@@ -1820,9 +1708,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "C"
     ],
-    "explanation": "**Đáp án đúng: C** (Olfactory). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/su26-fe/q_05.webp",
-    "imageCaption": "Đề 02: Kì SU26 FE — Câu 5 (Đề gốc)"
+    "explanation": "**Đáp án đúng: C** (Olfactory). Audio (âm thanh), Visual (hình ảnh) và Tactile/Haptic (xúc giác) đều phổ biến; Olfactory (khứu giác) hiện không phải phương thức đầu ra phổ biến."
   },
   {
     "id": "wdu-past-exam-02-q06",
@@ -1846,9 +1732,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "B"
     ],
-    "explanation": "**Đáp án đúng: B** (False). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/su26-fe/q_06.webp",
-    "imageCaption": "Đề 02: Kì SU26 FE — Câu 6 (Đề gốc)"
+    "explanation": "**Đáp án đúng: B** (False). Sai. Persona là nhân vật hư cấu nhưng KHÔNG phải bịa đặt hoàn toàn — chúng phải được xây dựng dựa trên dữ liệu nghiên cứu người dùng thực tế."
   },
   {
     "id": "wdu-past-exam-02-q07",
@@ -1874,15 +1758,13 @@ export const wduPastQuestions: Question[] = [
       },
       {
         "id": "D",
-        "text": "Is the system saving files in the correct"
+        "text": "Is the system saving files in the correct location?"
       }
     ],
     "correctOptionIds": [
       "B"
     ],
-    "explanation": "**Đáp án đúng: B** (Should users receive progress messages?). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/su26-fe/q_07.webp",
-    "imageCaption": "Đề 02: Kì SU26 FE — Câu 7 (Đề gốc)"
+    "explanation": "**Đáp án đúng: B** (Should users receive progress messages?). Wireframe giúp xác định luồng thông tin và phản hồi hệ thống ở mức cấu trúc (như người dùng có cần nhận thông báo tiến trình hay không)."
   },
   {
     "id": "wdu-past-exam-02-q08",
@@ -1892,7 +1774,7 @@ export const wduPastQuestions: Question[] = [
     "examTarget": "both",
     "difficulty": "understand",
     "type": "single",
-    "prompt": "-7 Designers prototype to test their design ideas before resources are invested in expensive and time-consuming softh.rare development",
+    "prompt": "Designers prototype to test their design ideas before resources are invested in expensive and time-consuming software development.",
     "options": [
       {
         "id": "A",
@@ -1906,9 +1788,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "A"
     ],
-    "explanation": "**Đáp án đúng: A** (True). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/su26-fe/q_08.webp",
-    "imageCaption": "Đề 02: Kì SU26 FE — Câu 8 (Đề gốc)"
+    "explanation": "**Đáp án đúng: A** (True). Đúng. Prototyping giúp kiểm chứng ý tưởng sớm trước khi tốn kém chi phí lập trình phần mềm thực sự."
   },
   {
     "id": "wdu-past-exam-02-q09",
@@ -1918,7 +1798,7 @@ export const wduPastQuestions: Question[] = [
     "examTarget": "both",
     "difficulty": "understand",
     "type": "single",
-    "prompt": "Scenarios help designers reflect on user needs, h0\\N technology might address those needs, and potential issues that might arise with the use of the envisioned technology",
+    "prompt": "Scenarios help designers reflect on user needs, how technology might address those needs, and potential issues that might arise with the use of the envisioned technology",
     "options": [
       {
         "id": "A",
@@ -1932,9 +1812,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "A"
     ],
-    "explanation": "**Đáp án đúng: A** (True). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/su26-fe/q_09.webp",
-    "imageCaption": "Đề 02: Kì SU26 FE — Câu 9 (Đề gốc)"
+    "explanation": "**Đáp án đúng: A** (True). Đúng. Kịch bản (Scenarios) giúp đội ngũ hình dung cách công nghệ giải quyết nhu cầu người dùng và lường trước các vấn đề phát sinh."
   },
   {
     "id": "wdu-past-exam-02-q10",
@@ -1944,7 +1822,7 @@ export const wduPastQuestions: Question[] = [
     "examTarget": "both",
     "difficulty": "understand",
     "type": "single",
-    "prompt": "What is the primary purpose of creating personas in UX designO",
+    "prompt": "What is the primary purpose of creating personas in UX design?",
     "options": [
       {
         "id": "A",
@@ -1966,9 +1844,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "B"
     ],
-    "explanation": "**Đáp án đúng: B** (To represent typical users and their goals). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/su26-fe/q_10.webp",
-    "imageCaption": "Đề 02: Kì SU26 FE — Câu 10 (Đề gốc)"
+    "explanation": "**Đáp án đúng: B** (To represent typical users and their goals). Persona là hình mẫu đại diện cho người dùng mục tiêu, giúp đội ngũ thiết kế thấu hiểu nhu cầu, hành vi và mục tiêu của họ."
   },
   {
     "id": "wdu-past-exam-02-q11",
@@ -2000,9 +1876,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "C"
     ],
-    "explanation": "**Đáp án đúng: C** (To help users understand unfamiliar systems by using familiar concepts). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/su26-fe/q_11.webp",
-    "imageCaption": "Đề 02: Kì SU26 FE — Câu 11 (Đề gốc)"
+    "explanation": "**Đáp án đúng: C** (To help users understand unfamiliar systems by using familiar concepts). Phép ẩn dụ (Metaphors) giúp người dùng dễ hiểu hệ thống mới bằng cách liên hệ với những khái niệm quen thuộc ngoài đời thực."
   },
   {
     "id": "wdu-past-exam-02-q12",
@@ -2024,7 +1898,7 @@ export const wduPastQuestions: Question[] = [
       },
       {
         "id": "C",
-        "text": "Stakeholders are more likely to give honest feedback if they perceive that design ideas are Sketchy\" rather than highly polished."
+        "text": "Stakeholders are more likely to give honest feedback if they perceive that design ideas are \"sketchy\" rather than highly polished."
       },
       {
         "id": "D",
@@ -2034,9 +1908,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "B"
     ],
-    "explanation": "**Đáp án đúng: B** (You can work out aspects of graphic design such as fonts and color schemes, which have the largest impact on user experience-). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/su26-fe/q_12.webp",
-    "imageCaption": "Đề 02: Kì SU26 FE — Câu 12 (Đề gốc)"
+    "explanation": "**Đáp án đúng: B** (You can work out aspects of graphic design such as fonts and color schemes, which have the largest impact on user experience-). Lo-fi prototype KHÔNG dùng để trau chuốt font chữ hay bảng màu chi tiết; đó là việc của hi-fi prototype / visual design."
   },
   {
     "id": "wdu-past-exam-02-q13",
@@ -2068,9 +1940,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "B"
     ],
-    "explanation": "**Đáp án đúng: B** (To group related elements together for faster user comprehension). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/su26-fe/q_13.webp",
-    "imageCaption": "Đề 02: Kì SU26 FE — Câu 13 (Đề gốc)"
+    "explanation": "**Đáp án đúng: B** (To group related elements together for faster user comprehension). Các nguyên lý Gestalt giúp nhóm các phần tử liên quan lại với nhau về mặt thị giác để người dùng tiếp nhận thông tin nhanh hơn."
   },
   {
     "id": "wdu-past-exam-02-q14",
@@ -2102,9 +1972,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "A"
     ],
-    "explanation": "**Đáp án đúng: A** (Ideation). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/su26-fe/q_14.webp",
-    "imageCaption": "Đề 02: Kì SU26 FE — Câu 14 (Đề gốc)"
+    "explanation": "**Đáp án đúng: A** (Ideation). Brainstorming, phân tích hình thái (morphological analysis) và \"the worst idea\" đều là các kỹ thuật phát triển ý tưởng (Ideation)."
   },
   {
     "id": "wdu-past-exam-02-q15",
@@ -2136,9 +2004,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "B"
     ],
-    "explanation": "**Đáp án đúng: B** (User Experience). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/su26-fe/q_15.webp",
-    "imageCaption": "Đề 02: Kì SU26 FE — Câu 15 (Đề gốc)"
+    "explanation": "**Đáp án đúng: B** (User Experience). UX là viết tắt của User Experience (Trải nghiệm người dùng)."
   },
   {
     "id": "wdu-past-exam-02-q16",
@@ -2164,15 +2030,13 @@ export const wduPastQuestions: Question[] = [
       },
       {
         "id": "D",
-        "text": "support \"undo\" and Uredo\" to help users recover from mistakes"
+        "text": "support \"undo\" and \"redo\" to help users recover from mistakes"
       }
     ],
     "correctOptionIds": [
       "D"
     ],
-    "explanation": "**Đáp án đúng: D** (support \"undo\" and Uredo\" to help users recover from mistakes). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/su26-fe/q_16.webp",
-    "imageCaption": "Đề 02: Kì SU26 FE — Câu 16 (Đề gốc)"
+    "explanation": "**Đáp án đúng: D** (support \"undo\" and \"redo\" to help users recover from mistakes). Vì người dùng thường học bằng cách thử và sai (trial and error), hệ thống cần hỗ trợ Undo và Redo để họ dễ dàng khôi phục khi nhầm lẫn."
   },
   {
     "id": "wdu-past-exam-02-q17",
@@ -2186,7 +2050,7 @@ export const wduPastQuestions: Question[] = [
     "options": [
       {
         "id": "A",
-        "text": "To gather demographic data and analyze user pattems"
+        "text": "To gather demographic data and analyze user patterns"
       },
       {
         "id": "B",
@@ -2204,9 +2068,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "B"
     ],
-    "explanation": "**Đáp án đúng: B** (To create user-centered designs). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/su26-fe/q_17.webp",
-    "imageCaption": "Đề 02: Kì SU26 FE — Câu 17 (Đề gốc)"
+    "explanation": "**Đáp án đúng: B** (To create user-centered designs). Lợi ích cốt lõi của Persona là giữ cho quá trình thiết kế luôn lấy người dùng làm trung tâm (user-centered design)."
   },
   {
     "id": "wdu-past-exam-02-q18",
@@ -2216,7 +2078,7 @@ export const wduPastQuestions: Question[] = [
     "examTarget": "both",
     "difficulty": "understand",
     "type": "single",
-    "prompt": "What is the first step in the User Expenence (UX) design process according to the lesson on UX principles?",
+    "prompt": "What is the first step in the User Experience (UX) design process according to the lesson on UX principles?",
     "options": [
       {
         "id": "A",
@@ -2238,9 +2100,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "B"
     ],
-    "explanation": "**Đáp án đúng: B** (Research and discovery). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/su26-fe/q_18.webp",
-    "imageCaption": "Đề 02: Kì SU26 FE — Câu 18 (Đề gốc)"
+    "explanation": "**Đáp án đúng: B** (Research and discovery). Bước đầu tiên trong quy trình thiết kế UX là nghiên cứu và khám phá (Research and discovery) để hiểu người dùng trước khi vẽ giao diện."
   },
   {
     "id": "wdu-past-exam-02-q19",
@@ -2266,15 +2126,13 @@ export const wduPastQuestions: Question[] = [
       },
       {
         "id": "D",
-        "text": "An n"
+        "text": "An affordance"
       }
     ],
     "correctOptionIds": [
       "A"
     ],
-    "explanation": "**Đáp án đúng: A** (A signifier). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/su26-fe/q_19.webp",
-    "imageCaption": "Đề 02: Kì SU26 FE — Câu 19 (Đề gốc)"
+    "explanation": "**Đáp án đúng: A** (A signifier). Signifier (dấu hiệu chỉ dẫn) dùng chữ hoặc hình ảnh để báo cho người dùng biết hành động nào có thể thực hiện và điều gì sẽ xảy ra."
   },
   {
     "id": "wdu-past-exam-02-q20",
@@ -2306,9 +2164,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "A"
     ],
-    "explanation": "**Đáp án đúng: A** (Signifiers.). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/su26-fe/q_20.webp",
-    "imageCaption": "Đề 02: Kì SU26 FE — Câu 20 (Đề gốc)"
+    "explanation": "**Đáp án đúng: A** (Signifiers.). Signifiers giúp người dùng nhận biết và khám phá cách tương tác với hệ thống một cách trực quan."
   },
   {
     "id": "wdu-past-exam-02-q21",
@@ -2340,9 +2196,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "C"
     ],
-    "explanation": "**Đáp án đúng: C** (Ambiguous or leading questions). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/su26-fe/q_21.webp",
-    "imageCaption": "Đề 02: Kì SU26 FE — Câu 21 (Đề gốc)"
+    "explanation": "**Đáp án đúng: C** (Ambiguous or leading questions). Câu hỏi mơ hồ (ambiguous) hoặc dẫn dắt (leading) là nguồn gây sai số đo lường phổ biến trong khảo sát UX."
   },
   {
     "id": "wdu-past-exam-02-q22",
@@ -2352,7 +2206,7 @@ export const wduPastQuestions: Question[] = [
     "examTarget": "both",
     "difficulty": "understand",
     "type": "single",
-    "prompt": "This example would most likely be an example of • QI 'FSTbOOK Character Cre*m QYESTBOOK",
+    "prompt": "This example would most likely be an example of:",
     "options": [
       {
         "id": "A",
@@ -2364,7 +2218,7 @@ export const wduPastQuestions: Question[] = [
       },
       {
         "id": "C",
-        "text": "Lo-Fi Prototype and Screen QVFSTbOOK Sekcts Character Roster (JESTBOOK 'Create Custom Character Intrunabon. sæcts •save-. returrkd to"
+        "text": "Lo-Fi Prototype"
       },
       {
         "id": "D",
@@ -2374,7 +2228,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "B"
     ],
-    "explanation": "**Đáp án đúng: B** (Hi-Fi Prototype). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
+    "explanation": "**Đáp án đúng: B** (Hi-Fi Prototype). Mẫu màn hình Questbook có giao diện hoàn chỉnh, chi tiết đồ họa và tương tác đầy đủ — đây là đặc trưng của Hi-Fi Prototype.",
     "imageUrl": "/images/wdu-fe/su26-fe/q_22.webp",
     "imageCaption": "Đề 02: Kì SU26 FE — Câu 22 (Đề gốc)"
   },
@@ -2408,9 +2262,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "A"
     ],
-    "explanation": "**Đáp án đúng: A** (Check map, Help, Activate function \"Robbery\"). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/su26-fe/q_23.webp",
-    "imageCaption": "Đề 02: Kì SU26 FE — Câu 23 (Đề gốc)"
+    "explanation": "**Đáp án đúng: A** (Check map, Help, Activate function \"Robbery\"). Dựa vào bảng Key Tasks trong đề, các tác vụ được liệt kê gồm Check map, Help và Activate function \"Robbery\" (không có Create a post hay Log Out)."
   },
   {
     "id": "wdu-past-exam-02-q24",
@@ -2420,7 +2272,7 @@ export const wduPastQuestions: Question[] = [
     "examTarget": "both",
     "difficulty": "understand",
     "type": "single",
-    "prompt": "Which of the following is NOT a type of samplingO",
+    "prompt": "Which of the following is NOT a type of sampling?",
     "options": [
       {
         "id": "A",
@@ -2436,15 +2288,13 @@ export const wduPastQuestions: Question[] = [
       },
       {
         "id": "D",
-        "text": "Convenience ESktiti1"
+        "text": "Convenience"
       }
     ],
     "correctOptionIds": [
       "B"
     ],
-    "explanation": "**Đáp án đúng: B** (Sampling Frame). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/su26-fe/q_24.webp",
-    "imageCaption": "Đề 02: Kì SU26 FE — Câu 24 (Đề gốc)"
+    "explanation": "**Đáp án đúng: B** (Sampling Frame). Census (điều tra toàn bộ), Probability (lấy mẫu xác suất) và Convenience (lấy mẫu thuận tiện) là phương pháp chọn mẫu; Sampling Frame là danh sách khung lấy mẫu, không phải kiểu lấy mẫu."
   },
   {
     "id": "wdu-past-exam-02-q25",
@@ -2470,15 +2320,13 @@ export const wduPastQuestions: Question[] = [
       },
       {
         "id": "D",
-        "text": "Asking one group of respondents to fomrard the survey invite to their social networks."
+        "text": "Asking one group of respondents to forward the survey invite to their social networks."
       }
     ],
     "correctOptionIds": [
       "D"
     ],
-    "explanation": "**Đáp án đúng: D** (Asking one group of respondents to fomrard the survey invite to their social networks.). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/su26-fe/q_25.webp",
-    "imageCaption": "Đề 02: Kì SU26 FE — Câu 25 (Đề gốc)"
+    "explanation": "**Đáp án đúng: D** (Asking one group of respondents to forward the survey invite to their social networks.). Nhờ người trả lời chuyển tiếp khảo sát cho bạn bè (snowballing) là cách mở rộng mẫu, không phải cách giảm gánh nặng cho người trả lời."
   },
   {
     "id": "wdu-past-exam-02-q26",
@@ -2510,9 +2358,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "C"
     ],
-    "explanation": "**Đáp án đúng: C** (They allow for quick data collection from a broad audience). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/su26-fe/q_26.webp",
-    "imageCaption": "Đề 02: Kì SU26 FE — Câu 26 (Đề gốc)"
+    "explanation": "**Đáp án đúng: C** (They allow for quick data collection from a broad audience). Khảo sát trực tuyến (Online surveys) giúp thu thập dữ liệu nhanh chóng từ một lượng lớn đối tượng trên phạm vi rộng."
   },
   {
     "id": "wdu-past-exam-02-q27",
@@ -2544,9 +2390,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "C"
     ],
-    "explanation": "**Đáp án đúng: C** (Use non-biasing probes). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/su26-fe/q_27.webp",
-    "imageCaption": "Đề 02: Kì SU26 FE — Câu 27 (Đề gốc)"
+    "explanation": "**Đáp án đúng: C** (Use non-biasing probes). Khi viết câu hỏi mở, nên dùng các câu gợi mở trung lập (non-biasing probes) để không định hướng câu trả lời."
   },
   {
     "id": "wdu-past-exam-02-q28",
@@ -2556,7 +2400,7 @@ export const wduPastQuestions: Question[] = [
     "examTarget": "both",
     "difficulty": "understand",
     "type": "single",
-    "prompt": "How would you structure a preference test to compare two checkout designsO",
+    "prompt": "How would you structure a preference test to compare two checkout designs?",
     "options": [
       {
         "id": "A",
@@ -2578,9 +2422,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "B"
     ],
-    "explanation": "**Đáp án đúng: B** (Mix rating and open questions). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/su26-fe/q_28.webp",
-    "imageCaption": "Đề 02: Kì SU26 FE — Câu 28 (Đề gốc)"
+    "explanation": "**Đáp án đúng: B** (Mix rating and open questions). Khi kiểm thử so sánh 2 thiết kế (preference test), nên kết hợp thang điểm đánh giá (rating) và câu hỏi mở để biết cả mức độ ưa thích lẫn lý do."
   },
   {
     "id": "wdu-past-exam-02-q29",
@@ -2590,7 +2432,7 @@ export const wduPastQuestions: Question[] = [
     "examTarget": "both",
     "difficulty": "understand",
     "type": "single",
-    "prompt": "Which of the following is LEAST true about extrinsic, or matenal incentives?",
+    "prompt": "Which of the following is LEAST true about extrinsic, or material incentives?",
     "options": [
       {
         "id": "A",
@@ -2612,9 +2454,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "C"
     ],
-    "explanation": "**Đáp án đúng: C** (The more money you offer, the more likely people are to participate.). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/su26-fe/q_29.webp",
-    "imageCaption": "Đề 02: Kì SU26 FE — Câu 29 (Đề gốc)"
+    "explanation": "**Đáp án đúng: C** (The more money you offer, the more likely people are to participate.). Nghiên cứu cho thấy tăng thêm số tiền thưởng không phải lúc nào cũng tỷ lệ thuận với tỷ lệ tham gia; tặng quà nhỏ trước khảo sát (pre-incentive) hiệu quả hơn."
   },
   {
     "id": "wdu-past-exam-02-q30",
@@ -2646,9 +2486,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "C"
     ],
-    "explanation": "**Đáp án đúng: C** (Nominal closed-ended). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/su26-fe/q_30.webp",
-    "imageCaption": "Đề 02: Kì SU26 FE — Câu 30 (Đề gốc)"
+    "explanation": "**Đáp án đúng: C** (Nominal closed-ended). Nominal closed-ended question cho phép chọn một trong các danh mục rời rạc, không có thứ tự (như giới tính, nghề nghiệp)."
   },
   {
     "id": "wdu-past-exam-02-q31",
@@ -2680,9 +2518,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "B"
     ],
-    "explanation": "**Đáp án đúng: B** (Being open-ended to encourage detailed responses). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/su26-fe/q_31.webp",
-    "imageCaption": "Đề 02: Kì SU26 FE — Câu 31 (Đề gốc)"
+    "explanation": "**Đáp án đúng: B** (Being open-ended to encourage detailed responses). Câu hỏi phỏng vấn tốt cần là câu hỏi mở (open-ended) để khuyến khích người dùng chia sẻ chi tiết câu chuyện của họ."
   },
   {
     "id": "wdu-past-exam-02-q32",
@@ -2714,9 +2550,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "A"
     ],
-    "explanation": "**Đáp án đúng: A** (Talk about what other participants have been saying.). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/su26-fe/q_32.webp",
-    "imageCaption": "Đề 02: Kì SU26 FE — Câu 32 (Đề gốc)"
+    "explanation": "**Đáp án đúng: A** (Talk about what other participants have been saying.). Tuyệt đối KHÔNG kể cho người tham gia nghe những gì người khác đã nói trước đó vì vi phạm bảo mật và gây thiên lệch (bias)."
   },
   {
     "id": "wdu-past-exam-02-q33",
@@ -2726,7 +2560,7 @@ export const wduPastQuestions: Question[] = [
     "examTarget": "both",
     "difficulty": "understand",
     "type": "single",
-    "prompt": "At what point in a product or service's life-cycle should one conduct a user needs assessmentO l. Before designing a new product or service. II. Before considering a re-design of an existing product or service. Ill. Just before releasing a new product or service that has already been designed",
+    "prompt": "At what point in a product or service's life-cycle should one conduct a user needs assessment? l. Before designing a new product or service. II. Before considering a re-design of an existing product or service. Ill. Just before releasing a new product or service that has already been designed",
     "options": [
       {
         "id": "A",
@@ -2748,9 +2582,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "C"
     ],
-    "explanation": "**Đáp án đúng: C** (I and II). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/su26-fe/q_33.webp",
-    "imageCaption": "Đề 02: Kì SU26 FE — Câu 33 (Đề gốc)"
+    "explanation": "**Đáp án đúng: C** (I and II). Đánh giá nhu cầu người dùng (User needs assessment) nên thực hiện trước khi thiết kế sản phẩm mới (I) hoặc trước khi thiết kế lại sản phẩm hiện có (II), không phải lúc đã thiết kế xong sắp phát hành (III)."
   },
   {
     "id": "wdu-past-exam-02-q34",
@@ -2782,9 +2614,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "C"
     ],
-    "explanation": "**Đáp án đúng: C** (To dig deeper into the interviewee's responses and gain more detail -). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/su26-fe/q_34.webp",
-    "imageCaption": "Đề 02: Kì SU26 FE — Câu 34 (Đề gốc)"
+    "explanation": "**Đáp án đúng: C** (To dig deeper into the interviewee's responses and gain more detail -). Câu hỏi nối tiếp (Follow-up questions) dùng để đào sâu vào câu trả lời vừa nêu nhằm khai thác thêm chi tiết và nguyên nhân."
   },
   {
     "id": "wdu-past-exam-02-q35",
@@ -2794,7 +2624,7 @@ export const wduPastQuestions: Question[] = [
     "examTarget": "both",
     "difficulty": "understand",
     "type": "single",
-    "prompt": "What is the value of having an overarching question in an interview protocoP",
+    "prompt": "What is the value of having an overarching question in an interview protocol?",
     "options": [
       {
         "id": "A",
@@ -2816,9 +2646,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "A"
     ],
-    "explanation": "**Đáp án đúng: A** (It provides a focus for the interview that the interviewer keeps in mind throughout the interview.). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/su26-fe/q_35.webp",
-    "imageCaption": "Đề 02: Kì SU26 FE — Câu 35 (Đề gốc)"
+    "explanation": "**Đáp án đúng: A** (It provides a focus for the interview that the interviewer keeps in mind throughout the interview.). Overarching question là câu hỏi bao trùm giữ vai trò kim chỉ nam định hướng cho toàn bộ buổi phỏng vấn."
   },
   {
     "id": "wdu-past-exam-02-q36",
@@ -2850,9 +2678,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "B"
     ],
-    "explanation": "**Đáp án đúng: B** (To understand the needs, behaviors, and goals of users). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/su26-fe/q_36.webp",
-    "imageCaption": "Đề 02: Kì SU26 FE — Câu 36 (Đề gốc)"
+    "explanation": "**Đáp án đúng: B** (To understand the needs, behaviors, and goals of users). Mục tiêu chính của User Needs Assessment là thấu hiểu nhu cầu, hành vi và mục tiêu thực tế của người dùng."
   },
   {
     "id": "wdu-past-exam-02-q37",
@@ -2884,9 +2710,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "A"
     ],
-    "explanation": "**Đáp án đúng: A** (Qualitative research focuses on understanding in-depth user behavior and experiences, while quantitative research focuses on numerical data). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/su26-fe/q_37.webp",
-    "imageCaption": "Đề 02: Kì SU26 FE — Câu 37 (Đề gốc)"
+    "explanation": "**Đáp án đúng: A** (Qualitative research focuses on understanding in-depth user behavior and experiences, while quantitative research focuses on numerical data). Nghiên cứu định tính (Qualitative research) tập trung vào việc thấu hiểu hành vi, động lực và trải nghiệm sâu sắc của người dùng thông qua quan sát và phỏng vấn."
   },
   {
     "id": "wdu-past-exam-02-q38",
@@ -2904,7 +2728,7 @@ export const wduPastQuestions: Question[] = [
       },
       {
         "id": "B",
-        "text": "Half of the interview will be a questionnaire, the other half will be based on an intetview protocol."
+        "text": "Half of the interview will be a questionnaire, the other half will be based on an interview protocol."
       },
       {
         "id": "C",
@@ -2912,15 +2736,13 @@ export const wduPastQuestions: Question[] = [
       },
       {
         "id": "D",
-        "text": "The interviewer and the interview participant should each expect to speak about half of the time. QESxam"
+        "text": "The interviewer and the interview participant should each expect to speak about half of the time."
       }
     ],
     "correctOptionIds": [
       "C"
     ],
-    "explanation": "**Đáp án đúng: C** (While the interviewer uses an interview protocol as a guideline, the interview itself will often go off-script.). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/su26-fe/q_38.webp",
-    "imageCaption": "Đề 02: Kì SU26 FE — Câu 38 (Đề gốc)"
+    "explanation": "**Đáp án đúng: C** (While the interviewer uses an interview protocol as a guideline, the interview itself will often go off-script.). Điểm đặc trưng của phỏng vấn bán cấu trúc là có bộ câu hỏi khung nhưng người phỏng vấn thường linh hoạt đi ngoài kịch bản (off-script) theo mạch chia sẻ."
   },
   {
     "id": "wdu-past-exam-02-q39",
@@ -2952,9 +2774,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "D"
     ],
-    "explanation": "**Đáp án đúng: D** (Socio-technical extraction.). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/su26-fe/q_39.webp",
-    "imageCaption": "Đề 02: Kì SU26 FE — Câu 39 (Đề gốc)"
+    "explanation": "**Đáp án đúng: D** (Socio-technical extraction.). Nghiên cứu định tính (Qualitative research) tập trung vào việc thấu hiểu hành vi, động lực và trải nghiệm sâu sắc của người dùng thông qua quan sát và phỏng vấn."
   },
   {
     "id": "wdu-past-exam-02-q40",
@@ -2986,9 +2806,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "D"
     ],
-    "explanation": "**Đáp án đúng: D** (Be willing to move notes and re-form clusters.). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/su26-fe/q_40.webp",
-    "imageCaption": "Đề 02: Kì SU26 FE — Câu 40 (Đề gốc)"
+    "explanation": "**Đáp án đúng: D** (Be willing to move notes and re-form clusters.). Khi tạo nhóm trên Affinity Wall, cần linh hoạt di chuyển các ghi chú và tái cấu trúc nhóm (re-form clusters) khi phát hiện mối liên hệ mới."
   },
   {
     "id": "wdu-past-exam-02-q41",
@@ -2998,7 +2816,7 @@ export const wduPastQuestions: Question[] = [
     "examTarget": "both",
     "difficulty": "understand",
     "type": "single",
-    "prompt": "Which characteristic is least important when selecting a location for conducting a user testo",
+    "prompt": "Which characteristic is least important when selecting a location for conducting a user test?",
     "options": [
       {
         "id": "A",
@@ -3020,9 +2838,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "C"
     ],
-    "explanation": "**Đáp án đúng: C** (Exclusively reserved for usability testing). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/su26-fe/q_41.webp",
-    "imageCaption": "Đề 02: Kì SU26 FE — Câu 41 (Đề gốc)"
+    "explanation": "**Đáp án đúng: C** (Exclusively reserved for usability testing). Phòng kiểm thử cần yên tĩnh, riêng tư và ít xao nhãng, nhưng không bắt buộc phải là phòng dành riêng độc quyền chỉ cho usability testing."
   },
   {
     "id": "wdu-past-exam-02-q42",
@@ -3032,7 +2848,7 @@ export const wduPastQuestions: Question[] = [
     "examTarget": "both",
     "difficulty": "understand",
     "type": "single",
-    "prompt": "Which of the following refers to the range of characteristics that describe how your participants may vary from one anotherO",
+    "prompt": "Which of the following refers to the range of characteristics that describe how your participants may vary from one another?",
     "options": [
       {
         "id": "A",
@@ -3054,9 +2870,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "C"
     ],
-    "explanation": "**Đáp án đúng: C** (Diversity dimensions). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/su26-fe/q_42.webp",
-    "imageCaption": "Đề 02: Kì SU26 FE — Câu 42 (Đề gốc)"
+    "explanation": "**Đáp án đúng: C** (Diversity dimensions). Diversity dimensions (các chiều đa dạng) mô tả sự khác biệt về đặc điểm giữa các nhóm người tham gia kiểm thử."
   },
   {
     "id": "wdu-past-exam-02-q43",
@@ -3066,7 +2880,7 @@ export const wduPastQuestions: Question[] = [
     "examTarget": "both",
     "difficulty": "understand",
     "type": "single",
-    "prompt": "Which of the following would you typically not include in a debrief interviewO",
+    "prompt": "Which of the following would you typically not include in a debrief interview?",
     "options": [
       {
         "id": "A",
@@ -3088,9 +2902,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "C"
     ],
-    "explanation": "**Đáp án đúng: C** (Demographic questions like age, gender, and education level). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/su26-fe/q_43.webp",
-    "imageCaption": "Đề 02: Kì SU26 FE — Câu 43 (Đề gốc)"
+    "explanation": "**Đáp án đúng: C** (Demographic questions like age, gender, and education level). Thông tin nhân khẩu học (tuổi, giới tính, học vấn) nên hỏi ở bước sàng lọc/trước khi test, không để đến buổi debrief sau khi test."
   },
   {
     "id": "wdu-past-exam-02-q44",
@@ -3112,7 +2924,7 @@ export const wduPastQuestions: Question[] = [
       },
       {
         "id": "C",
-        "text": "Noti$' participants as soon as they have met each task's success criteria"
+        "text": "Notify participants as soon as they have met each task's success criteria"
       },
       {
         "id": "D",
@@ -3122,9 +2934,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "C"
     ],
-    "explanation": "**Đáp án đúng: C** (Noti$' participants as soon as they have met each task's success criteria). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/su26-fe/q_44.webp",
-    "imageCaption": "Đề 02: Kì SU26 FE — Câu 44 (Đề gốc)"
+    "explanation": "**Đáp án đúng: C** (Notify participants as soon as they have met each task's success criteria). Không nên thông báo cho người tham gia ngay khi họ đạt tiêu chí hoàn thành từng task, vì điều đó làm lộ cấu trúc đánh giá và ảnh hưởng hành vi tự nhiên."
   },
   {
     "id": "wdu-past-exam-02-q45",
@@ -3134,7 +2944,7 @@ export const wduPastQuestions: Question[] = [
     "examTarget": "both",
     "difficulty": "understand",
     "type": "single",
-    "prompt": "Designers often refer to the notion of the \"design space.\" What does this term refer too",
+    "prompt": "Designers often refer to the notion of the \"design space.\" What does this term refer to?",
     "options": [
       {
         "id": "A",
@@ -3156,9 +2966,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "D"
     ],
-    "explanation": "**Đáp án đúng: D** (The range of alternative ways that a design solution can work). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/su26-fe/q_45.webp",
-    "imageCaption": "Đề 02: Kì SU26 FE — Câu 45 (Đề gốc)"
+    "explanation": "**Đáp án đúng: D** (The range of alternative ways that a design solution can work). \"Design space\" (không gian thiết kế) là tập hợp tất cả các phương án khả dĩ mà một giải pháp thiết kế có thể vận hành."
   },
   {
     "id": "wdu-past-exam-02-q46",
@@ -3190,9 +2998,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "C"
     ],
-    "explanation": "**Đáp án đúng: C** (Dedicated only for conducting user tests). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/su26-fe/q_46.webp",
-    "imageCaption": "Đề 02: Kì SU26 FE — Câu 46 (Đề gốc)"
+    "explanation": "**Đáp án đúng: C** (Dedicated only for conducting user tests). Địa điểm kiểm thử cần riêng tư, yên tĩnh và không bị làm phiền, nhưng không nhất thiết phải là phòng chỉ dùng duy nhất cho user testing."
   },
   {
     "id": "wdu-past-exam-02-q47",
@@ -3202,7 +3008,7 @@ export const wduPastQuestions: Question[] = [
     "examTarget": "both",
     "difficulty": "understand",
     "type": "multiple",
-    "prompt": "Imagine a new shopping website named Nomaza.com. Nomaza.com offers a wide range of products. Which of the following might be a reasonable goal for a Nomaza.com user testo (choose all that apply)",
+    "prompt": "Imagine a new shopping website named Nomaza.com. Nomaza.com offers a wide range of products. Which of the following might be a reasonable goal for a Nomaza.com user test? (choose all that apply)",
     "options": [
       {
         "id": "A",
@@ -3210,24 +3016,22 @@ export const wduPastQuestions: Question[] = [
       },
       {
         "id": "B",
-        "text": "How likely are first-time users of Nomaza.com to return for a second visito"
+        "text": "How likely are first-time users of Nomaza.com to return for a second visit?"
       },
       {
         "id": "C",
-        "text": "Are novice Internet shoppers able to complete the checkout process on Nomaza.comO"
+        "text": "Are novice Internet shoppers able to complete the checkout process on Nomaza.com?"
       },
       {
         "id": "D",
-        "text": "Can people find stuff they want on Nomaza.com? 1)"
+        "text": "Can people find stuff they want on Nomaza.com?"
       }
     ],
     "correctOptionIds": [
       "A",
       "C"
     ],
-    "explanation": "**Đáp án đúng: A, C** (Can experienced online shoppers use Nomaza.com to find and purchase household items?). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/su26-fe/q_47.webp",
-    "imageCaption": "Đề 02: Kì SU26 FE — Câu 47 (Đề gốc)"
+    "explanation": "**Đáp án đúng: A, C** (Can experienced online shoppers use Nomaza.com to find and purchase household items?; Are novice Internet shoppers able to complete the checkout process on Nomaza.com?). Mục tiêu kiểm thử khả dụng (usability test) đánh giá khả năng hoàn thành tác vụ thực tế của người dùng mục tiêu (tìm, mua hàng và thanh toán trên Nomaza.com)."
   },
   {
     "id": "wdu-past-exam-02-q48",
@@ -3237,7 +3041,7 @@ export const wduPastQuestions: Question[] = [
     "examTarget": "both",
     "difficulty": "understand",
     "type": "single",
-    "prompt": "When reporting an issue found through user testing you should repott all of the following EXCEPT:",
+    "prompt": "When reporting an issue found through user testing you should report all of the following EXCEPT:",
     "options": [
       {
         "id": "A",
@@ -3263,9 +3067,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "E"
     ],
-    "explanation": "**Đáp án đúng: E** (The names of the participants who encountered them). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/su26-fe/q_48.webp",
-    "imageCaption": "Đề 02: Kì SU26 FE — Câu 48 (Đề gốc)"
+    "explanation": "**Đáp án đúng: E** (The names of the participants who encountered them). Báo cáo lỗi usability cần nêu rõ mô tả lỗi, bằng chứng, mức độ nghiêm trọng (severity) và khuyến nghị — KHÔNG bao giờ ghi tên người tham gia (bảo mật danh tính)."
   },
   {
     "id": "wdu-past-exam-02-q49",
@@ -3275,7 +3077,7 @@ export const wduPastQuestions: Question[] = [
     "examTarget": "both",
     "difficulty": "understand",
     "type": "single",
-    "prompt": "Which method is primarily used for summative usability testing to evaluate the overall performance of a designO",
+    "prompt": "Which method is primarily used for summative usability testing to evaluate the overall performance of a design?",
     "options": [
       {
         "id": "A",
@@ -3287,7 +3089,7 @@ export const wduPastQuestions: Question[] = [
       },
       {
         "id": "C",
-        "text": "Comparative AIB Testing"
+        "text": "Comparative A/B Testing"
       },
       {
         "id": "D",
@@ -3297,9 +3099,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "C"
     ],
-    "explanation": "**Đáp án đúng: C** (Comparative AIB Testing). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/su26-fe/q_49.webp",
-    "imageCaption": "Đề 02: Kì SU26 FE — Câu 49 (Đề gốc)"
+    "explanation": "**Đáp án đúng: C** (Comparative A/B Testing). Comparative A/B Testing thường dùng trong kiểm thử tổng kết (summative) để so sánh và đánh giá hiệu năng tổng thể giữa các phương án."
   },
   {
     "id": "wdu-past-exam-02-q50",
@@ -3323,9 +3123,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "B"
     ],
-    "explanation": "**Đáp án đúng: B** (False). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/su26-fe/q_50.webp",
-    "imageCaption": "Đề 02: Kì SU26 FE — Câu 50 (Đề gốc)"
+    "explanation": "**Đáp án đúng: B** (False). Sai. Nghiên cứu hình thành (formative research) kết hợp linh hoạt nhiều phương pháp khác nhau tùy bối cảnh, không có một bộ phương pháp cố định duy nhất."
   },
   {
     "id": "wdu-past-exam-03-q01",
@@ -3357,9 +3155,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "A"
     ],
-    "explanation": "**Đáp án đúng: A** (It has no single clear solution). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/sp26-fe-re/q_01.webp",
-    "imageCaption": "Đề 03: Kì SP26 RE — Câu 1 (Đề gốc)"
+    "explanation": "**Đáp án đúng: A** (It has no single clear solution). Vấn đề 'Wicked' (nan giải) trong thiết kế là vấn đề phức tạp, không có một lời giải duy nhất đúng rõ ràng."
   },
   {
     "id": "wdu-past-exam-03-q02",
@@ -3391,9 +3187,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "C"
     ],
-    "explanation": "**Đáp án đúng: C** (The standards used to evaluate different design options). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/sp26-fe-re/q_02.webp",
-    "imageCaption": "Đề 03: Kì SP26 RE — Câu 2 (Đề gốc)"
+    "explanation": "**Đáp án đúng: C** (The standards used to evaluate different design options). Trong khung QOC (Questions, Options, Criteria), Criteria là các tiêu chuẩn/tiêu chí dùng để đánh giá và so sánh các phương án thiết kế (Options)."
   },
   {
     "id": "wdu-past-exam-03-q03",
@@ -3425,9 +3219,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "D"
     ],
-    "explanation": "**Đáp án đúng: D** (Is the color scheme visually appealing?). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/sp26-fe-re/q_03.webp",
-    "imageCaption": "Đề 03: Kì SP26 RE — Câu 3 (Đề gốc)"
+    "explanation": "**Đáp án đúng: D** (Is the color scheme visually appealing?). Wireframe tập trung vào bố cục (layout), thành phần chức năng và điều hướng ở mức độ phác thảo; nó KHÔNG dùng để đánh giá tính thẩm mỹ của bảng màu (color scheme)."
   },
   {
     "id": "wdu-past-exam-03-q04",
@@ -3459,9 +3251,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "D"
     ],
-    "explanation": "**Đáp án đúng: D** (Current values of all system inputs and variables, and rules for operating on those values). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/sp26-fe-re/q_04.webp",
-    "imageCaption": "Đề 03: Kì SP26 RE — Câu 4 (Đề gốc)"
+    "explanation": "**Đáp án đúng: D** (Current values of all system inputs and variables, and rules for operating on those values). Trạng thái hệ thống (System's state) bao gồm giá trị hiện tại của mọi đầu vào/biến số và các quy tắc vận hành trên các giá trị đó."
   },
   {
     "id": "wdu-past-exam-03-q05",
@@ -3485,9 +3275,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "B"
     ],
-    "explanation": "**Đáp án đúng: B** (False). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/sp26-fe-re/q_05.webp",
-    "imageCaption": "Đề 03: Kì SP26 RE — Câu 5 (Đề gốc)"
+    "explanation": "**Đáp án đúng: B** (False). Sai. Ngoài dữ liệu người dùng nhập trực tiếp, UX designer còn phải thiết kế cho các đầu vào thụ động (passive input) và ngữ cảnh."
   },
   {
     "id": "wdu-past-exam-03-q06",
@@ -3519,9 +3307,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "B"
     ],
-    "explanation": "**Đáp án đúng: B** (Framing, exploring, refining, finalizing). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/sp26-fe-re/q_06.webp",
-    "imageCaption": "Đề 03: Kì SP26 RE — Câu 6 (Đề gốc)"
+    "explanation": "**Đáp án đúng: B** (Framing, exploring, refining, finalizing). 4 giai đoạn chính của quy trình thiết kế là: Framing (định khung vấn đề), Exploring (khám phá), Refining (tinh chỉnh) và Finalizing (hoàn thiện)."
   },
   {
     "id": "wdu-past-exam-03-q07",
@@ -3553,9 +3339,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "C"
     ],
-    "explanation": "**Đáp án đúng: C** (Picture taken by the user using the phone camera). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/sp26-fe-re/q_07.webp",
-    "imageCaption": "Đề 03: Kì SP26 RE — Câu 7 (Đề gốc)"
+    "explanation": "**Đáp án đúng: C** (Picture taken by the user using the phone camera). Passive input (đầu vào thụ động) là dữ liệu hệ thống tự thu thập từ cảm biến hoặc ngữ cảnh (vị trí GPS, thời tiết, dữ liệu sức khỏe/lịch) mà người dùng không cần thao tác trực tiếp. Ảnh do người dùng chủ động bấm chụp bằng camera là active/user-entered input."
   },
   {
     "id": "wdu-past-exam-03-q08",
@@ -3587,9 +3371,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "D"
     ],
-    "explanation": "**Đáp án đúng: D** (All of the others). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/sp26-fe-re/q_08.webp",
-    "imageCaption": "Đề 03: Kì SP26 RE — Câu 8 (Đề gốc)"
+    "explanation": "**Đáp án đúng: D** (All of the others). Để thiết kế đầu ra hiệu quả, nhà thiết kế cần biết thông tin người dùng cần, ngữ cảnh tiếp cận và nền tảng kiến thức của người dùng (tất cả các yếu tố trên)."
   },
   {
     "id": "wdu-past-exam-03-q09",
@@ -3621,9 +3403,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "B"
     ],
-    "explanation": "**Đáp án đúng: B** (Defaults are easily changed). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/sp26-fe-re/q_09.webp",
-    "imageCaption": "Đề 03: Kì SP26 RE — Câu 9 (Đề gốc)"
+    "explanation": "**Đáp án đúng: B** (Defaults are easily changed). Giá trị mặc định (Defaults) KHÔNG dễ bị người dùng thay đổi (thực tế đa số người dùng giữ nguyên mặc định), đó mới là lý do phải thiết kế defaults thật cẩn thận."
   },
   {
     "id": "wdu-past-exam-03-q10",
@@ -3651,9 +3431,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "A"
     ],
-    "explanation": "**Đáp án đúng: A** (Social determinists). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/sp26-fe-re/q_10.webp",
-    "imageCaption": "Đề 03: Kì SP26 RE — Câu 10 (Đề gốc)"
+    "explanation": "**Đáp án đúng: A** (Social determinists). Thuyết quyết định xã hội (Social determinists) cho rằng việc tiếp nhận công nghệ chủ yếu do nhu cầu của các nhóm xã hội quyết định chứ không phải do bản thân công nghệ."
   },
   {
     "id": "wdu-past-exam-03-q11",
@@ -3685,9 +3463,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "B"
     ],
-    "explanation": "**Đáp án đúng: B** (Feature detection, pattern recognition, object recognition). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/sp26-fe-re/q_11.webp",
-    "imageCaption": "Đề 03: Kì SP26 RE — Câu 11 (Đề gốc)"
+    "explanation": "**Đáp án đúng: B** (Feature detection, pattern recognition, object recognition). 3 giai đoạn của nhận thức thị giác (Visual perception) gồm: Feature detection (phát hiện đặc trưng), Pattern recognition (nhận diện mẫu) và Object recognition (nhận diện đối tượng)."
   },
   {
     "id": "wdu-past-exam-03-q12",
@@ -3719,9 +3495,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "B"
     ],
-    "explanation": "**Đáp án đúng: B** (To prioritize usability issues based on their severity). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/sp26-fe-re/q_12.webp",
-    "imageCaption": "Đề 03: Kì SP26 RE — Câu 12 (Đề gốc)"
+    "explanation": "**Đáp án đúng: B** (To prioritize usability issues based on their severity). Thang đo mức độ nghiêm trọng 4 bậc trong Heuristic Evaluation dùng để xếp hạng ưu tiên các vấn đề usability cần khắc phục."
   },
   {
     "id": "wdu-past-exam-03-q13",
@@ -3753,9 +3527,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "C"
     ],
-    "explanation": "**Đáp án đúng: C** (It ensures the product is optimized based on user feedback). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/sp26-fe-re/q_13.webp",
-    "imageCaption": "Đề 03: Kì SP26 RE — Câu 13 (Đề gốc)"
+    "explanation": "**Đáp án đúng: C** (It ensures the product is optimized based on user feedback). Tạo mẫu lặp (Iterative prototyping) giúp tối ưu hóa sản phẩm liên tục dựa trên phản hồi thực tế của người dùng."
   },
   {
     "id": "wdu-past-exam-03-q14",
@@ -3787,9 +3559,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "B"
     ],
-    "explanation": "**Đáp án đúng: B** (It violates help and documentation heuristic, as it should be concise and task-oriented). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/sp26-fe-re/q_14.webp",
-    "imageCaption": "Đề 03: Kì SP26 RE — Câu 14 (Đề gốc)"
+    "explanation": "**Đáp án đúng: B** (It violates help and documentation heuristic, as it should be concise and task-oriented). Tài liệu hướng dẫn quá dài và không tập trung vào tác vụ vi phạm nguyên tắc 'Help and documentation' của Nielsen (cần súc tích, dễ tìm và hướng vào tác vụ)."
   },
   {
     "id": "wdu-past-exam-03-q15",
@@ -3821,9 +3591,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "A"
     ],
-    "explanation": "**Đáp án đúng: A** (Testing ideas, assessing user needs, and reflecting on the design). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/sp26-fe-re/q_15.webp",
-    "imageCaption": "Đề 03: Kì SP26 RE — Câu 15 (Đề gốc)"
+    "explanation": "**Đáp án đúng: A** (Testing ideas, assessing user needs, and reflecting on the design). Prototype giúp nhà thiết kế kiểm nghiệm ý tưởng, đánh giá nhu cầu người dùng và chiêm nghiệm lại thiết kế."
   },
   {
     "id": "wdu-past-exam-03-q16",
@@ -3855,9 +3623,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "C"
     ],
-    "explanation": "**Đáp án đúng: C** (Allow users to start using core features immediately without registration). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/sp26-fe-re/q_16.webp",
-    "imageCaption": "Đề 03: Kì SP26 RE — Câu 16 (Đề gốc)"
+    "explanation": "**Đáp án đúng: C** (Allow users to start using core features immediately without registration). Để tăng tính dễ tiếp nhận (adoptability) khi onboarding, hãy cho phép người dùng trải nghiệm các tính năng cốt lõi ngay mà không bắt buộc đăng ký tài khoản rườm rà."
   },
   {
     "id": "wdu-past-exam-03-q17",
@@ -3889,9 +3655,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "C"
     ],
-    "explanation": "**Đáp án đúng: C** (Consistency principle). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/sp26-fe-re/q_17.webp",
-    "imageCaption": "Đề 03: Kì SP26 RE — Câu 17 (Đề gốc)"
+    "explanation": "**Đáp án đúng: C** (Consistency principle). Nguyên tắc nhất quán (Consistency principle) đảm bảo các thành phần tương tự có hình thức và hành vi giống nhau trên toàn hệ thống."
   },
   {
     "id": "wdu-past-exam-03-q18",
@@ -3923,9 +3687,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "B"
     ],
-    "explanation": "**Đáp án đúng: B** (Value, Usability, Adaptability and Desirability). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/sp26-fe-re/q_18.webp",
-    "imageCaption": "Đề 03: Kì SP26 RE — Câu 18 (Đề gốc)"
+    "explanation": "**Đáp án đúng: B** (Value, Usability, Adaptability and Desirability). 4 yếu tố cốt lõi của Trải nghiệm người dùng (UX) trong khóa học gồm: Value (Giá trị), Usability (Tính khả dụng), Adoptability/Adaptability (Khả năng tiếp nhận) và Desirability (Tính hấp dẫn)."
   },
   {
     "id": "wdu-past-exam-03-q19",
@@ -3957,9 +3719,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "B"
     ],
-    "explanation": "**Đáp án đúng: B** (To create user-centered designs). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/sp26-fe-re/q_19.webp",
-    "imageCaption": "Đề 03: Kì SP26 RE — Câu 19 (Đề gốc)"
+    "explanation": "**Đáp án đúng: B** (To create user-centered designs). Lợi ích cốt lõi của Persona là giữ cho quá trình thiết kế luôn lấy người dùng làm trung tâm (user-centered design)."
   },
   {
     "id": "wdu-past-exam-03-q20",
@@ -3985,15 +3745,13 @@ export const wduPastQuestions: Question[] = [
       },
       {
         "id": "D",
-        "text": "support \"undo\" and \"redo\"\" to help users recover from mistakes"
+        "text": "support \"undo\" and \"redo\" to help users recover from mistakes"
       }
     ],
     "correctOptionIds": [
       "D"
     ],
-    "explanation": "**Đáp án đúng: D** (support \"undo\" and \"redo\"\" to help users recover from mistakes). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/sp26-fe-re/q_20.webp",
-    "imageCaption": "Đề 03: Kì SP26 RE — Câu 20 (Đề gốc)"
+    "explanation": "**Đáp án đúng: D** (support \"undo\" and \"redo\" to help users recover from mistakes). Vì người dùng thường học bằng cách thử và sai (trial and error), hệ thống cần hỗ trợ Undo và Redo để họ dễ dàng khôi phục khi nhầm lẫn."
   },
   {
     "id": "wdu-past-exam-03-q21",
@@ -4025,9 +3783,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "A"
     ],
-    "explanation": "**Đáp án đúng: A** (Enhancing participant engagement). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/sp26-fe-re/q_21.webp",
-    "imageCaption": "Đề 03: Kì SP26 RE — Câu 21 (Đề gốc)"
+    "explanation": "**Đáp án đúng: A** (Enhancing participant engagement). Áp dụng thiết kế lấy người dùng làm trung tâm khi tạo khảo sát giúp tăng sự hứng thú và mức độ tham gia (engagement) của người trả lời."
   },
   {
     "id": "wdu-past-exam-03-q22",
@@ -4059,9 +3815,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "C"
     ],
-    "explanation": "**Đáp án đúng: C** (To gather data from users who best represent the intended audience). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/sp26-fe-re/q_22.webp",
-    "imageCaption": "Đề 03: Kì SP26 RE — Câu 22 (Đề gốc)"
+    "explanation": "**Đáp án đúng: C** (To gather data from users who best represent the intended audience). Xác định đúng quần thể mục tiêu giúp thu thập dữ liệu từ những người thực sự đại diện cho đối tượng sử dụng sản phẩm."
   },
   {
     "id": "wdu-past-exam-03-q23",
@@ -4093,9 +3847,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "B"
     ],
-    "explanation": "**Đáp án đúng: B** (Instrument). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/sp26-fe-re/q_23.webp",
-    "imageCaption": "Đề 03: Kì SP26 RE — Câu 23 (Đề gốc)"
+    "explanation": "**Đáp án đúng: B** (Instrument). Trong nghiên cứu khảo sát, Instrument (công cụ đo) là bộ câu hỏi thực tế dùng để hỏi người tham gia."
   },
   {
     "id": "wdu-past-exam-03-q24",
@@ -4127,9 +3879,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "C"
     ],
-    "explanation": "**Đáp án đúng: C** (By keeping surveys simple, clear, and to the point). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/sp26-fe-re/q_24.webp",
-    "imageCaption": "Đề 03: Kì SP26 RE — Câu 24 (Đề gốc)"
+    "explanation": "**Đáp án đúng: C** (By keeping surveys simple, clear, and to the point). Giữ khảo sát ngắn gọn, rõ ràng và đi thẳng vào trọng tâm giúp giảm tải nhận thức (cognitive burden) cho người tham gia."
   },
   {
     "id": "wdu-past-exam-03-q25",
@@ -4161,9 +3911,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "B"
     ],
-    "explanation": "**Đáp án đúng: B** (By allowing researchers to gather feedback from participants across multiple locations). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/sp26-fe-re/q_25.webp",
-    "imageCaption": "Đề 03: Kì SP26 RE — Câu 25 (Đề gốc)"
+    "explanation": "**Đáp án đúng: B** (By allowing researchers to gather feedback from participants across multiple locations). Kiểm thử từ xa (Remote testing) cho phép tiếp cận người tham gia ở nhiều vị trí địa lý khác nhau, tăng tính đa dạng mẫu."
   },
   {
     "id": "wdu-past-exam-03-q26",
@@ -4195,9 +3943,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "C"
     ],
-    "explanation": "**Đáp án đúng: C** (Avoid labeling response categories). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/sp26-fe-re/q_26.webp",
-    "imageCaption": "Đề 03: Kì SP26 RE — Câu 26 (Đề gốc)"
+    "explanation": "**Đáp án đúng: C** (Avoid labeling response categories). Khi thiết kế câu hỏi đóng thứ bậc (ordinal closed-ended), cần dán nhãn rõ ràng cho các mức độ (tránh bỏ qua nhãn gây hiểu nhầm)."
   },
   {
     "id": "wdu-past-exam-03-q27",
@@ -4229,9 +3975,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "C"
     ],
-    "explanation": "**Đáp án đúng: C** (Sampling frame). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/sp26-fe-re/q_27.webp",
-    "imageCaption": "Đề 03: Kì SP26 RE — Câu 27 (Đề gốc)"
+    "explanation": "**Đáp án đúng: C** (Sampling frame). Chi phí (Cost), gánh nặng người trả lời (Respondent burden) và độ linh hoạt (Flexibility) là các chiều đánh giá phương thức khảo sát; Sampling frame không phải chiều của survey modes."
   },
   {
     "id": "wdu-past-exam-03-q28",
@@ -4263,9 +4007,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "C"
     ],
-    "explanation": "**Đáp án đúng: C** (They allow for quick data collection from a broad audience). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/sp26-fe-re/q_28.webp",
-    "imageCaption": "Đề 03: Kì SP26 RE — Câu 28 (Đề gốc)"
+    "explanation": "**Đáp án đúng: C** (They allow for quick data collection from a broad audience). Khảo sát trực tuyến (Online surveys) giúp thu thập dữ liệu nhanh chóng từ một lượng lớn đối tượng trên phạm vi rộng."
   },
   {
     "id": "wdu-past-exam-03-q29",
@@ -4297,9 +4039,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "C"
     ],
-    "explanation": "**Đáp án đúng: C** (Measurement error). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/sp26-fe-re/q_29.webp",
-    "imageCaption": "Đề 03: Kì SP26 RE — Câu 29 (Đề gốc)"
+    "explanation": "**Đáp án đúng: C** (Measurement error). Measurement error (sai số đo lường) xảy ra khi câu hỏi không đo lường đúng khái niệm mà nhà nghiên cứu muốn tìm hiểu."
   },
   {
     "id": "wdu-past-exam-03-q30",
@@ -4331,9 +4071,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "B"
     ],
-    "explanation": "**Đáp án đúng: B** (For accurate data). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/sp26-fe-re/q_30.webp",
-    "imageCaption": "Đề 03: Kì SP26 RE — Câu 30 (Đề gốc)"
+    "explanation": "**Đáp án đúng: B** (For accurate data). Tối đa hóa sự rõ ràng và giảm thời gian làm khảo sát giúp người trả lời ít mệt mỏi/bỏ cuộc, từ đó thu được dữ liệu chính xác hơn."
   },
   {
     "id": "wdu-past-exam-03-q31",
@@ -4365,9 +4103,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "B"
     ],
-    "explanation": "**Đáp án đúng: B** (To understand the needs, behaviors, and goals of users). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/sp26-fe-re/q_31.webp",
-    "imageCaption": "Đề 03: Kì SP26 RE — Câu 31 (Đề gốc)"
+    "explanation": "**Đáp án đúng: B** (To understand the needs, behaviors, and goals of users). Mục tiêu chính của User Needs Assessment là thấu hiểu nhu cầu, hành vi và mục tiêu thực tế của người dùng."
   },
   {
     "id": "wdu-past-exam-03-q32",
@@ -4377,7 +4113,7 @@ export const wduPastQuestions: Question[] = [
     "examTarget": "both",
     "difficulty": "understand",
     "type": "single",
-    "prompt": "Which of the following is worth noticing in an observation0 l. The physical context where the user is- ll- Pauses or missteps the user makes. Ill- Comments the user makes during a task-",
+    "prompt": "Which of the following is worth noticing in an observation? I. The physical context where the user is. II. Pauses or missteps the user makes. III. Comments the user makes during a task.",
     "options": [
       {
         "id": "A",
@@ -4399,9 +4135,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "D"
     ],
-    "explanation": "**Đáp án đúng: D** (I, II and III). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/sp26-fe-re/q_32.webp",
-    "imageCaption": "Đề 03: Kì SP26 RE — Câu 32 (Đề gốc)"
+    "explanation": "**Đáp án đúng: D** (I, II and III). Khi quan sát người dùng, cần chú ý cả bối cảnh vật lý (I), những lúc ngập ngừng/thao tác nhầm (II) và lời bình luận của người dùng (III)."
   },
   {
     "id": "wdu-past-exam-03-q33",
@@ -4433,9 +4167,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "C"
     ],
-    "explanation": "**Đáp án đúng: C** (Playing Jazz, because improvisation is required.). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/sp26-fe-re/q_33.webp",
-    "imageCaption": "Đề 03: Kì SP26 RE — Câu 33 (Đề gốc)"
+    "explanation": "**Đáp án đúng: C** (Playing Jazz, because improvisation is required.). Phỏng vấn bán cấu trúc giống như chơi nhạc Jazz vì dù có khung sườn sẵn, người phỏng vấn vẫn phải ứng biến linh hoạt theo từng tình huống."
   },
   {
     "id": "wdu-past-exam-03-q34",
@@ -4445,7 +4177,7 @@ export const wduPastQuestions: Question[] = [
     "examTarget": "both",
     "difficulty": "understand",
     "type": "single",
-    "prompt": "Which of the following best describes qualitative research in the context of UXO",
+    "prompt": "Which of the following best describes qualitative research in the context of UX?",
     "options": [
       {
         "id": "A",
@@ -4467,9 +4199,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "B"
     ],
-    "explanation": "**Đáp án đúng: B** (Research aimed at understanding user behaviors and motivations through observation and interviews). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/sp26-fe-re/q_34.webp",
-    "imageCaption": "Đề 03: Kì SP26 RE — Câu 34 (Đề gốc)"
+    "explanation": "**Đáp án đúng: B** (Research aimed at understanding user behaviors and motivations through observation and interviews). Nghiên cứu định tính (Qualitative research) tập trung vào việc thấu hiểu hành vi, động lực và trải nghiệm sâu sắc của người dùng thông qua quan sát và phỏng vấn."
   },
   {
     "id": "wdu-past-exam-03-q35",
@@ -4501,9 +4231,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "B"
     ],
-    "explanation": "**Đáp án đúng: B** (To organize and analyze qualitative data by grouping related observations). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/sp26-fe-re/q_35.webp",
-    "imageCaption": "Đề 03: Kì SP26 RE — Câu 35 (Đề gốc)"
+    "explanation": "**Đáp án đúng: B** (To organize and analyze qualitative data by grouping related observations). Affinity Wall (tường phân nhóm) dùng để sắp xếp và phân tích dữ liệu định tính bằng cách gom các quan sát liên quan thành từng cụm chủ đề."
   },
   {
     "id": "wdu-past-exam-03-q36",
@@ -4535,9 +4263,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "C"
     ],
-    "explanation": "**Đáp án đúng: C** (Open-ended questions). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/sp26-fe-re/q_36.webp",
-    "imageCaption": "Đề 03: Kì SP26 RE — Câu 36 (Đề gốc)"
+    "explanation": "**Đáp án đúng: C** (Open-ended questions). Câu hỏi mở (Open-ended questions) khuyến khích người trả lời chia sẻ chi tiết quan điểm và trải nghiệm thay vì chỉ chọn có/không."
   },
   {
     "id": "wdu-past-exam-03-q37",
@@ -4569,9 +4295,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "B"
     ],
-    "explanation": "**Đáp án đúng: B** (Can you tell me about the most recent time when you used a GPS device?). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/sp26-fe-re/q_37.webp",
-    "imageCaption": "Đề 03: Kì SP26 RE — Câu 37 (Đề gốc)"
+    "explanation": "**Đáp án đúng: B** (Can you tell me about the most recent time when you used a GPS device?). \"Can you tell me about the most recent time when you used a GPS device?\" là câu hỏi mở trung lập, gợi cho người dùng kể lại trải nghiệm thực tế gần nhất."
   },
   {
     "id": "wdu-past-exam-03-q38",
@@ -4581,7 +4305,7 @@ export const wduPastQuestions: Question[] = [
     "examTarget": "both",
     "difficulty": "understand",
     "type": "single",
-    "prompt": "After conducting interviews and observations, a UX researcher identifies conflicting user needs- What is an appropriate next stepo",
+    "prompt": "After conducting interviews and observations, a UX researcher identifies conflicting user needs- What is an appropriate next step?",
     "options": [
       {
         "id": "A",
@@ -4603,9 +4327,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "C"
     ],
-    "explanation": "**Đáp án đúng: C** (Re-examine the data and possibly conduct follow-up research to understand the conflicts). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/sp26-fe-re/q_38.webp",
-    "imageCaption": "Đề 03: Kì SP26 RE — Câu 38 (Đề gốc)"
+    "explanation": "**Đáp án đúng: C** (Re-examine the data and possibly conduct follow-up research to understand the conflicts). Khi gặp nhu cầu mâu thuẫn giữa các người dùng, cần xem xét lại dữ liệu và thực hiện nghiên cứu bổ sung để hiểu rõ nguyên nhân xung đột."
   },
   {
     "id": "wdu-past-exam-03-q39",
@@ -4637,9 +4359,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "B"
     ],
-    "explanation": "**Đáp án đúng: B** (They balance prepared questions with flexibility to explore new insights). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/sp26-fe-re/q_39.webp",
-    "imageCaption": "Đề 03: Kì SP26 RE — Câu 39 (Đề gốc)"
+    "explanation": "**Đáp án đúng: B** (They balance prepared questions with flexibility to explore new insights). Đặc trưng của phỏng vấn bán cấu trúc là cân bằng giữa các câu hỏi chuẩn bị sẵn với sự linh hoạt để khai thác góc nhìn mới."
   },
   {
     "id": "wdu-past-exam-03-q40",
@@ -4671,9 +4391,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "C"
     ],
-    "explanation": "**Đáp án đúng: C** (Qualitative). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/sp26-fe-re/q_40.webp",
-    "imageCaption": "Đề 03: Kì SP26 RE — Câu 40 (Đề gốc)"
+    "explanation": "**Đáp án đúng: C** (Qualitative). Nghiên cứu định tính (Qualitative) phù hợp nhất để thu thập những góc nhìn sâu sắc dạng tường thuật (narrative-based insights) từ người dùng."
   },
   {
     "id": "wdu-past-exam-03-q41",
@@ -4705,9 +4423,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "D"
     ],
-    "explanation": "**Đáp án đúng: D** (You plan to invite multiple stakeholders to observe the test sessions). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/sp26-fe-re/q_41.webp",
-    "imageCaption": "Đề 03: Kì SP26 RE — Câu 41 (Đề gốc)"
+    "explanation": "**Đáp án đúng: D** (You plan to invite multiple stakeholders to observe the test sessions). Phòng lab có phòng quan sát tách biệt rất hữu ích khi mời nhiều bên liên quan (stakeholders) cùng theo dõi buổi test mà không làm phân tâm người tham gia."
   },
   {
     "id": "wdu-past-exam-03-q42",
@@ -4739,9 +4455,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "B"
     ],
-    "explanation": "**Đáp án đúng: B** (Moderator). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/sp26-fe-re/q_42.webp",
-    "imageCaption": "Đề 03: Kì SP26 RE — Câu 42 (Đề gốc)"
+    "explanation": "**Đáp án đúng: B** (Moderator). Moderator (người điều phối) là người đón tiếp, hướng dẫn và giao tiếp với người tham gia trong suốt buổi kiểm thử."
   },
   {
     "id": "wdu-past-exam-03-q43",
@@ -4765,9 +4479,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "B"
     ],
-    "explanation": "**Đáp án đúng: B** (False). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/sp26-fe-re/q_43.webp",
-    "imageCaption": "Đề 03: Kì SP26 RE — Câu 43 (Đề gốc)"
+    "explanation": "**Đáp án đúng: B** (False). Sai. Ghi hình màn hình rất quan trọng để xem lại chi tiết tương tác mà ghi chép tay không thể bắt kịp hết."
   },
   {
     "id": "wdu-past-exam-03-q44",
@@ -4799,9 +4511,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "C"
     ],
-    "explanation": "**Đáp án đúng: C** (Demographic questions like age, gender, and education level). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/sp26-fe-re/q_44.webp",
-    "imageCaption": "Đề 03: Kì SP26 RE — Câu 44 (Đề gốc)"
+    "explanation": "**Đáp án đúng: C** (Demographic questions like age, gender, and education level). Thông tin nhân khẩu học (tuổi, giới tính, học vấn) nên hỏi ở bước sàng lọc/trước khi test, không để đến buổi debrief sau khi test."
   },
   {
     "id": "wdu-past-exam-03-q45",
@@ -4833,9 +4543,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "C"
     ],
-    "explanation": "**Đáp án đúng: C** (Selecting and developing the tasks that you will ask users to perform). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/sp26-fe-re/q_45.webp",
-    "imageCaption": "Đề 03: Kì SP26 RE — Câu 45 (Đề gốc)"
+    "explanation": "**Đáp án đúng: C** (Selecting and developing the tasks that you will ask users to perform). Chọn lọc và xây dựng bộ nhiệm vụ (tasks) cho người dùng thực hiện là phần quan trọng và khó nhất khi thiết kế user test."
   },
   {
     "id": "wdu-past-exam-03-q46",
@@ -4875,9 +4583,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "E"
     ],
-    "explanation": "**Đáp án đúng: E** (All of the others). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/sp26-fe-re/q_46.webp",
-    "imageCaption": "Đề 03: Kì SP26 RE — Câu 46 (Đề gốc)"
+    "explanation": "**Đáp án đúng: E** (All of the others). Phỏng vấn, quan sát, hỏi người thân bạn bè và nhóm đồng thiết kế đều có thể áp dụng trong formative research (All of the others)."
   },
   {
     "id": "wdu-past-exam-03-q47",
@@ -4901,9 +4607,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "A"
     ],
-    "explanation": "**Đáp án đúng: A** (True). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/sp26-fe-re/q_47.webp",
-    "imageCaption": "Đề 03: Kì SP26 RE — Câu 47 (Đề gốc)"
+    "explanation": "**Đáp án đúng: A** (True). Đúng. Xác định phạm vi vấn đề (Problem scoping) là bước nền tảng không thể thiếu của quy trình thiết kế."
   },
   {
     "id": "wdu-past-exam-03-q48",
@@ -4913,7 +4617,7 @@ export const wduPastQuestions: Question[] = [
     "examTarget": "both",
     "difficulty": "understand",
     "type": "single",
-    "prompt": "Which of the following best describes the role of a participant in a user testo",
+    "prompt": "Which of the following best describes the role of a participant in a user test?",
     "options": [
       {
         "id": "A",
@@ -4935,9 +4639,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "C"
     ],
-    "explanation": "**Đáp án đúng: C** (They are partners with the researchers administering the test, working with together to find flaws in the system design). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/sp26-fe-re/q_48.webp",
-    "imageCaption": "Đề 03: Kì SP26 RE — Câu 48 (Đề gốc)"
+    "explanation": "**Đáp án đúng: C** (They are partners with the researchers administering the test, working with together to find flaws in the system design). Người tham gia kiểm thử đóng vai trò như đối tác đồng hành cùng nhà nghiên cứu để tìm ra các điểm yếu của thiết kế hệ thống (không phải để đánh giá năng lực của họ)."
   },
   {
     "id": "wdu-past-exam-03-q49",
@@ -4961,9 +4663,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "B"
     ],
-    "explanation": "**Đáp án đúng: B** (False). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/sp26-fe-re/q_49.webp",
-    "imageCaption": "Đề 03: Kì SP26 RE — Câu 49 (Đề gốc)"
+    "explanation": "**Đáp án đúng: B** (False). Sai. UX Researcher chính là người đánh giá và gán mức độ nghiêm trọng (severity) cho các lỗi usability phát hiện được."
   },
   {
     "id": "wdu-past-exam-03-q50",
@@ -4995,9 +4695,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "C"
     ],
-    "explanation": "**Đáp án đúng: C** (To mirror real behavior and allow measurable outcomes). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/sp26-fe-re/q_50.webp",
-    "imageCaption": "Đề 03: Kì SP26 RE — Câu 50 (Đề gốc)"
+    "explanation": "**Đáp án đúng: C** (To mirror real behavior and allow measurable outcomes). Nhiệm vụ kiểm thử cần sát thực tế để phản ánh đúng hành vi tự nhiên và có thể kiểm chứng/đo lường kết quả khách quan."
   },
   {
     "id": "wdu-past-exam-04-q01",
@@ -5029,9 +4727,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "B"
     ],
-    "explanation": "**Đáp án đúng: B** (Designers repeat and refine ideas). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/sp26-fe/q_01.webp",
-    "imageCaption": "Đề 04: Kì SP26 FE — Câu 1 (Đề gốc)"
+    "explanation": "**Đáp án đúng: B** (Designers repeat and refine ideas). Quy trình thiết kế mang tính lặp (iterative) nghĩa là nhà thiết kế liên tục thử nghiệm, lặp lại và tinh chỉnh ý tưởng qua từng vòng phản hồi."
   },
   {
     "id": "wdu-past-exam-04-q02",
@@ -5063,9 +4759,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "A"
     ],
-    "explanation": "**Đáp án đúng: A** (Stimulates creativity and diverse perspectives). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/sp26-fe/q_02.webp",
-    "imageCaption": "Đề 04: Kì SP26 FE — Câu 2 (Đề gốc)"
+    "explanation": "**Đáp án đúng: A** (Stimulates creativity and diverse perspectives). Brainstorming theo nhóm giúp kích thích sự sáng tạo và mang lại nhiều góc nhìn đa dạng."
   },
   {
     "id": "wdu-past-exam-04-q03",
@@ -5087,7 +4781,7 @@ export const wduPastQuestions: Question[] = [
       },
       {
         "id": "C",
-        "text": "I-Jnlty"
+        "text": "Unity"
       },
       {
         "id": "D",
@@ -5097,9 +4791,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "B"
     ],
-    "explanation": "**Đáp án đúng: B** (Figma). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/sp26-fe/q_03.webp",
-    "imageCaption": "Đề 04: Kì SP26 FE — Câu 3 (Đề gốc)"
+    "explanation": "**Đáp án đúng: B** (Figma). Figma là công cụ phổ biến để thiết kế wireframe và UI/UX (Blender, Unity, Maya là công cụ 3D/Game)."
   },
   {
     "id": "wdu-past-exam-04-q04",
@@ -5131,9 +4823,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "C"
     ],
-    "explanation": "**Đáp án đúng: C** (A simple, often hand-drawn, representation of a design concept). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/sp26-fe/q_04.webp",
-    "imageCaption": "Đề 04: Kì SP26 FE — Câu 4 (Đề gốc)"
+    "explanation": "**Đáp án đúng: C** (A simple, often hand-drawn, representation of a design concept). Low-fidelity prototype là bản phác thảo đơn giản (thường vẽ tay trên giấy) thể hiện ý tưởng thiết kế ban đầu."
   },
   {
     "id": "wdu-past-exam-04-q05",
@@ -5165,9 +4855,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "A"
     ],
-    "explanation": "**Đáp án đúng: A** (By envisioning how a technology might address the needs identified in formative work). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/sp26-fe/q_05.webp",
-    "imageCaption": "Đề 04: Kì SP26 FE — Câu 5 (Đề gốc)"
+    "explanation": "**Đáp án đúng: A** (By envisioning how a technology might address the needs identified in formative work). Scenarios đưa nhà thiết kế tiến gần đến giải pháp bằng cách hình dung cụ thể công nghệ sẽ giải quyết nhu cầu người dùng như thế nào."
   },
   {
     "id": "wdu-past-exam-04-q06",
@@ -5191,9 +4879,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "A"
     ],
-    "explanation": "**Đáp án đúng: A** (True). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/sp26-fe/q_06.webp",
-    "imageCaption": "Đề 04: Kì SP26 FE — Câu 6 (Đề gốc)"
+    "explanation": "**Đáp án đúng: A** (True). Đúng. Sketching vừa dùng để phát sinh ý tưởng mới, vừa dùng để truyền đạt ý tưởng cho người khác."
   },
   {
     "id": "wdu-past-exam-04-q07",
@@ -5225,9 +4911,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "A"
     ],
-    "explanation": "**Đáp án đúng: A** (Do screens contain the right functional components?). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/sp26-fe/q_07.webp",
-    "imageCaption": "Đề 04: Kì SP26 FE — Câu 7 (Đề gốc)"
+    "explanation": "**Đáp án đúng: A** (Do screens contain the right functional components?). Theo đề gốc, câu hỏi về chức năng chi tiết đôi khi nằm ngoài phạm vi đánh giá tổng thể của wireframe (đáp án chuẩn đề: A)."
   },
   {
     "id": "wdu-past-exam-04-q08",
@@ -5251,9 +4935,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "B"
     ],
-    "explanation": "**Đáp án đúng: B** (False). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/sp26-fe/q_08.webp",
-    "imageCaption": "Đề 04: Kì SP26 FE — Câu 8 (Đề gốc)"
+    "explanation": "**Đáp án đúng: B** (False). Sai. Affordance (tính gợi mở hành động) ảnh hưởng rất lớn đến việc người dùng học cách sử dụng hệ thống dễ hay khó."
   },
   {
     "id": "wdu-past-exam-04-q09",
@@ -5289,9 +4971,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "E"
     ],
-    "explanation": "**Đáp án đúng: E** (All options on this list except GPS). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/sp26-fe/q_09.webp",
-    "imageCaption": "Đề 04: Kì SP26 FE — Câu 9 (Đề gốc)"
+    "explanation": "**Đáp án đúng: E** (All options on this list except GPS). Text fields, các widget chọn lịch/công tắc và nhập liệu bằng giọng nói đều là user-entered inputs (người dùng chủ động nhập); GPS là passive input (cảm biến tự động thu thập)."
   },
   {
     "id": "wdu-past-exam-04-q10",
@@ -5301,35 +4981,29 @@ export const wduPastQuestions: Question[] = [
     "examTarget": "both",
     "difficulty": "understand",
     "type": "single",
-    "prompt": "Cäu IO",
+    "prompt": "What is a key criterion when evaluating low-fidelity prototypes?",
     "options": [
       {
         "id": "A",
-        "text": "What is a key criterion when evaluating low-fidelity prototypes?"
-      },
-      {
-        "id": "B",
         "text": "Ability to test core user tasks"
       },
       {
-        "id": "C",
+        "id": "B",
         "text": "Visual style and branding"
       },
       {
-        "id": "D",
-        "text": "I-Jse of advanced interaction patterns"
+        "id": "C",
+        "text": "Use of advanced interaction patterns"
       },
       {
-        "id": "E",
+        "id": "D",
         "text": "Detailed animations"
       }
     ],
     "correctOptionIds": [
       "A"
     ],
-    "explanation": "**Đáp án đúng: A** (What is a key criterion when evaluating low-fidelity prototypes?). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/sp26-fe/q_10.webp",
-    "imageCaption": "Đề 04: Kì SP26 FE — Câu 10 (Đề gốc)"
+    "explanation": "**Đáp án đúng: A** (Ability to test core user tasks). Tiêu chí cốt lõi khi đánh giá lo-fi prototype là khả năng kiểm thử các tác vụ người dùng chính (core user tasks), không phải phong cách đồ họa hay hiệu ứng."
   },
   {
     "id": "wdu-past-exam-04-q11",
@@ -5361,9 +5035,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "A"
     ],
-    "explanation": "**Đáp án đúng: A** (Signifiers.). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/sp26-fe/q_11.webp",
-    "imageCaption": "Đề 04: Kì SP26 FE — Câu 11 (Đề gốc)"
+    "explanation": "**Đáp án đúng: A** (Signifiers.). Signifiers giúp người dùng nhận biết và khám phá cách tương tác với hệ thống một cách trực quan."
   },
   {
     "id": "wdu-past-exam-04-q12",
@@ -5395,9 +5067,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "B"
     ],
-    "explanation": "**Đáp án đúng: B** (Choose specific screens or interactions to focus on). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/sp26-fe/q_12.webp",
-    "imageCaption": "Đề 04: Kì SP26 FE — Câu 12 (Đề gốc)"
+    "explanation": "**Đáp án đúng: B** (Choose specific screens or interactions to focus on). Bước đầu tiên khi thực hiện Heuristic Evaluation là chọn các màn hình hoặc luồng tương tác cụ thể cần tập trung đánh giá."
   },
   {
     "id": "wdu-past-exam-04-q13",
@@ -5429,9 +5099,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "B"
     ],
-    "explanation": "**Đáp án đúng: B** (The difficulty in understanding the actions required to achieve a goal). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/sp26-fe/q_13.webp",
-    "imageCaption": "Đề 04: Kì SP26 FE — Câu 13 (Đề gốc)"
+    "explanation": "**Đáp án đúng: B** (The difficulty in understanding the actions required to achieve a goal). Gulf of Execution (Khoảng cách thực thi) là khó khăn của người dùng khi tìm hiểu xem cần thực hiện hành động nào để đạt được mục tiêu."
   },
   {
     "id": "wdu-past-exam-04-q14",
@@ -5441,35 +5109,29 @@ export const wduPastQuestions: Question[] = [
     "examTarget": "both",
     "difficulty": "understand",
     "type": "single",
-    "prompt": "14",
+    "prompt": "What is the primary purpose of conducting user interviews in UX research?",
     "options": [
       {
         "id": "A",
-        "text": "What is the primary purpose of conducting user interviews in UX research?"
-      },
-      {
-        "id": "B",
         "text": "To test the final product"
       },
       {
-        "id": "C",
+        "id": "B",
         "text": "To gather quantitative data"
       },
       {
-        "id": "D",
+        "id": "C",
         "text": "To understand user needs and behaviors"
       },
       {
-        "id": "E",
+        "id": "D",
         "text": "To train new designers"
       }
     ],
     "correctOptionIds": [
       "C"
     ],
-    "explanation": "**Đáp án đúng: C** (To gather quantitative data). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/sp26-fe/q_14.webp",
-    "imageCaption": "Đề 04: Kì SP26 FE — Câu 14 (Đề gốc)"
+    "explanation": "**Đáp án đúng: C** (To understand user needs and behaviors). Mục đích chính của phỏng vấn người dùng là thấu hiểu nhu cầu, động lực và hành vi thực tế của họ."
   },
   {
     "id": "wdu-past-exam-04-q15",
@@ -5501,9 +5163,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "B"
     ],
-    "explanation": "**Đáp án đúng: B** (To reflect, explore, and communicate design concepts). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/sp26-fe/q_15.webp",
-    "imageCaption": "Đề 04: Kì SP26 FE — Câu 15 (Đề gốc)"
+    "explanation": "**Đáp án đúng: B** (To reflect, explore, and communicate design concepts). Phác thảo (sketching) trong UX giúp nhà thiết kế suy ngẫm (reflect), khám phá nhiều phương án và giao tiếp ý tưởng nhanh chóng."
   },
   {
     "id": "wdu-past-exam-04-q16",
@@ -5521,7 +5181,7 @@ export const wduPastQuestions: Question[] = [
       },
       {
         "id": "B",
-        "text": "To review a IJI using Nielsen's 10 heuristics"
+        "text": "To review a UI using Nielsen's 10 heuristics"
       },
       {
         "id": "C",
@@ -5535,9 +5195,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "B"
     ],
-    "explanation": "**Đáp án đúng: B** (To review a IJI using Nielsen's 10 heuristics). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/sp26-fe/q_16.webp",
-    "imageCaption": "Đề 04: Kì SP26 FE — Câu 16 (Đề gốc)"
+    "explanation": "**Đáp án đúng: B** (To review a UI using Nielsen's 10 heuristics). Heuristic Evaluation tập trung vào việc rà soát giao diện dựa trên 10 nguyên tắc kinh nghiệm (heuristics) của Jakob Nielsen."
   },
   {
     "id": "wdu-past-exam-04-q17",
@@ -5570,9 +5228,7 @@ export const wduPastQuestions: Question[] = [
       "A",
       "C"
     ],
-    "explanation": "**Đáp án đúng: A, C** (Identify potential design flaws). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/sp26-fe/q_17.webp",
-    "imageCaption": "Đề 04: Kì SP26 FE — Câu 17 (Đề gốc)"
+    "explanation": "**Đáp án đúng: A, C** (Identify potential design flaws; Improves user satisfaction). Kiểm thử sớm giúp phát hiện sớm các lỗi thiết kế và cải thiện sự hài lòng của người dùng với chi phí sửa lỗi thấp."
   },
   {
     "id": "wdu-past-exam-04-q18",
@@ -5604,9 +5260,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "A"
     ],
-    "explanation": "**Đáp án đúng: A** (An affordance). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/sp26-fe/q_18.webp",
-    "imageCaption": "Đề 04: Kì SP26 FE — Câu 18 (Đề gốc)"
+    "explanation": "**Đáp án đúng: A** (An affordance). Affordance là đặc tính của đối tượng/giao diện mà qua hình dáng bên ngoài gợi ý cho người dùng biết có thể thực hiện hành động gì."
   },
   {
     "id": "wdu-past-exam-04-q19",
@@ -5638,9 +5292,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "A"
     ],
-    "explanation": "**Đáp án đúng: A** (A fictional character representing a user type). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/sp26-fe/q_19.webp",
-    "imageCaption": "Đề 04: Kì SP26 FE — Câu 19 (Đề gốc)"
+    "explanation": "**Đáp án đúng: A** (A fictional character representing a user type). Persona là một nhân vật hư cấu (dựa trên dữ liệu nghiên cứu) đại diện cho một nhóm người dùng mục tiêu."
   },
   {
     "id": "wdu-past-exam-04-q20",
@@ -5672,9 +5324,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "B"
     ],
-    "explanation": "**Đáp án đúng: B** (Oppose it, as heuristic evaluation is faster and finds different issues). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/sp26-fe/q_20.webp",
-    "imageCaption": "Đề 04: Kì SP26 FE — Câu 20 (Đề gốc)"
+    "explanation": "**Đáp án đúng: B** (Oppose it, as heuristic evaluation is faster and finds different issues). Nên phản đối việc bỏ qua Heuristic Evaluation vì đánh giá heuristic nhanh, ít tốn kém và phát hiện được những nhóm lỗi giao diện khác với user testing."
   },
   {
     "id": "wdu-past-exam-04-q21",
@@ -5706,9 +5356,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "D"
     ],
-    "explanation": "**Đáp án đúng: D** (It's better to get a high response rate from a small sample than a low response rate from a big sample.). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/sp26-fe/q_21.webp",
-    "imageCaption": "Đề 04: Kì SP26 FE — Câu 21 (Đề gốc)"
+    "explanation": "**Đáp án đúng: D** (It's better to get a high response rate from a small sample than a low response rate from a big sample.). Lấy được tỷ lệ phản hồi cao từ một mẫu nhỏ tốt hơn tỷ lệ phản hồi thấp từ mẫu lớn, vì giảm thiểu sai số do thiên lệch không phản hồi (non-response bias)."
   },
   {
     "id": "wdu-past-exam-04-q22",
@@ -5740,9 +5388,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "B"
     ],
-    "explanation": "**Đáp án đúng: B** (Offer incentives, clear opt-outs). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/sp26-fe/q_22.webp",
-    "imageCaption": "Đề 04: Kì SP26 FE — Câu 22 (Đề gốc)"
+    "explanation": "**Đáp án đúng: B** (Offer incentives, clear opt-outs). Tặng khích lệ (incentives) và cung cấp lựa chọn từ chối rõ ràng giúp tăng tỷ lệ phản hồi một cách tôn trọng người dùng."
   },
   {
     "id": "wdu-past-exam-04-q23",
@@ -5774,9 +5420,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "C"
     ],
-    "explanation": "**Đáp án đúng: C** (If you want to be able to conduct more complicated statistical analyses.). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/sp26-fe/q_23.webp",
-    "imageCaption": "Đề 04: Kì SP26 FE — Câu 23 (Đề gốc)"
+    "explanation": "**Đáp án đúng: C** (If you want to be able to conduct more complicated statistical analyses.). Tỷ lệ phản hồi cao giúp giảm sai số không phản hồi, tăng độ tin cậy khi phát hiện khác biệt nhỏ hoặc trên quần thể đa dạng; nó không phải điều kiện để thực hiện các phép phân tích thống kê phức tạp hơn."
   },
   {
     "id": "wdu-past-exam-04-q24",
@@ -5808,9 +5452,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "B"
     ],
-    "explanation": "**Đáp án đúng: B** (Mix rating and open questions). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/sp26-fe/q_24.webp",
-    "imageCaption": "Đề 04: Kì SP26 FE — Câu 24 (Đề gốc)"
+    "explanation": "**Đáp án đúng: B** (Mix rating and open questions). Khi kiểm thử so sánh 2 thiết kế (preference test), nên kết hợp thang điểm đánh giá (rating) và câu hỏi mở để biết cả mức độ ưa thích lẫn lý do."
   },
   {
     "id": "wdu-past-exam-04-q25",
@@ -5842,9 +5484,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "C"
     ],
-    "explanation": "**Đáp án đúng: C** (Ambiguous or leading questions). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/sp26-fe/q_25.webp",
-    "imageCaption": "Đề 04: Kì SP26 FE — Câu 25 (Đề gốc)"
+    "explanation": "**Đáp án đúng: C** (Ambiguous or leading questions). Câu hỏi mơ hồ (ambiguous) hoặc dẫn dắt (leading) là nguồn gây sai số đo lường phổ biến trong khảo sát UX."
   },
   {
     "id": "wdu-past-exam-04-q26",
@@ -5876,9 +5516,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "B"
     ],
-    "explanation": "**Đáp án đúng: B** (Diary studies). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/sp26-fe/q_26.webp",
-    "imageCaption": "Đề 04: Kì SP26 FE — Câu 26 (Đề gốc)"
+    "explanation": "**Đáp án đúng: B** (Diary studies). Diary studies (nhật ký người dùng) có thể thực hiện hoàn toàn từ xa vì người dùng tự ghi lại trải nghiệm của họ theo thời gian."
   },
   {
     "id": "wdu-past-exam-04-q27",
@@ -5910,9 +5548,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "B"
     ],
-    "explanation": "**Đáp án đúng: B** (To collect data from many users). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/sp26-fe/q_27.webp",
-    "imageCaption": "Đề 04: Kì SP26 FE — Câu 27 (Đề gốc)"
+    "explanation": "**Đáp án đúng: B** (To collect data from many users). Lý do chính dùng khảo sát trong UX là thu thập dữ liệu từ số lượng lớn người dùng một cách nhanh chóng."
   },
   {
     "id": "wdu-past-exam-04-q28",
@@ -5934,7 +5570,7 @@ export const wduPastQuestions: Question[] = [
       },
       {
         "id": "C",
-        "text": "The number of visitors who return to the site regularly"
+        "text": "The number of visit?rs who return to the site regularly"
       },
       {
         "id": "D",
@@ -5944,9 +5580,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "A"
     ],
-    "explanation": "**Đáp án đúng: A** (The number of pages visited during a single user session). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/sp26-fe/q_28.webp",
-    "imageCaption": "Đề 04: Kì SP26 FE — Câu 28 (Đề gốc)"
+    "explanation": "**Đáp án đúng: A** (The number of pages visited during a single user session). Page depth (độ sâu trang) là số lượng trang trung bình mà người dùng truy cập trong một phiên làm việc (session)."
   },
   {
     "id": "wdu-past-exam-04-q29",
@@ -5978,9 +5612,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "B"
     ],
-    "explanation": "**Đáp án đúng: B** (Probability sampling). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/sp26-fe/q_29.webp",
-    "imageCaption": "Đề 04: Kì SP26 FE — Câu 29 (Đề gốc)"
+    "explanation": "**Đáp án đúng: B** (Probability sampling). Probability sampling (lấy mẫu xác suất ngẫu nhiên) giúp giảm thiểu thiên lệch và đảm bảo khả năng khái quát hóa kết quả cho toàn quần thể."
   },
   {
     "id": "wdu-past-exam-04-q30",
@@ -6002,7 +5634,7 @@ export const wduPastQuestions: Question[] = [
       },
       {
         "id": "C",
-        "text": "Emailing a random sample of employees who started at the company this year based on a list provided by"
+        "text": "Emailing a random sample of employees who started at the company this year based on a list provided by HR."
       },
       {
         "id": "D",
@@ -6012,9 +5644,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "B"
     ],
-    "explanation": "**Đáp án đúng: B** (Asking people who use a site's shopping cart how they feel about that experience.). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/sp26-fe/q_30.webp",
-    "imageCaption": "Đề 04: Kì SP26 FE — Câu 30 (Đề gốc)"
+    "explanation": "**Đáp án đúng: B** (Asking people who use a site's shopping cart how they feel about that experience.). Purposive sampling (lấy mẫu có chủ đích) là chọn đúng đối tượng có trải nghiệm liên quan (ví dụ: hỏi những người đã dùng giỏ hàng của trang web)."
   },
   {
     "id": "wdu-past-exam-04-q31",
@@ -6024,7 +5654,7 @@ export const wduPastQuestions: Question[] = [
     "examTarget": "both",
     "difficulty": "understand",
     "type": "single",
-    "prompt": "How should affinity clusters be labelecP",
+    "prompt": "How should affinity clusters be labeled?",
     "options": [
       {
         "id": "A",
@@ -6046,9 +5676,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "A"
     ],
-    "explanation": "**Đáp án đúng: A** (With specific, precise titles that capture the essence of the common theme). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/sp26-fe/q_31.webp",
-    "imageCaption": "Đề 04: Kì SP26 FE — Câu 31 (Đề gốc)"
+    "explanation": "**Đáp án đúng: A** (With specific, precise titles that capture the essence of the common theme). Các cụm trên Affinity Wall cần được đặt tiêu đề cụ thể, chính xác để nắm bắt đúng bản chất chủ đề chung của các ghi chú bên trong."
   },
   {
     "id": "wdu-past-exam-04-q32",
@@ -6080,9 +5708,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "C"
     ],
-    "explanation": "**Đáp án đúng: C** (Accepting that there isn't a single correct method for taking notes-). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/sp26-fe/q_32.webp",
-    "imageCaption": "Đề 04: Kì SP26 FE — Câu 32 (Đề gốc)"
+    "explanation": "**Đáp án đúng: C** (Accepting that there isn't a single correct method for taking notes-). Không có một cách ghi chép duy nhất đúng cho mọi người; người nghiên cứu cần chọn cách ghi chép phù hợp nhất với mình mà không làm gián đoạn cuộc phỏng vấn."
   },
   {
     "id": "wdu-past-exam-04-q33",
@@ -6114,9 +5740,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "B"
     ],
-    "explanation": "**Đáp án đúng: B** (They provide archetypes that represent different subsets of users, helping design teams understand user motivations). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/sp26-fe/q_33.webp",
-    "imageCaption": "Đề 04: Kì SP26 FE — Câu 33 (Đề gốc)"
+    "explanation": "**Đáp án đúng: B** (They provide archetypes that represent different subsets of users, helping design teams understand user motivations). Persona đóng vai trò là các hình mẫu (archetypes) đại diện cho từng phân khúc người dùng, giúp đội ngũ hiểu rõ động lực của họ."
   },
   {
     "id": "wdu-past-exam-04-q34",
@@ -6148,9 +5772,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "A"
     ],
-    "explanation": "**Đáp án đúng: A** (Understanding user behavior in their natural environment). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/sp26-fe/q_34.webp",
-    "imageCaption": "Đề 04: Kì SP26 FE — Câu 34 (Đề gốc)"
+    "explanation": "**Đáp án đúng: A** (Understanding user behavior in their natural environment). Quan sát tại chỗ (In-situ observation) giúp hiểu hành vi thực tế của người dùng ngay trong môi trường tự nhiên của họ."
   },
   {
     "id": "wdu-past-exam-04-q35",
@@ -6182,9 +5804,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "D"
     ],
-    "explanation": "**Đáp án đúng: D** (Be willing to move notes and re-form clusters-). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/sp26-fe/q_35.webp",
-    "imageCaption": "Đề 04: Kì SP26 FE — Câu 35 (Đề gốc)"
+    "explanation": "**Đáp án đúng: D** (Be willing to move notes and re-form clusters-). Khi tạo nhóm trên Affinity Wall, cần linh hoạt di chuyển các ghi chú và tái cấu trúc nhóm (re-form clusters) khi phát hiện mối liên hệ mới."
   },
   {
     "id": "wdu-past-exam-04-q36",
@@ -6217,9 +5837,7 @@ export const wduPastQuestions: Question[] = [
       "A",
       "B"
     ],
-    "explanation": "**Đáp án đúng: A, B** (User interviews). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/sp26-fe/q_36.webp",
-    "imageCaption": "Đề 04: Kì SP26 FE — Câu 36 (Đề gốc)"
+    "explanation": "**Đáp án đúng: A, B** (User interviews; Surveys). Phỏng vấn người dùng (User interviews) và khảo sát (Surveys) là hai phương pháp hiệu quả để thu thập nhu cầu người dùng."
   },
   {
     "id": "wdu-past-exam-04-q37",
@@ -6251,9 +5869,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "A"
     ],
-    "explanation": "**Đáp án đúng: A** (Participants behaving unnaturally due to being observed). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/sp26-fe/q_37.webp",
-    "imageCaption": "Đề 04: Kì SP26 FE — Câu 37 (Đề gốc)"
+    "explanation": "**Đáp án đúng: A** (Participants behaving unnaturally due to being observed). Quan sát tại chỗ (In-situ observation) giúp hiểu hành vi thực tế của người dùng ngay trong môi trường tự nhiên của họ."
   },
   {
     "id": "wdu-past-exam-04-q38",
@@ -6285,9 +5901,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "D"
     ],
-    "explanation": "**Đáp án đúng: D** (Socio-technical extraction.). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/sp26-fe/q_38.webp",
-    "imageCaption": "Đề 04: Kì SP26 FE — Câu 38 (Đề gốc)"
+    "explanation": "**Đáp án đúng: D** (Socio-technical extraction.). Nghiên cứu định tính (Qualitative research) tập trung vào việc thấu hiểu hành vi, động lực và trải nghiệm sâu sắc của người dùng thông qua quan sát và phỏng vấn."
   },
   {
     "id": "wdu-past-exam-04-q39",
@@ -6319,9 +5933,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "B"
     ],
-    "explanation": "**Đáp án đúng: B** (To summarize the common theme or issue represented by the notes in the cluster). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/sp26-fe/q_39.webp",
-    "imageCaption": "Đề 04: Kì SP26 FE — Câu 39 (Đề gốc)"
+    "explanation": "**Đáp án đúng: B** (To summarize the common theme or issue represented by the notes in the cluster). Affinity Wall (tường phân nhóm) dùng để sắp xếp và phân tích dữ liệu định tính bằng cách gom các quan sát liên quan thành từng cụm chủ đề."
   },
   {
     "id": "wdu-past-exam-04-q40",
@@ -6353,9 +5965,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "A"
     ],
-    "explanation": "**Đáp án đúng: A** (Qualitative research focuses on understanding in-depth user behavior and experiences, while quantitative research focuses on numerical data). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/sp26-fe/q_40.webp",
-    "imageCaption": "Đề 04: Kì SP26 FE — Câu 40 (Đề gốc)"
+    "explanation": "**Đáp án đúng: A** (Qualitative research focuses on understanding in-depth user behavior and experiences, while quantitative research focuses on numerical data). Nghiên cứu định tính (Qualitative research) tập trung vào việc thấu hiểu hành vi, động lực và trải nghiệm sâu sắc của người dùng thông qua quan sát và phỏng vấn."
   },
   {
     "id": "wdu-past-exam-04-q41",
@@ -6365,7 +5975,7 @@ export const wduPastQuestions: Question[] = [
     "examTarget": "both",
     "difficulty": "understand",
     "type": "single",
-    "prompt": "Which of the following data types is arguably the most important to capture when conducting a formative, problem-finding user testo",
+    "prompt": "Which of the following data types is arguably the most important to capture when conducting a formative, problem-finding user test?",
     "options": [
       {
         "id": "A",
@@ -6387,9 +5997,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "A"
     ],
-    "explanation": "**Đáp án đúng: A** (Critical incidents). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/sp26-fe/q_41.webp",
-    "imageCaption": "Đề 04: Kì SP26 FE — Câu 41 (Đề gốc)"
+    "explanation": "**Đáp án đúng: A** (Critical incidents). Trong kiểm thử tìm lỗi (formative test), dữ liệu quan trọng nhất cần ghi lại là các sự cố nghiêm trọng (Critical incidents) mà người dùng gặp phải."
   },
   {
     "id": "wdu-past-exam-04-q42",
@@ -6421,9 +6029,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "A"
     ],
-    "explanation": "**Đáp án đúng: A** (You should not know who the test participants are, and they should not know who you are.). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/sp26-fe/q_42.webp",
-    "imageCaption": "Đề 04: Kì SP26 FE — Câu 42 (Đề gốc)"
+    "explanation": "**Đáp án đúng: A** (You should not know who the test participants are, and they should not know who you are.). Trong user testing, nhà nghiên cứu quan sát và giao tiếp trực tiếp với người tham gia (không phải ẩn danh hoàn toàn hai chiều như một số thử nghiệm mù đôi)."
   },
   {
     "id": "wdu-past-exam-04-q43",
@@ -6455,9 +6061,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "B"
     ],
-    "explanation": "**Đáp án đúng: B** (Benchmark Testing). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/sp26-fe/q_43.webp",
-    "imageCaption": "Đề 04: Kì SP26 FE — Câu 43 (Đề gốc)"
+    "explanation": "**Đáp án đúng: B** (Benchmark Testing). Benchmark Testing được thiết kế để kiểm chứng xem hệ thống có đạt các chỉ tiêu hiệu năng định lượng (như thời gian hoàn thành, tỷ lệ lỗi) hay không."
   },
   {
     "id": "wdu-past-exam-04-q44",
@@ -6493,9 +6097,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "E"
     ],
-    "explanation": "**Đáp án đúng: E** (To write a business plan for selling the technology designers created). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/sp26-fe/q_44.webp",
-    "imageCaption": "Đề 04: Kì SP26 FE — Câu 44 (Đề gốc)"
+    "explanation": "**Đáp án đúng: E** (To write a business plan for selling the technology designers created). Viết kế hoạch kinh doanh (business plan) để bán sản phẩm không phải là kỹ năng thiết kế UX cốt lõi."
   },
   {
     "id": "wdu-past-exam-04-q45",
@@ -6505,7 +6107,7 @@ export const wduPastQuestions: Question[] = [
     "examTarget": "both",
     "difficulty": "understand",
     "type": "single",
-    "prompt": "Designers often refer to the notion of the \"design space\".\" What does this term refer too",
+    "prompt": "Designers often refer to the notion of the \"design space\" What does this term refer to?",
     "options": [
       {
         "id": "A",
@@ -6527,9 +6129,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "D"
     ],
-    "explanation": "**Đáp án đúng: D** (The range of alternative ways that a design solution can work). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/sp26-fe/q_45.webp",
-    "imageCaption": "Đề 04: Kì SP26 FE — Câu 45 (Đề gốc)"
+    "explanation": "**Đáp án đúng: D** (The range of alternative ways that a design solution can work). \"Design space\" (không gian thiết kế) là tập hợp tất cả các phương án khả dĩ mà một giải pháp thiết kế có thể vận hành."
   },
   {
     "id": "wdu-past-exam-04-q46",
@@ -6561,9 +6161,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "B"
     ],
-    "explanation": "**Đáp án đúng: B** (Declining to provide a recommendation, admitting you have no good ideas). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/sp26-fe/q_46.webp",
-    "imageCaption": "Đề 04: Kì SP26 FE — Câu 46 (Đề gốc)"
+    "explanation": "**Đáp án đúng: B** (Declining to provide a recommendation, admitting you have no good ideas). Khi đưa ra khuyến nghị khắc phục vấn đề usability, không bao giờ từ chối đưa ra đề xuất hoặc thừa nhận không có ý tưởng nào."
   },
   {
     "id": "wdu-past-exam-04-q47",
@@ -6595,9 +6193,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "C"
     ],
-    "explanation": "**Đáp án đúng: C** (Reword it to avoid interface-specific terms). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/sp26-fe/q_47.webp",
-    "imageCaption": "Đề 04: Kì SP26 FE — Câu 47 (Đề gốc)"
+    "explanation": "**Đáp án đúng: C** (Reword it to avoid interface-specific terms). Không nên dùng các từ ngữ xuất hiện trực tiếp trên giao diện (như \"Shopping Cart\") trong đề bài task vì sẽ vô tình gợi ý đáp án cho người dùng."
   },
   {
     "id": "wdu-past-exam-04-q48",
@@ -6629,9 +6225,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "B"
     ],
-    "explanation": "**Đáp án đúng: B** (Prompt the participant with clarifying questions to understand the issue better). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/sp26-fe/q_48.webp",
-    "imageCaption": "Đề 04: Kì SP26 FE — Câu 48 (Đề gốc)"
+    "explanation": "**Đáp án đúng: B** (Prompt the participant with clarifying questions to understand the issue better). Khi người tham gia bối rối, moderator nên đặt câu hỏi gợi mở/làm rõ để hiểu nguyên nhân vấn đề thay vì chỉ đáp án."
   },
   {
     "id": "wdu-past-exam-04-q49",
@@ -6641,7 +6235,7 @@ export const wduPastQuestions: Question[] = [
     "examTarget": "both",
     "difficulty": "understand",
     "type": "single",
-    "prompt": "Which type of recruiting criteria would the following question screen for0 \"In the past week, how many hours did you spend completing coursework on edX0 0, 1-2, 3-5, or more than 5\"",
+    "prompt": "Which type of recruiting criteria would the following question screen for0 \"In the past week, how many hours did you spend completing coursework on edX? 0, 1-2, 3-5, or more than 5\"",
     "options": [
       {
         "id": "A",
@@ -6663,9 +6257,7 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "B"
     ],
-    "explanation": "**Đáp án đúng: B** (Behavioral). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/sp26-fe/q_49.webp",
-    "imageCaption": "Đề 04: Kì SP26 FE — Câu 49 (Đề gốc)"
+    "explanation": "**Đáp án đúng: B** (Behavioral). Câu hỏi về số giờ học edX mỗi tuần sàng lọc theo tiêu chí hành vi (Behavioral) của người tham gia."
   },
   {
     "id": "wdu-past-exam-04-q50",
@@ -6697,8 +6289,6 @@ export const wduPastQuestions: Question[] = [
     "correctOptionIds": [
       "B"
     ],
-    "explanation": "**Đáp án đúng: B** (To identify areas where users encounter difficulties). Xem đối chiếu trực tiếp trên ảnh chụp đề thi gốc phòng máy bên dưới.",
-    "imageUrl": "/images/wdu-fe/sp26-fe/q_50.webp",
-    "imageCaption": "Đề 04: Kì SP26 FE — Câu 50 (Đề gốc)"
+    "explanation": "**Đáp án đúng: B** (To identify areas where users encounter difficulties). Mục tiêu chính khi phân tích dữ liệu user test là xác định những khu vực/điểm mà người dùng gặp khó khăn để cải thiện thiết kế."
   }
 ];
