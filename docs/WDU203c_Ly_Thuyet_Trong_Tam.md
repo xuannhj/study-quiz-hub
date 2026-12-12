@@ -93,7 +93,7 @@
 
 ### 2. Personas, Scenarios, Storyboarding & Wireframing
 - **Personas (Chân dung người dùng đại diện):** Tổng hợp từ dữ liệu nghiên cứu thật (không bịa).
-  - **Bẫy thi:** Một dự án chỉ nên tạo **1 đến 2 personas** (*"Often one or two personas are all that's needed"*) — tạo quá nhiều sẽ bị loãng.
+  - **Bẫy thi:** Số lượng persona nên tương ứng với **số nhóm/lớp người dùng mục tiêu** (*"The number of personas should match the number of classes of target users identified in formative work"*) — tránh chọn nhầm câu *"1–2 personas"*!
 - **Scenarios & Storyboarding:** Kể câu chuyện người dùng dùng sản phẩm trong ngữ cảnh thực tế (Storyboarding dùng hình vẽ từng khung cảnh giống truyện tranh).
 - **Wireframe:** Bản phác thảo đen trắng/xám tập trung vào **bố cục (layout), cấu trúc thông tin và luồng điều hướng (navigation)**.
   - **Bẫy thi:** Wireframe **KHÔNG** dùng để đánh giá phối màu (*color scheme*) hay chi tiết đồ họa đẹp!

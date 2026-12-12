@@ -376,7 +376,7 @@ export const mooc4Questions: Question[] = [
       { id: 'E', text: 'Three to four personas are usually a sweet spot' },
     ],
     correctOptionIds: ['C'],
-    explanation: '**Đáp án trên Quizlet MOOC 4: C** (Số persona tương ứng với số nhóm người dùng mục tiêu tìm ra từ nghiên cứu). *Lưu ý đối chiếu đề FE SU26 RE: nếu câu hỏi chỉ có 4 đáp án ngắn không có C chuẩn này thì chọn **Often one or two personas are all that’s needed (A)**.*',
+    explanation: '**Đáp án đúng: C** (Khớp cả Quizlet MOOC 4 lẫn đề FE SU26 RE!). Số lượng persona nên tương ứng với số nhóm/lớp người dùng mục tiêu (*classes of target users*) được xác định từ nghiên cứu tiền kỳ (formative work), tránh tạo thừa hoặc thiếu.',
   },
   {
     id: 'wdu-m4-q23',

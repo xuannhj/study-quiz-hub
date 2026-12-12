@@ -110,14 +110,14 @@ export const wduChapters: Chapter[] = [
         type: 'concept',
         title: '2. Personas, Storyboarding, Wireframe & Prototyping',
         content:
-          '• Personas: Chân dung đại diện người dùng xây từ dữ liệu nghiên cứu thật. Một dự án thường chỉ cần 1 đến 2 personas (quá nhiều sẽ bị loãng).\n• Storyboarding: Vẽ chuỗi khung cảnh minh họa người dùng tương tác với sản phẩm trong bối cảnh thực tế.\n• Wireframe: Bản phác thảo cấu trúc bố cục (layout) và luồng điều hướng (navigation), thường dùng tông đen/trắng/xám.\n• Low-Fidelity (Lo-fi) Prototype: Bản mẫu thô (giấy, wireframe bấm chuyển màn hình) giúp thử nghiệm và lặp lại ý tưởng cực nhanh, KHÔNG cần đẹp hay giống thật (realistic) và KHÔNG cần cover toàn bộ hệ thống.',
+          '• Personas: Chân dung đại diện người dùng xây từ dữ liệu nghiên cứu thật. Số lượng persona nên tương ứng với số nhóm/lớp người dùng mục tiêu (classes of target users) đã xác định từ formative research.\n• Storyboarding: Vẽ chuỗi khung cảnh minh họa người dùng tương tác với sản phẩm trong bối cảnh thực tế.\n• Wireframe: Bản phác thảo cấu trúc bố cục (layout) và luồng điều hướng (navigation), thường dùng tông đen/trắng/xám.\n• Low-Fidelity (Lo-fi) Prototype: Bản mẫu thô (giấy, wireframe bấm chuyển màn hình) giúp thử nghiệm và lặp lại ý tưởng cực nhanh, KHÔNG cần đẹp hay giống thật (realistic) và KHÔNG cần cover toàn bộ hệ thống.',
       },
       {
         id: 'wdu-ch4-sec3',
         type: 'exam_tip',
         title: '3. Passive Input vs. Active Input & Bẫy thi MOOC 4',
         content:
-          '• Passive Input (Đầu vào thụ động): Dữ liệu hệ thống tự động thu thập từ cảm biến/ngữ cảnh mà user không cần thao tác (vd: vị trí GPS, thời tiết, số bước chân, lịch/danh bạ có sẵn).\n• User-entered / Active Input: Dữ liệu user chủ động tạo ra (vd: gõ text, chụp ảnh bằng camera điện thoại).\n• Bẫy thi hay gặp:\n  1. Wireframe KHÔNG dùng để đánh giá phối màu (color scheme) hay chi tiết đồ họa.\n  2. Ảnh do người dùng tự bấm chụp bằng camera KHÔNG phải passive input.\n  3. Thường chỉ cần 1–2 Personas cho một dự án thiết kế.',
+          '• Passive Input (Đầu vào thụ động): Dữ liệu hệ thống tự động thu thập từ cảm biến/ngữ cảnh mà user không cần thao tác (vd: vị trí GPS, thời tiết, số bước chân, lịch/danh bạ có sẵn).\n• User-entered / Active Input: Dữ liệu user chủ động tạo ra (vd: gõ text, chụp ảnh bằng camera điện thoại).\n• Bẫy thi hay gặp:\n  1. Wireframe KHÔNG dùng để đánh giá phối màu (color scheme) hay chi tiết đồ họa.\n  2. Ảnh do người dùng tự bấm chụp bằng camera KHÔNG phải passive input.\n  3. Số lượng Personas phải khớp với số nhóm người dùng mục tiêu (classes of target users) từ formative research.',
       },
     ],
   },
