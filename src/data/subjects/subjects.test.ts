@@ -119,10 +119,10 @@ describe('BUILT_IN_SUBJECTS integrity', () => {
     expect(swtPast!.practicalExams!.length).toBe(8);
   });
 
-  it('registers WDU203c theory subject with 5 MOOC chapters, 40 questions, and 6 exam packs', () => {
+  it('registers WDU203c theory subject with 5 MOOC chapters, 245 questions, and 6 exam packs', () => {
     const wdu = BUILT_IN_SUBJECTS.find((s) => s.id === 'wdu');
     expect(wdu).toBeDefined();
-    assertSubjectIntegrity(wdu!, 5, 40, 5, 1);
+    assertSubjectIntegrity(wdu!, 5, 245, 5, 1);
   });
 
   it('registers WDU-PAST subject with 4 term chapters, 200 crawled questions, and 4 FE exam packs', () => {
