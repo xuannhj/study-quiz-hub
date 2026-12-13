@@ -1,4 +1,5 @@
 import type { Question } from "../../../types/study";
+import { fa26Questions } from "./fa26Questions";
 
 export const wduPastQuestions: Question[] = [
   {
@@ -6290,5 +6291,6 @@ export const wduPastQuestions: Question[] = [
       "B"
     ],
     "explanation": "**Đáp án đúng: B** (To identify areas where users encounter difficulties). Mục tiêu chính khi phân tích dữ liệu user test là xác định những khu vực/điểm mà người dùng gặp khó khăn để cải thiện thiết kế."
-  }
+  },
+  ...fa26Questions,
 ];

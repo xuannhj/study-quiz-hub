@@ -125,10 +125,10 @@ describe('BUILT_IN_SUBJECTS integrity', () => {
     assertSubjectIntegrity(wdu!, 5, 245, 5, 1);
   });
 
-  it('registers WDU-PAST subject with 4 term chapters, 200 crawled questions, and 4 FE exam packs', () => {
+  it('registers WDU-PAST subject with 5 term chapters, 250 questions, and 5 FE exam packs', () => {
     const wduPast = BUILT_IN_SUBJECTS.find((s) => s.id === 'wdu-past');
     expect(wduPast).toBeDefined();
-    assertSubjectIntegrity(wduPast!, 4, 200, 0, 4);
+    assertSubjectIntegrity(wduPast!, 5, 250, 0, 5);
   });
 });
 

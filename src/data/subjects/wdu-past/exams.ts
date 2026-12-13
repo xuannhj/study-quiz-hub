@@ -260,5 +260,22 @@ export const wduPastExamPacks: ExamPack[] = [
       "wdu-past-exam-04-q50"
     ],
     "passScorePercent": 70
+  },
+  {
+    "id": "wdu-past-exam-05",
+    "subjectId": "wdu-past",
+    "category": "final",
+    "title": "Đề 05: Kì Fall 2026 (FA26 — Đề Thi Chính Thức 13/12/2026)",
+    "description": "Đề thi trắc nghiệm FE kì Fall 2026 (mã đề WDU203c_FA26_FE_458630) gồm 50 câu hỏi kèm đáp án và giải thích tiếng Việt.",
+    "durationMinutes": 60,
+    "questionCount": 50,
+    "chapterIds": [
+      "wdu-ch-fa26"
+    ],
+    "fixedQuestionIds": Array.from(
+      { length: 50 },
+      (_, idx) => `wdu-past-exam-05-q${String(idx + 1).padStart(2, "0")}`
+    ),
+    "passScorePercent": 70
   }
 ];

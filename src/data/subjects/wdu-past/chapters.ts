@@ -93,4 +93,27 @@ export const wduPastChapters: Chapter[] = [
       },
     ],
   },
+  {
+    id: 'wdu-ch-fa26',
+    order: 5,
+    title: 'Kì Fall 2026 (FA26 — Đề Thi Chính Thức 13/12/2026)',
+    summary:
+      'Đề thi FE kỳ Fall 2026 (mã đề WDU203c_FA26_FE_458630) gồm 50 câu hỏi mới nhất kèm đáp án và giải thích chi tiết tiếng Việt.',
+    sections: [
+      {
+        id: 'wdu-ch-fa26-sec1',
+        type: 'concept',
+        title: 'Trọng tâm kì FA26 FE',
+        content:
+          'Kết hợp hơn 20 câu trùng nguyên văn từ 5 MOOC Coursera (Gulf of Execution, Ideation, Think-Aloud, Moderator, Social Desirability, Affinity Notes, Survey Errors) và các câu tình huống paraphrase về Consistency, Contrast, Heuristic Evaluation, Low-fi Prototype, Storyboard, A/B Testing (Conversion Rate) và UX Maturity (Recognized).',
+      },
+      {
+        id: 'wdu-ch-fa26-sec2',
+        type: 'exam_tip',
+        title: 'Bẫy trắc nghiệm kì FA26 FE',
+        content:
+          'Câu 35 yêu cầu chọn 2 đáp án (Heatmaps & A/B testing). Với các câu tình huống mới như Consistency vs. Contrast hay Low-fi prototype, hãy bám sát mục tiêu cốt lõi: Low-fi test luồng tác vụ chính, không test visual/branding; và UX Researcher luôn là người điều phối trung lập.',
+      },
+    ],
+  },
 ];
