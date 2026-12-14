@@ -65,6 +65,15 @@ function hydrateQuestionsFromSession(
   return result;
 }
 
+function stripCorrectPrefix(text: string): string {
+  return text
+    .replace(
+      /^\s*\*{0,2}\s*Đáp án đúng\s*:\s*[^*\n]+?\*{0,2}\s*(?:\([^)]*\))?\s*(?:—|-|:|\.)?\s*/i,
+      ''
+    )
+    .trim();
+}
+
 export function ExamRunnerView() {
   const { subjectId = '' } = useParams();
   const location = useLocation();
@@ -729,20 +738,13 @@ export function ExamRunnerView() {
               }`}
             >
               <p className="font-bold">
-                {isPracticeRight
-                  ? 'Chính xác!'
-                  : 'Câu này sẽ quay lại sau nha'}
-              </p>
-              <p className="mt-0.5 text-xs text-ink-soft">
-                {isPracticeRight
-                  ? 'Nhớ chắc câu này rồi — đom đóm ghi nhận thêm điểm sáng cho em bé nè ✨'
-                  : 'Não mình đang làm quen với ý này đó, đọc nhẹ phần giải thích bên dưới nha.'}
+                {isPracticeRight ? 'Chính xác!' : 'Chưa đúng'}
               </p>
               {currentQuestion.explanation && (
-                <div className="mt-2 text-ink/90 leading-relaxed text-xs sm:text-sm">
+                <div className="mt-1.5 text-ink/90 leading-relaxed text-xs sm:text-sm">
                   <strong className="font-semibold text-ink">Giải thích: </strong>
                   <FormattedText
-                    content={currentQuestion.explanation}
+                    content={stripCorrectPrefix(currentQuestion.explanation)}
                     className="inline font-normal"
                   />
                 </div>
