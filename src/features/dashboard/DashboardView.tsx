@@ -228,9 +228,9 @@ export function DashboardView() {
         <FireflyJarCard stats={stats} />
       </section>
 
-      {/* Subject Category Tabs (Clean FER - SWR - SWT Segmented Control) */}
-      <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pt-1">
-        <div className="flex flex-wrap items-center gap-1.5 p-1 rounded-2xl bg-paper border border-sage-border shadow-soft">
+      {/* Subject Category Tabs — Compact single-line strip */}
+      <div className="flex flex-wrap lg:flex-nowrap items-center justify-between gap-2 pt-1">
+        <div className="flex flex-wrap items-center gap-1 p-1 rounded-lg bg-paper border border-sage-border">
           {COURSE_GROUPS.map((tab) => {
             const count =
               tab.id === 'all'
@@ -245,52 +245,51 @@ export function DashboardView() {
                 key={tab.id}
                 type="button"
                 onClick={() => setSelectedCourseGroup(tab.id)}
-                className={`inline-flex items-center gap-1.5 rounded-xl px-3.5 py-1.5 text-xs sm:text-sm font-semibold transition-all ${
+                className={`inline-flex items-center gap-1 rounded-md px-2.5 py-1 text-xs font-semibold whitespace-nowrap transition-colors ${
                   isActive
-                    ? 'bg-moss text-white shadow-sm'
+                    ? 'bg-moss text-white'
                     : 'text-ink-soft hover:text-ink hover:bg-mist/70'
                 }`}
               >
-                <span>{tab.icon}</span>
                 <span>{tab.label}</span>
                 <span
-                  className={`text-[11px] px-1.5 py-0.2 rounded-full font-mono ${
-                    isActive ? 'bg-white/20 text-white' : 'bg-mist-deep text-ink-soft'
+                  className={`text-[11px] font-mono ${
+                    isActive ? 'text-white/85' : 'text-ink-soft/80'
                   }`}
                 >
-                  {count}
+                  ({count})
                 </span>
               </button>
             );
           })}
         </div>
 
-        <div className="flex items-center gap-2">
+        <div className="flex items-center gap-2 shrink-0">
           {subjectsNeedingReview > 0 && (
             <button
               type="button"
               onClick={() =>
                 setFilterMode((prev) => (prev === 'review' ? 'all' : 'review'))
               }
-              className={`rounded-2xl px-3.5 py-2 text-xs font-semibold transition-colors flex items-center gap-1.5 ${
+              className={`rounded-lg px-3 py-1.5 text-xs font-semibold whitespace-nowrap shrink-0 transition-colors inline-flex items-center gap-1.5 ${
                 filterMode === 'review'
-                  ? 'bg-firefly text-ink shadow-sm'
+                  ? 'bg-firefly text-ink'
                   : 'border border-sage-border bg-paper text-ink-soft hover:bg-sage-tint'
               }`}
             >
-              <AlertCircle className="h-3.5 w-3.5 text-wood" />
-              Cần ôn lại ({subjectsNeedingReview})
+              <AlertCircle className="h-3.5 w-3.5 text-wood shrink-0" />
+              <span>Cần ôn lại ({subjectsNeedingReview})</span>
             </button>
           )}
 
-          <div className="relative min-w-[160px] sm:min-w-[200px]">
-            <Search className="h-4 w-4 text-ink-soft/70 absolute left-3 top-1/2 -translate-y-1/2" />
+          <div className="relative w-44 sm:w-48">
+            <Search className="h-3.5 w-3.5 text-ink-soft/70 absolute left-2.5 top-1/2 -translate-y-1/2" />
             <input
               type="text"
               value={query}
               onChange={(e) => setQuery(e.target.value)}
               placeholder="Tìm nhanh môn..."
-              className="w-full rounded-2xl border border-sage-border bg-paper pl-9 pr-3 py-1.5 text-xs sm:text-sm text-ink placeholder:text-ink-soft/60 outline-none focus:border-moss focus:ring-2 focus:ring-moss/15 transition-all"
+              className="w-full rounded-lg border border-sage-border bg-paper pl-8 pr-3 py-1.5 text-xs text-ink placeholder:text-ink-soft/60 outline-none focus:border-moss transition-colors"
             />
           </div>
         </div>
