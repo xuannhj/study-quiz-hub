@@ -296,86 +296,106 @@ export function DashboardView() {
         </div>
       </div>
 
-      {/* Minimal Subject Grid (only 4 items + optional review badge) */}
+      {/* Minimal Subject Table */}
       {filtered.length === 0 ? (
-        <div className="rounded-3xl border border-dashed border-sage-border bg-paper p-8 text-center">
+        <div className="rounded-lg border border-dashed border-sage-border bg-paper p-8 text-center">
           <p className="text-sm font-medium text-ink">
             Không tìm thấy môn học phù hợp.
           </p>
         </div>
       ) : (
-        <div className="grid gap-4 md:grid-cols-2">
-          {filtered.map(
-            (
-              {
-                subject,
-                wrongCount,
-                quizCount,
-                finalCount,
-                completedChapters,
-                totalChapters,
-                progressPercent,
-              },
-              idx
-            ) => {
-              const badgeTone =
-                CODE_BADGE_TONES[idx % CODE_BADGE_TONES.length];
-              const hoverSummary = `${subject.questions.length} câu hỏi · ${quizCount} bài Quiz · ${finalCount} đề Thi thử`;
+        <div className="overflow-x-auto rounded-lg border border-sage-border bg-paper">
+          <table className="min-w-full divide-y divide-sage-border/70 text-left text-xs sm:text-sm">
+            <thead className="bg-mist/70 text-[11px] font-semibold uppercase tracking-wider text-ink-soft">
+              <tr>
+                <th className="w-28 px-3 py-2.5">Mã môn</th>
+                <th className="px-3 py-2.5">Tên môn học</th>
+                <th className="hidden sm:table-cell w-44 px-3 py-2.5">Tiến độ</th>
+                <th className="hidden md:table-cell w-32 px-3 py-2.5 text-center">Cần ôn</th>
+                <th className="w-28 px-3 py-2.5 text-right">Thao tác</th>
+              </tr>
+            </thead>
+            <tbody className="divide-y divide-sage-border/50 bg-paper">
+              {filtered.map(
+                (
+                  {
+                    subject,
+                    wrongCount,
+                    quizCount,
+                    finalCount,
+                    completedChapters,
+                    totalChapters,
+                    progressPercent,
+                  },
+                  idx
+                ) => {
+                  const badgeTone =
+                    CODE_BADGE_TONES[idx % CODE_BADGE_TONES.length];
+                  const hoverSummary = `${subject.questions.length} câu hỏi · ${quizCount} bài Quiz · ${finalCount} đề Thi thử`;
 
-              return (
-                <Link
-                  key={subject.id}
-                  to={`/subjects/${subject.id}`}
-                  title={hoverSummary}
-                  className="group rounded-3xl border border-sage-border bg-paper p-5 shadow-cozy hover:-translate-y-0.5 hover:border-moss/50 hover:shadow-md transition-all flex flex-col justify-between gap-4"
-                >
-                  <div>
-                    <div className="flex items-center justify-between gap-2">
-                      <span
-                        className={`inline-flex items-center rounded-xl px-2.5 py-1 text-xs font-mono font-semibold ${badgeTone}`}
-                      >
-                        {subject.code}
-                      </span>
-                      {wrongCount > 0 && (
-                        <span className="inline-flex items-center gap-1 rounded-xl bg-firefly-soft border border-firefly/30 px-2.5 py-1 text-xs font-medium text-wood">
-                          <AlertCircle className="h-3.5 w-3.5 text-firefly" />
-                          {wrongCount} câu hẹn ôn lại
-                        </span>
-                      )}
-                    </div>
-
-                    <h2 className="mt-3 text-lg font-bold text-ink group-hover:text-moss transition-colors leading-snug">
-                      {subject.name}
-                    </h2>
-                  </div>
-
-                  <div className="space-y-3">
-                    <div
+                  return (
+                    <tr
+                      key={subject.id}
                       title={hoverSummary}
-                      className="flex items-center gap-3"
+                      className="group hover:bg-sage-tint/35 transition-colors"
                     >
-                      <div className="h-1.5 flex-1 overflow-hidden rounded-full bg-mist-deep">
-                        <div
-                          className="h-full rounded-full bg-moss transition-all"
-                          style={{ width: `${progressPercent}%` }}
-                        />
-                      </div>
-                      <span className="text-xs font-mono font-medium text-ink-soft shrink-0">
-                        {completedChapters}/{totalChapters}
-                      </span>
-                    </div>
+                      <td className="px-3 py-2.5 whitespace-nowrap">
+                        <span
+                          className={`inline-flex items-center rounded px-2 py-0.5 text-xs font-mono font-semibold ${badgeTone}`}
+                        >
+                          {subject.code}
+                        </span>
+                      </td>
 
-                    <div className="flex justify-end">
-                      <span className="inline-flex items-center gap-1 text-xs font-semibold text-moss group-hover:translate-x-0.5 transition-transform">
-                        Học tiếp
-                        <ArrowRight className="h-3.5 w-3.5" />
-                      </span>
-                    </div>
-                  </div>
-                </Link>
-              );
-            }
-          )}
+                      <td className="px-3 py-2.5">
+                        <Link
+                          to={`/subjects/${subject.id}`}
+                          className="font-semibold text-ink group-hover:text-moss transition-colors"
+                        >
+                          {subject.name}
+                        </Link>
+                      </td>
+
+                      <td className="hidden sm:table-cell px-3 py-2.5">
+                        <div className="flex items-center gap-2">
+                          <div className="h-1.5 flex-1 overflow-hidden rounded-full bg-mist-deep">
+                            <div
+                              className="h-full rounded-full bg-moss transition-all"
+                              style={{ width: `${progressPercent}%` }}
+                            />
+                          </div>
+                          <span className="text-xs font-mono text-ink-soft shrink-0">
+                            {completedChapters}/{totalChapters}
+                          </span>
+                        </div>
+                      </td>
+
+                      <td className="hidden md:table-cell px-3 py-2.5 text-center whitespace-nowrap">
+                        {wrongCount > 0 ? (
+                          <span className="inline-flex items-center gap-1 rounded bg-firefly-soft border border-firefly/30 px-2 py-0.5 text-[11px] font-medium text-wood">
+                            <AlertCircle className="h-3 w-3 text-firefly" />
+                            {wrongCount} câu
+                          </span>
+                        ) : (
+                          <span className="text-xs text-ink-soft">—</span>
+                        )}
+                      </td>
+
+                      <td className="px-3 py-2.5 text-right whitespace-nowrap">
+                        <Link
+                          to={`/subjects/${subject.id}`}
+                          className="inline-flex items-center gap-1 text-xs font-semibold text-moss hover:underline"
+                        >
+                          Học tiếp
+                          <ArrowRight className="h-3.5 w-3.5" />
+                        </Link>
+                      </td>
+                    </tr>
+                  );
+                }
+              )}
+            </tbody>
+          </table>
         </div>
       )}
 

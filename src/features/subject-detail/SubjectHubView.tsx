@@ -335,150 +335,135 @@ export function SubjectHubView() {
       )}
 
       {activeTab === 'study' && (
-        <div className="space-y-3">
-          {subject.chapters.map((chapter) => {
-            const done = progress.completedChapterIds.includes(chapter.id);
-            const qCount = subject.questions.filter(
-              (q) => q.chapterId === chapter.id
-            ).length;
-            const matchingPack =
-              subject.examPacks.find(
-                (p) =>
-                  ((p.chapterIds.length === 1 && p.chapterIds[0] === chapter.id) ||
-                    p.title.toLowerCase().includes(chapter.title.toLowerCase())) &&
-                  (!isExamBank || p.questionCount >= qCount)
-              ) || null;
+        <div className="overflow-x-auto rounded-lg border border-sage-border bg-paper">
+          <table className="min-w-full divide-y divide-sage-border/70 text-left text-xs sm:text-sm">
+            <thead className="bg-mist/70 text-[11px] font-semibold uppercase tracking-wider text-ink-soft">
+              <tr>
+                <th className="w-24 px-3 py-2.5">Mục</th>
+                <th className="px-3 py-2.5">Nội dung</th>
+                <th className="hidden sm:table-cell w-24 px-3 py-2.5 text-center">Số câu</th>
+                <th className="w-48 px-3 py-2.5 text-right">Thao tác</th>
+              </tr>
+            </thead>
+            <tbody className="divide-y divide-sage-border/50 bg-paper">
+              {subject.chapters.map((chapter) => {
+                const done = progress.completedChapterIds.includes(chapter.id);
+                const qCount = subject.questions.filter(
+                  (q) => q.chapterId === chapter.id
+                ).length;
+                const matchingPack =
+                  subject.examPacks.find(
+                    (p) =>
+                      ((p.chapterIds.length === 1 && p.chapterIds[0] === chapter.id) ||
+                        p.title.toLowerCase().includes(chapter.title.toLowerCase())) &&
+                      (!isExamBank || p.questionCount >= qCount)
+                  ) || null;
 
-            return (
-              <div
-                key={chapter.id}
-                className="rounded-3xl border border-sage-border bg-paper p-5 shadow-cozy flex flex-col sm:flex-row sm:items-center justify-between gap-4 hover:border-moss/40 transition-colors"
-              >
-                <div className="space-y-1.5 flex-1 min-w-0">
-                  <div className="flex flex-wrap items-center gap-2">
-                    <span className="rounded-lg bg-sage-tint px-2 py-0.5 text-xs font-semibold text-moss">
-                      {isExamBank ? `Đề Kì ${chapter.order}` : `Chương ${chapter.order}`}
-                    </span>
-                    {done && (
-                      <span className="inline-flex items-center gap-1 rounded-full bg-blossom-soft border border-blossom/30 px-2.5 py-0.5 text-xs font-medium text-blossom-ink">
-                        <CheckCircle2 className="h-3 w-3" />
-                        Đã làm
+                return (
+                  <tr
+                    key={chapter.id}
+                    className="hover:bg-sage-tint/35 transition-colors"
+                  >
+                    <td className="px-3 py-2.5 whitespace-nowrap">
+                      <span className="inline-block rounded bg-sage-tint px-2 py-0.5 text-xs font-semibold text-moss">
+                        {isExamBank ? `Đề ${chapter.order}` : `Chương ${chapter.order}`}
                       </span>
-                    )}
-                    <span className="text-xs text-ink-soft">
-                      • {qCount} câu hỏi
-                    </span>
-                  </div>
-                  <h2 className="text-base font-bold text-ink">
-                    {chapter.title}
-                  </h2>
-                  <p className="text-sm leading-relaxed text-ink-soft line-clamp-2">
-                    {chapter.summary}
-                  </p>
-                </div>
+                    </td>
 
-                <div className="flex flex-wrap items-center gap-2 shrink-0">
-                  {isExamBank ? (
-                    <>
-                      <button
-                        type="button"
-                        onClick={() => {
-                          const targetPack =
-                            matchingPack ||
-                            createDynamicExamPack({
-                              subjectId: subject.id,
-                              category: 'final',
-                              title: `Đề thi: ${chapter.title}`,
-                              chapterIds: [chapter.id],
-                              questionCount: Math.max(qCount, 1),
-                              durationMinutes: Math.max(
-                                45,
-                                Math.round(qCount * 0.9)
-                              ),
-                              passScorePercent: 50,
-                            });
-                          openLaunchConfig(targetPack, 'exam');
-                        }}
-                        className="inline-flex items-center gap-1.5 rounded-2xl bg-moss px-4 py-2 text-sm font-semibold text-white hover:bg-moss-hover transition-colors shadow-sm"
-                      >
-                        <Play className="h-4 w-4 fill-white" />
-                        Vào thi ngay ({qCount} câu)
-                      </button>
-                      <button
-                        type="button"
-                        onClick={() => {
-                          const targetPack =
-                            matchingPack ||
-                            createDynamicExamPack({
-                              subjectId: subject.id,
-                              category: 'final',
-                              title: `Đề thi: ${chapter.title}`,
-                              chapterIds: [chapter.id],
-                              questionCount: Math.max(qCount, 1),
-                              durationMinutes: Math.max(
-                                45,
-                                Math.round(qCount * 0.9)
-                              ),
-                              passScorePercent: 50,
-                            });
-                          openLaunchConfig(targetPack, 'practice');
-                        }}
-                        className="inline-flex items-center gap-1.5 rounded-2xl border border-sage-border bg-paper px-3 py-2 text-sm font-medium text-ink hover:bg-sage-tint transition-colors"
-                      >
-                        Luyện tập
-                      </button>
-                      <Link
-                        to={`/subjects/${subject.id}/study/${chapter.id}`}
-                        className="inline-flex items-center gap-1 text-xs text-ink-soft hover:text-moss font-medium px-2 py-1 transition-colors"
-                      >
-                        <BookOpen className="h-3.5 w-3.5" />
-                        Ghi chú &amp; bẫy
-                      </Link>
-                    </>
-                  ) : matchingPack ? (
-                    <>
-                      <button
-                        type="button"
-                        onClick={() => openLaunchConfig(matchingPack, 'exam')}
-                        className="inline-flex items-center gap-1.5 rounded-2xl bg-moss px-4 py-2 text-sm font-semibold text-white hover:bg-moss-hover transition-colors shadow-sm"
-                      >
-                        <Play className="h-4 w-4 fill-white" />
-                        Luyện đề
-                      </button>
-                      <button
-                        type="button"
-                        onClick={() => openLaunchConfig(matchingPack, 'practice')}
-                        className="inline-flex items-center gap-1.5 rounded-2xl border border-sage-border bg-paper px-3 py-2 text-sm font-medium text-ink hover:bg-sage-tint transition-colors"
-                      >
-                        Luyện tập
-                      </button>
-                      <Link
-                        to={`/subjects/${subject.id}/study/${chapter.id}`}
-                        className="inline-flex items-center gap-1 text-xs text-ink-soft hover:text-moss font-medium px-2 py-1 transition-colors"
-                      >
-                        <BookOpen className="h-3.5 w-3.5" />
-                        Lý thuyết
-                      </Link>
-                    </>
-                  ) : (
-                    <Link
-                      to={`/subjects/${subject.id}/study/${chapter.id}`}
-                      className="inline-flex items-center gap-1.5 rounded-2xl bg-moss px-4 py-2 text-sm font-semibold text-white hover:bg-moss-hover transition-colors"
-                    >
-                      <BookOpen className="h-4 w-4" />
-                      Đọc bài học
-                    </Link>
-                  )}
-                </div>
-              </div>
-            );
-          })}
+                    <td className="px-3 py-2.5">
+                      <div className="flex flex-wrap items-center gap-2">
+                        <h2 className="text-xs sm:text-sm font-semibold text-ink">
+                          {chapter.title}
+                        </h2>
+                        {done && (
+                          <span className="inline-flex items-center gap-1 rounded bg-blossom-soft px-1.5 py-0.5 text-[11px] font-medium text-blossom-ink">
+                            <CheckCircle2 className="h-3 w-3" />
+                            Đã làm
+                          </span>
+                        )}
+                      </div>
+                    </td>
+
+                    <td className="hidden sm:table-cell px-3 py-2.5 text-center font-mono text-xs text-ink-soft whitespace-nowrap">
+                      {qCount} câu
+                    </td>
+
+                    <td className="px-3 py-2.5 text-right whitespace-nowrap">
+                      <div className="inline-flex items-center justify-end gap-2">
+                        {isExamBank ? (
+                          <>
+                            <button
+                              type="button"
+                              onClick={() => {
+                                const targetPack =
+                                  matchingPack ||
+                                  createDynamicExamPack({
+                                    subjectId: subject.id,
+                                    category: 'final',
+                                    title: `Đề thi: ${chapter.title}`,
+                                    chapterIds: [chapter.id],
+                                    questionCount: Math.max(qCount, 1),
+                                    durationMinutes: Math.max(
+                                      45,
+                                      Math.round(qCount * 0.9)
+                                    ),
+                                    passScorePercent: 50,
+                                  });
+                                openLaunchConfig(targetPack, 'exam');
+                              }}
+                              className="inline-flex items-center gap-1 rounded bg-moss px-2.5 py-1 text-xs font-semibold text-white hover:bg-moss-hover transition-colors"
+                            >
+                              <Play className="h-3 w-3 fill-white" />
+                              Vào thi
+                            </button>
+                            <Link
+                              to={`/subjects/${subject.id}/study/${chapter.id}`}
+                              className="inline-flex items-center gap-1 text-xs text-ink-soft hover:text-moss font-medium px-1.5 py-1 transition-colors"
+                            >
+                              <BookOpen className="h-3.5 w-3.5" />
+                              Ghi chú
+                            </Link>
+                          </>
+                        ) : matchingPack ? (
+                          <>
+                            <button
+                              type="button"
+                              onClick={() => openLaunchConfig(matchingPack, 'exam')}
+                              className="inline-flex items-center gap-1 rounded bg-moss px-2.5 py-1 text-xs font-semibold text-white hover:bg-moss-hover transition-colors"
+                            >
+                              <Play className="h-3 w-3 fill-white" />
+                              Luyện đề
+                            </button>
+                            <Link
+                              to={`/subjects/${subject.id}/study/${chapter.id}`}
+                              className="inline-flex items-center gap-1 text-xs text-ink-soft hover:text-moss font-medium px-1.5 py-1 transition-colors"
+                            >
+                              <BookOpen className="h-3.5 w-3.5" />
+                              Lý thuyết
+                            </Link>
+                          </>
+                        ) : (
+                          <Link
+                            to={`/subjects/${subject.id}/study/${chapter.id}`}
+                            className="inline-flex items-center gap-1 rounded bg-moss px-2.5 py-1 text-xs font-semibold text-white hover:bg-moss-hover transition-colors"
+                          >
+                            <BookOpen className="h-3 w-3" />
+                            Đọc bài học
+                          </Link>
+                        )}
+                      </div>
+                    </td>
+                  </tr>
+                );
+              })}
+            </tbody>
+          </table>
         </div>
       )}
 
       {activeTab === 'quiz' && (
         <div className="space-y-5">
-          <div className="overflow-x-auto rounded-3xl border border-sage-border bg-paper shadow-cozy">
+          <div className="overflow-x-auto rounded-lg border border-sage-border bg-paper">
             <table className="min-w-full divide-y divide-sage-border/70 text-left text-sm">
               <thead className="bg-mist/70 text-xs font-semibold uppercase tracking-wider text-ink-soft">
                 <tr>
@@ -605,7 +590,7 @@ export function SubjectHubView() {
 
       {activeTab === 'final' && (
         <div className="space-y-5">
-          <div className="overflow-x-auto rounded-3xl border border-sage-border bg-paper shadow-cozy">
+          <div className="overflow-x-auto rounded-lg border border-sage-border bg-paper">
             <table className="min-w-full divide-y divide-sage-border/70 text-left text-sm">
               <thead className="bg-mist/70 text-xs font-semibold uppercase tracking-wider text-ink-soft">
                 <tr>
