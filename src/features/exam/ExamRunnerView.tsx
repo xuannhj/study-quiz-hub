@@ -4,8 +4,10 @@ import {
   ArrowLeft,
   ArrowRight,
   Bookmark,
+  Check,
   CheckCircle2,
   Clock,
+  Copy,
   Edit3,
   Eye,
   EyeOff,
@@ -156,6 +158,24 @@ export function ExamRunnerView() {
     setNoteDraft(existing?.content ?? '');
     setSavedNoteSuccess(false);
   }, [currentQuestion?.id]);
+
+  const [copiedQuestion, setCopiedQuestion] = useState(false);
+
+  const handleCopyQuestion = useCallback(async () => {
+    if (!currentQuestion) return;
+    const promptText = cleanQuestionPrompt(currentQuestion.prompt);
+    const optionsText = currentQuestion.options
+      .map((o, idx) => `${LETTERS[idx] ?? idx + 1}. ${o.text}`)
+      .join('\n');
+    const fullText = `${promptText}\n${optionsText}`;
+    try {
+      await navigator.clipboard.writeText(fullText);
+      setCopiedQuestion(true);
+      setTimeout(() => setCopiedQuestion(false), 1800);
+    } catch {
+      // Fallback ignored if clipboard unavailable
+    }
+  }, [currentQuestion]);
 
   const handleSaveQuestionNote = useCallback(() => {
     if (!currentQuestion || !subject) return;
@@ -596,6 +616,24 @@ export function ExamRunnerView() {
               </button>
               <button
                 type="button"
+                onClick={handleCopyQuestion}
+                className="inline-flex items-center gap-1 rounded-xl border border-sage-border px-2.5 py-1 text-xs font-medium text-ink-soft hover:bg-sage-tint transition-colors"
+                title="Copy câu hỏi và đáp án"
+              >
+                {copiedQuestion ? (
+                  <>
+                    <Check className="h-3.5 w-3.5 text-moss" />
+                    <span className="text-moss font-semibold">Đã copy</span>
+                  </>
+                ) : (
+                  <>
+                    <Copy className="h-3.5 w-3.5" />
+                    <span>Copy</span>
+                  </>
+                )}
+              </button>
+              <button
+                type="button"
                 onClick={() => setShowNoteBox((prev) => !prev)}
                 className={`inline-flex items-center gap-1 rounded-xl border px-2.5 py-1 text-xs font-medium transition-colors ${
                   noteDraft
@@ -610,7 +648,7 @@ export function ExamRunnerView() {
             </div>
           </div>
 
-          <div className="text-base font-medium leading-relaxed text-ink">
+          <div className="text-base font-medium leading-relaxed text-ink select-text">
             <FormattedText content={cleanQuestionPrompt(currentQuestion.prompt)} />
           </div>
 
@@ -645,11 +683,14 @@ export function ExamRunnerView() {
                 <button
                   key={opt.id}
                   type="button"
-                  onClick={() => toggleOption(opt.id)}
-                  className={`w-full text-left rounded-2xl border p-3.5 text-sm transition-all flex items-start gap-3 ${optionClass}`}
+                  onClick={() => {
+                    if (window.getSelection()?.toString().trim()) return;
+                    toggleOption(opt.id);
+                  }}
+                  className={`w-full text-left rounded-2xl border p-3.5 text-sm transition-all flex items-start gap-3 select-text ${optionClass}`}
                 >
                   <span
-                    className={`inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-lg border text-xs font-mono font-semibold ${
+                    className={`inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-lg border text-xs font-mono font-semibold select-none ${
                       selected
                         ? 'border-moss bg-moss text-white'
                         : 'border-sage-border bg-mist text-ink-soft'
@@ -657,7 +698,7 @@ export function ExamRunnerView() {
                   >
                     {LETTERS[idx] ?? idx + 1}
                   </span>
-                  <div className="pt-0.5 leading-relaxed flex-1">
+                  <div className="pt-0.5 leading-relaxed flex-1 select-text">
                     <FormattedOptionText text={opt.text} />
                   </div>
                 </button>
