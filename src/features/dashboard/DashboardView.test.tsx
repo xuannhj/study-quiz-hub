@@ -26,7 +26,7 @@ describe('DashboardView minimal calm layout', () => {
     expect(screen.getByText('Software Requirements')).toBeInTheDocument();
     expect(screen.getByText('SWR-PDF')).toBeInTheDocument();
     expect(screen.getByText('0/19')).toBeInTheDocument();
-    expect(screen.getByText('0/5')).toBeInTheDocument();
+    expect(screen.getAllByText('0/5').length).toBeGreaterThanOrEqual(1);
     expect(
       screen.getByRole('link', { name: /bắt đầu ôn ngay/i })
     ).toBeInTheDocument();

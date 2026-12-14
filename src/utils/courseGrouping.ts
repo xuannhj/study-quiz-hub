@@ -1,4 +1,4 @@
-export type CourseGroup = 'all' | 'fer' | 'swr' | 'swt';
+export type CourseGroup = 'all' | 'fer' | 'swr' | 'swt' | 'wdu';
 
 export interface CourseGroupMeta {
   id: CourseGroup;
@@ -37,15 +37,23 @@ export const COURSE_GROUPS: CourseGroupMeta[] = [
     icon: '🧪',
     title: 'Software Testing',
   },
+  {
+    id: 'wdu',
+    label: 'WDU203c',
+    badge: 'UI/UX',
+    icon: '🎨',
+    title: 'UI/UX Design',
+  },
 ];
 
 export function getSubjectCourseGroup(
   subjectId: string,
   code?: string
-): 'fer' | 'swr' | 'swt' {
+): 'fer' | 'swr' | 'swt' | 'wdu' {
   const text = `${subjectId} ${code ?? ''}`.toLowerCase();
   if (text.includes('fer') || text.includes('react')) return 'fer';
   if (text.includes('swt') || text.includes('test')) return 'swt';
+  if (text.includes('wdu') || text.includes('ui/ux')) return 'wdu';
   if (text.includes('swr') || text.includes('requirement')) return 'swr';
   return 'swr';
 }

@@ -159,6 +159,7 @@ export function MistakeNotebookView() {
       fer: { unmastered: 0, noteCount: 0 },
       swr: { unmastered: 0, noteCount: 0 },
       swt: { unmastered: 0, noteCount: 0 },
+      wdu: { unmastered: 0, noteCount: 0 },
     };
 
     for (const sub of subjects) {
@@ -397,17 +398,17 @@ export function MistakeNotebookView() {
         </div>
 
         {/* Header CTA action buttons */}
-        <div className="flex flex-wrap items-center gap-2.5">
+        <div className="flex flex-wrap items-center gap-2">
           {mainTab === 'mistakes' ? (
             <>
               {/* View Mode Toggle */}
-              <div className="inline-flex items-center rounded-2xl bg-mist-deep p-1 border border-sage-border">
+              <div className="inline-flex items-center rounded-md bg-mist-deep p-0.5 border border-sage-border">
                 <button
                   type="button"
                   onClick={() => setViewMode('flashcard')}
-                  className={`inline-flex items-center gap-1.5 rounded-xl px-3 py-1.5 text-xs font-semibold transition-colors ${
+                  className={`inline-flex items-center gap-1.5 rounded px-2.5 py-1 text-xs font-semibold transition-colors ${
                     viewMode === 'flashcard'
-                      ? 'bg-paper text-ink shadow-sm'
+                      ? 'bg-paper text-ink shadow-xs'
                       : 'text-ink-soft hover:text-ink'
                   }`}
                 >
@@ -417,9 +418,9 @@ export function MistakeNotebookView() {
                 <button
                   type="button"
                   onClick={() => setViewMode('list')}
-                  className={`inline-flex items-center gap-1.5 rounded-xl px-3 py-1.5 text-xs font-semibold transition-colors ${
+                  className={`inline-flex items-center gap-1.5 rounded px-2.5 py-1 text-xs font-semibold transition-colors ${
                     viewMode === 'list'
-                      ? 'bg-paper text-ink shadow-sm'
+                      ? 'bg-paper text-ink shadow-xs'
                       : 'text-ink-soft hover:text-ink'
                   }`}
                 >
@@ -432,9 +433,9 @@ export function MistakeNotebookView() {
                 <button
                   type="button"
                   onClick={handleStartPracticeQuiz}
-                  className="inline-flex items-center gap-2 rounded-2xl bg-moss px-4 py-2 text-xs sm:text-sm font-semibold text-white shadow-sm hover:bg-moss-hover transition-colors"
+                  className="inline-flex items-center gap-1.5 rounded-md bg-moss px-3 py-1.5 text-xs font-semibold text-white hover:bg-moss-hover transition-colors"
                 >
-                  <Play className="h-4 w-4 fill-current" />
+                  <Play className="h-3.5 w-3.5 fill-current" />
                   Làm bài test lại ({filteredItems.length} câu)
                 </button>
               )}
@@ -443,24 +444,24 @@ export function MistakeNotebookView() {
             <button
               type="button"
               onClick={() => setShowNewNoteModal(true)}
-              className="inline-flex items-center gap-2 rounded-2xl bg-moss px-4 py-2 text-xs sm:text-sm font-semibold text-white shadow-sm hover:bg-moss-hover transition-colors"
+              className="inline-flex items-center gap-1.5 rounded-md bg-moss px-3 py-1.5 text-xs font-semibold text-white hover:bg-moss-hover transition-colors"
             >
-              <Plus className="h-4 w-4" />
+              <Plus className="h-3.5 w-3.5" />
               Tạo ghi chú mới
             </button>
           )}
         </div>
       </div>
 
-      {/* Main Mode Tabs Switcher */}
-      <div className="flex items-center gap-2 border-b border-sage-border/70 pb-3">
+      {/* Main Mode Tabs Switcher — Flat underline tabs */}
+      <div className="flex items-center gap-5 border-b border-sage-border">
         <button
           type="button"
           onClick={() => setMainTab('mistakes')}
-          className={`inline-flex items-center gap-2 rounded-2xl px-4 py-2 text-xs sm:text-sm font-bold transition-colors ${
+          className={`inline-flex items-center gap-1.5 border-b-2 pb-2.5 text-xs sm:text-sm font-semibold transition-colors -mb-px ${
             mainTab === 'mistakes'
-              ? 'bg-moss text-white shadow-sm'
-              : 'bg-paper text-ink-soft border border-sage-border hover:bg-sage-tint hover:text-ink'
+              ? 'border-moss text-moss'
+              : 'border-transparent text-ink-soft hover:text-ink'
           }`}
         >
           <Layers className="h-4 w-4" />
@@ -470,10 +471,10 @@ export function MistakeNotebookView() {
         <button
           type="button"
           onClick={() => setMainTab('notes')}
-          className={`inline-flex items-center gap-2 rounded-2xl px-4 py-2 text-xs sm:text-sm font-bold transition-colors ${
+          className={`inline-flex items-center gap-1.5 border-b-2 pb-2.5 text-xs sm:text-sm font-semibold transition-colors -mb-px ${
             mainTab === 'notes'
-              ? 'bg-moss text-white shadow-sm'
-              : 'bg-paper text-ink-soft border border-sage-border hover:bg-sage-tint hover:text-ink'
+              ? 'border-moss text-moss'
+              : 'border-transparent text-ink-soft hover:text-ink'
           }`}
         >
           <BookMarked className="h-4 w-4" />
@@ -481,9 +482,9 @@ export function MistakeNotebookView() {
         </button>
       </div>
 
-      {/* Course Group Selector (FER - SWR - SWT Segmented Control) */}
-      <div className="space-y-2">
-        <div className="flex flex-wrap items-center gap-1.5 p-1 rounded-2xl bg-paper border border-sage-border shadow-soft">
+      {/* Compact Single-Strip Subject & Sub-subject Filter */}
+      <div className="flex flex-wrap items-center justify-between gap-2 border-b border-sage-border/60 pb-2.5">
+        <div className="flex flex-wrap items-center gap-1">
           {COURSE_GROUPS.map((tab) => {
             const isActive = selectedCourseGroup === tab.id;
             const badgeCount =
@@ -500,84 +501,61 @@ export function MistakeNotebookView() {
                   setSelectedSubjectId('all');
                   goToCard(0);
                 }}
-                className={`inline-flex items-center gap-1.5 rounded-xl px-3.5 py-1.5 text-xs sm:text-sm font-semibold transition-all ${
+                className={`inline-flex items-center gap-1 rounded px-2.5 py-1 text-xs font-medium transition-colors ${
                   isActive
-                    ? 'bg-moss text-white shadow-sm'
+                    ? 'bg-moss/12 text-moss font-bold'
                     : 'text-ink-soft hover:text-ink hover:bg-mist/70'
                 }`}
               >
-                <span>{tab.icon}</span>
                 <span>{tab.label}</span>
-                <span
-                  className={`text-[11px] px-1.5 py-0.2 rounded-full font-mono ${
-                    isActive ? 'bg-white/20 text-white' : 'bg-mist-deep text-ink-soft'
-                  }`}
-                >
-                  {badgeCount}
-                </span>
+                <span className="text-[11px] opacity-75 font-mono">({badgeCount})</span>
               </button>
             );
           })}
         </div>
 
-        {/* Sub-selector if a course group is selected (e.g. FER, SWR, SWT) */}
         {selectedCourseGroup !== 'all' && (
-          <div className="flex flex-wrap items-center gap-1.5 pl-1 animate-fade-in">
-            <span className="text-xs text-ink-soft mr-1 font-medium">Chi tiết:</span>
-            <button
-              type="button"
-              onClick={() => {
-                setSelectedSubjectId('all');
+          <div className="flex flex-wrap items-center gap-1.5">
+            <span className="text-[11px] text-ink-soft">Môn:</span>
+            <select
+              aria-label="Lọc môn chi tiết"
+              value={selectedSubjectId}
+              onChange={(e) => {
+                setSelectedSubjectId(e.target.value);
                 goToCard(0);
               }}
-              className={`rounded-xl px-3 py-1 text-xs font-semibold transition-colors ${
-                selectedSubjectId === 'all'
-                  ? 'bg-sage-tint text-moss border border-moss/30 font-bold'
-                  : 'bg-paper text-ink-soft border border-sage-border hover:bg-mist'
-              }`}
+              className="rounded border border-sage-border bg-paper px-2 py-1 text-xs text-ink focus:border-moss focus:outline-none"
             >
-              Tất cả {COURSE_GROUPS.find((g) => g.id === selectedCourseGroup)?.label}
-            </button>
-            {subjects
-              .filter(
-                (s) =>
-                  getSubjectCourseGroup(s.id, s.code) === selectedCourseGroup
-              )
-              .map((sub) => {
-                const isSelected = selectedSubjectId === sub.id;
-                const stat = subjectStats.perSubject[sub.id];
-                const count =
-                  mainTab === 'mistakes'
-                    ? stat?.unmastered ?? 0
-                    : stat?.noteCount ?? 0;
-                return (
-                  <button
-                    key={sub.id}
-                    type="button"
-                    onClick={() => {
-                      setSelectedSubjectId(sub.id);
-                      goToCard(0);
-                    }}
-                    className={`rounded-xl px-3 py-1 text-xs font-semibold transition-colors flex items-center gap-1.5 ${
-                      isSelected
-                        ? 'bg-sage-tint text-moss border border-moss/30 font-bold'
-                        : 'bg-paper text-ink-soft border border-sage-border hover:bg-mist'
-                    }`}
-                  >
-                    <span>{sub.code}</span>
-                    <span className="text-[10px] opacity-75 font-mono">({count})</span>
-                  </button>
-                );
-              })}
+              <option value="all">
+                Tất cả {COURSE_GROUPS.find((g) => g.id === selectedCourseGroup)?.label}
+              </option>
+              {subjects
+                .filter(
+                  (s) =>
+                    getSubjectCourseGroup(s.id, s.code) === selectedCourseGroup
+                )
+                .map((sub) => {
+                  const stat = subjectStats.perSubject[sub.id];
+                  const count =
+                    mainTab === 'mistakes'
+                      ? stat?.unmastered ?? 0
+                      : stat?.noteCount ?? 0;
+                  return (
+                    <option key={sub.id} value={sub.id}>
+                      {sub.code} ({count})
+                    </option>
+                  );
+                })}
+            </select>
           </div>
         )}
       </div>
 
       {/* Modal / Form: Create New Study Note */}
       {showNewNoteModal && (
-        <div className="rounded-3xl border border-amber-300 bg-amber-50/70 p-6 shadow-cozy space-y-4 animate-fade-in">
+        <div className="rounded-lg border border-amber-300 bg-amber-50/70 p-4 space-y-3">
           <div className="flex items-center justify-between">
-            <h3 className="text-base font-bold text-amber-950 flex items-center gap-2">
+            <h3 className="text-sm font-bold text-amber-950 flex items-center gap-2">
               <BookMarked className="h-4 w-4 text-amber-700" />
               Thêm ghi chú kiến thức mới
             </h3>
@@ -590,7 +568,7 @@ export function MistakeNotebookView() {
             </button>
           </div>
 
-          <form onSubmit={handleCreateNote} className="space-y-4">
+          <form onSubmit={handleCreateNote} className="space-y-3">
             <div>
               <label
                 htmlFor="note-subject-select"
@@ -602,7 +580,7 @@ export function MistakeNotebookView() {
                 id="note-subject-select"
                 value={newNoteSubjectId}
                 onChange={(e) => setNewNoteSubjectId(e.target.value)}
-                className="w-full sm:w-64 rounded-xl border border-amber-200 bg-white p-2.5 text-xs text-ink focus:border-amber-400 focus:outline-none"
+                className="w-full sm:w-64 rounded border border-amber-200 bg-white p-2 text-xs text-ink focus:border-amber-400 focus:outline-none"
               >
                 {subjects.map((s) => (
                   <option key={s.id} value={s.id}>
@@ -624,23 +602,23 @@ export function MistakeNotebookView() {
                 value={newNoteContent}
                 onChange={(e) => setNewNoteContent(e.target.value)}
                 placeholder="Ví dụ: Trong Redux Toolkit, createSlice sẽ tự sinh actions và action creators. Trong SWR, Non-functional requirements định nghĩa chất lượng hệ thống..."
-                rows={4}
-                className="w-full rounded-2xl border border-amber-200 bg-white p-3 text-sm text-ink placeholder:text-ink-soft/60 focus:border-amber-400 focus:outline-none focus:ring-2 focus:ring-amber-200"
+                rows={3}
+                className="w-full rounded border border-amber-200 bg-white p-2.5 text-sm text-ink placeholder:text-ink-soft/60 focus:border-amber-400 focus:outline-none"
               />
             </div>
 
-            <div className="flex justify-end gap-2.5">
+            <div className="flex justify-end gap-2">
               <button
                 type="button"
                 onClick={() => setShowNewNoteModal(false)}
-                className="rounded-xl border border-amber-200 bg-white px-4 py-2 text-xs font-semibold text-amber-900 hover:bg-amber-100/50 transition-colors"
+                className="rounded border border-amber-200 bg-white px-3 py-1.5 text-xs font-semibold text-amber-900 hover:bg-amber-100/50 transition-colors"
               >
                 Hủy bỏ
               </button>
               <button
                 type="submit"
                 disabled={!newNoteContent.trim()}
-                className="rounded-xl bg-moss px-5 py-2 text-xs font-semibold text-white hover:bg-moss-hover disabled:opacity-50 shadow-sm transition-colors"
+                className="rounded bg-moss px-4 py-1.5 text-xs font-semibold text-white hover:bg-moss-hover disabled:opacity-50 transition-colors"
               >
                 Lưu vào Sổ tay
               </button>
@@ -652,9 +630,9 @@ export function MistakeNotebookView() {
       {/* Main Tab 1: Mistakes & Flashcards */}
       {mainTab === 'mistakes' ? (
         <>
-          {/* Status filter bar */}
-          <div className="flex flex-wrap items-center justify-between gap-3 text-xs sm:text-sm">
-            <div className="flex flex-wrap items-center gap-1.5">
+          {/* Compact Status filter bar */}
+          <div className="flex flex-wrap items-center justify-between gap-2 text-xs">
+            <div className="flex flex-wrap items-center gap-1">
               <span className="text-ink-soft mr-1 font-medium">Lọc theo:</span>
               {(
                 [
@@ -671,10 +649,10 @@ export function MistakeNotebookView() {
                     setStatusFilter(tab.key);
                     goToCard(0);
                   }}
-                  className={`rounded-xl px-3 py-1 font-medium transition-colors ${
+                  className={`rounded px-2.5 py-1 font-medium transition-colors ${
                     statusFilter === tab.key
                       ? 'bg-ink text-paper font-semibold'
-                      : 'bg-paper text-ink-soft border border-sage-border hover:bg-sage-tint hover:text-ink'
+                      : 'text-ink-soft hover:bg-sage-tint hover:text-ink'
                   }`}
                 >
                   {tab.label}
@@ -690,26 +668,24 @@ export function MistakeNotebookView() {
 
           {/* Mistakes Content Area */}
           {filteredItems.length === 0 ? (
-            <div className="rounded-3xl border border-dashed border-sage-border bg-paper p-10 text-center space-y-4 shadow-cozy">
-              <div className="inline-flex h-16 w-16 items-center justify-center rounded-3xl bg-firefly-soft text-amber-700 text-3xl">
-                🍮
-              </div>
+            <div className="rounded-lg border border-dashed border-sage-border bg-paper p-8 text-center space-y-3">
+              <div className="text-2xl">🍮</div>
               <div className="space-y-1">
-                <h3 className="text-lg font-bold text-ink">
+                <h3 className="text-base font-bold text-ink">
                   {statusFilter === 'unmastered'
                     ? 'Tuyệt vời quá! Bé không còn câu sai nào cần ôn!'
                     : 'Chưa có câu hỏi nào trong danh mục này'}
                 </h3>
-                <p className="text-sm text-ink-soft max-w-md mx-auto">
+                <p className="text-xs text-ink-soft max-w-md mx-auto">
                   {statusFilter === 'unmastered'
                     ? 'Bé đã chinh phục hết các câu từng sai của môn này rồi. Hãy thử sức thêm các đề thi mới nhé!'
                     : 'Làm bài thi thử và quiz, hệ thống sẽ tự động lưu lại những câu bé chọn nhầm để ôn tập tại đây.'}
                 </p>
               </div>
-              <div className="pt-2">
+              <div>
                 <Link
                   to="/"
-                  className="inline-flex items-center gap-2 rounded-2xl bg-moss px-5 py-2.5 text-sm font-semibold text-white shadow-sm hover:bg-moss-hover transition-colors"
+                  className="inline-flex items-center gap-1.5 rounded-md bg-moss px-4 py-2 text-xs font-semibold text-white hover:bg-moss-hover transition-colors"
                 >
                   Về trang chủ chọn đề thi
                 </Link>
@@ -769,8 +745,8 @@ export function MistakeNotebookView() {
 
               {/* Flashcard Body */}
               <div
-                className={`rounded-3xl border border-sage-border bg-paper p-6 sm:p-8 shadow-cozy min-h-[380px] flex flex-col justify-between gap-6 transition-all duration-300 ${
-                  isFlipped ? 'ring-2 ring-moss/30' : ''
+                className={`rounded-lg border border-sage-border bg-paper p-5 sm:p-6 min-h-[360px] flex flex-col justify-between gap-5 transition-colors ${
+                  isFlipped ? 'border-moss/50' : ''
                 }`}
               >
                 {/* Front Side */}
@@ -975,140 +951,126 @@ export function MistakeNotebookView() {
               </div>
             </div>
           ) : (
-            /* List Mode */
-            <div className="space-y-4">
-              <div className="divide-y divide-sage-border/80 rounded-3xl border border-sage-border bg-paper p-4 sm:p-6 shadow-cozy">
-                {filteredItems.map((item, idx) => {
-                  const isMastered = item.stat.mastered;
-                  const itemNote = notes.find((n) => n.questionId === item.question.id);
+            /* List Mode — Clean Compact Table */
+            <div className="overflow-x-auto rounded-lg border border-sage-border bg-paper">
+              <table className="w-full text-left border-collapse text-xs">
+                <thead>
+                  <tr className="border-b border-sage-border bg-mist/60 text-ink-soft uppercase tracking-wider text-[11px]">
+                    <th className="py-2.5 px-3 font-semibold w-10">#</th>
+                    <th className="py-2.5 px-3 font-semibold w-24">Môn</th>
+                    <th className="py-2.5 px-3 font-semibold">Câu hỏi, Đáp án đúng &amp; Giải thích</th>
+                    <th className="py-2.5 px-3 font-semibold w-28">Trạng thái</th>
+                    <th className="py-2.5 px-3 font-semibold text-right w-36">Thao tác</th>
+                  </tr>
+                </thead>
+                <tbody className="divide-y divide-sage-border/70">
+                  {filteredItems.map((item, idx) => {
+                    const isMastered = item.stat.mastered;
+                    const itemNote = notes.find((n) => n.questionId === item.question.id);
+                    const correctOptions = item.question.options.filter((o) =>
+                      item.question.correctOptionIds.includes(o.id)
+                    );
 
-                  return (
-                    <div key={item.question.id} className="py-4 first:pt-0 last:pb-0 space-y-3">
-                      <div className="flex items-start justify-between gap-4">
-                        <div className="space-y-1.5 flex-1">
-                          <div className="flex flex-wrap items-center gap-2">
-                            <span className="text-xs font-bold text-ink-soft">
-                              #{idx + 1}
-                            </span>
-                            <span className="rounded-lg bg-sage-tint px-2 py-0.5 text-xs font-bold text-ink">
-                              {item.subject.code}
-                            </span>
-                            {item.stat.wrongCount >= 2 && (
-                              <span className="rounded-lg bg-blossom-soft px-2 py-0.5 text-xs font-semibold text-blossom-ink flex items-center gap-1">
-                                <AlertTriangle className="h-3 w-3" />
-                                Sai {item.stat.wrongCount} lần
-                              </span>
-                            )}
-                            {isMastered && (
-                              <span className="rounded-lg bg-emerald-100 text-emerald-800 px-2 py-0.5 text-xs font-semibold flex items-center gap-1">
-                                <Check className="h-3 w-3" /> Đã thuộc
-                              </span>
-                            )}
-                            {itemNote && (
-                              <span className="rounded-lg bg-amber-100 text-amber-900 px-2 py-0.5 text-xs font-semibold flex items-center gap-1">
-                                <BookMarked className="h-3 w-3 text-amber-700" /> Có ghi chú
-                              </span>
-                            )}
-                          </div>
-                          <div className="text-sm font-semibold text-ink leading-relaxed">
+                    return (
+                      <tr key={item.question.id} className="align-top hover:bg-mist/30 transition-colors">
+                        <td className="py-3 px-3 font-mono font-semibold text-ink-soft">
+                          #{idx + 1}
+                        </td>
+                        <td className="py-3 px-3">
+                          <span className="inline-block rounded bg-sage-tint px-1.5 py-0.5 font-bold text-ink">
+                            {item.subject.code}
+                          </span>
+                        </td>
+                        <td className="py-3 px-3 space-y-2">
+                          <div className="text-sm font-semibold text-ink leading-snug">
                             <FormattedText content={cleanQuestionPrompt(item.question.prompt)} />
                           </div>
-                        </div>
 
-                        <button
-                          type="button"
-                          onClick={() => handleToggleMastered(item, !isMastered)}
-                          className={`shrink-0 inline-flex items-center gap-1.5 rounded-xl px-3 py-1.5 text-xs font-semibold transition-colors ${
-                            isMastered
-                              ? 'border border-sage-border text-ink-soft hover:bg-sage-tint'
-                              : 'bg-moss text-white hover:bg-moss-hover shadow-sm'
-                          }`}
-                        >
-                          {isMastered ? (
-                            <>
-                              <RotateCcw className="h-3.5 w-3.5" />
-                              <span>Học lại</span>
-                            </>
-                          ) : (
-                            <>
-                              <Check className="h-3.5 w-3.5" />
-                              <span>Đánh dấu Đã thuộc</span>
-                            </>
+                          {item.question.imageUrl && (
+                            <div className="max-w-sm">
+                              <QuestionDiagram
+                                imageUrl={item.question.imageUrl}
+                                imageCaption={item.question.imageCaption}
+                                compact
+                              />
+                            </div>
                           )}
-                        </button>
-                      </div>
 
-                      {item.question.imageUrl && (
-                        <div className="max-w-md pt-1">
-                          <QuestionDiagram
-                            imageUrl={item.question.imageUrl}
-                            imageCaption={item.question.imageCaption}
-                            compact
-                          />
-                        </div>
-                      )}
-
-                      {/* Options with correct highlighted */}
-                      <div className="grid gap-1.5 pl-2 sm:pl-4 border-l-2 border-sage-border">
-                        {item.question.options.map((opt, oIdx) => {
-                          const letter = String.fromCharCode(65 + oIdx);
-                          const isCorrect = item.question.correctOptionIds.includes(
-                            opt.id
-                          );
-                          return (
-                            <div
-                              key={opt.id}
-                              className={`text-xs p-2 rounded-xl flex items-center gap-2 ${
-                                isCorrect
-                                  ? 'bg-emerald-50 text-emerald-900 font-semibold'
-                                  : 'text-ink-soft'
-                              }`}
-                            >
-                              <span className="font-bold">{letter}.</span>
-                              <div className="flex-1">
+                          <div className="space-y-1 border-l-2 border-emerald-400 pl-2.5">
+                            {correctOptions.map((opt) => (
+                              <div key={opt.id} className="text-xs font-semibold text-emerald-800 flex items-start gap-1.5">
+                                <span>{opt.id}.</span>
                                 <FormattedOptionText text={opt.text} />
                               </div>
-                              {isCorrect && (
-                                <span className="ml-auto text-[11px] text-emerald-700">
-                                  (Đáp án đúng)
-                                </span>
-                              )}
+                            ))}
+                          </div>
+
+                          {item.question.explanation && (
+                            <div className="text-xs text-ink-soft leading-relaxed">
+                              <strong className="text-moss">Giải thích: </strong>
+                              <FormattedText content={item.question.explanation} className="inline font-normal" />
                             </div>
-                          );
-                        })}
-                      </div>
+                          )}
 
-                      {/* Explanation box */}
-                      {item.question.explanation && (
-                        <div className="rounded-xl bg-mist-deep p-3 text-xs text-ink leading-relaxed">
-                          <strong className="text-moss">Giải thích: </strong>
-                          <FormattedText content={item.question.explanation} className="inline font-normal" />
-                        </div>
-                      )}
-
-                      {/* Attached note if exists */}
-                      {itemNote && (
-                        <div className="rounded-xl bg-amber-50/90 border border-amber-200/80 p-3 text-xs text-amber-950 space-y-1">
-                          <strong className="text-amber-800 flex items-center gap-1">
-                            <BookMarked className="h-3.5 w-3.5 text-amber-700" />
-                            Ghi chú của Xuân Nhi:
-                          </strong>
-                          <p className="whitespace-pre-line">{itemNote.content}</p>
-                        </div>
-                      )}
-                    </div>
-                  );
-                })}
-              </div>
+                          {itemNote && (
+                            <div className="rounded bg-amber-50 border border-amber-200 px-2.5 py-1.5 text-xs text-amber-950">
+                              <strong className="text-amber-800">Ghi chú: </strong>
+                              <span className="whitespace-pre-line">{itemNote.content}</span>
+                            </div>
+                          )}
+                        </td>
+                        <td className="py-3 px-3 space-y-1">
+                          {item.stat.wrongCount >= 2 && (
+                            <div className="inline-flex items-center gap-1 text-blossom-ink font-semibold">
+                              <AlertTriangle className="h-3 w-3" />
+                              Sai {item.stat.wrongCount} lần
+                            </div>
+                          )}
+                          {isMastered ? (
+                            <div className="inline-flex items-center gap-1 text-emerald-700 font-semibold">
+                              <Check className="h-3 w-3" /> Đã thuộc
+                            </div>
+                          ) : (
+                            <div className="text-ink-soft">Cần ôn</div>
+                          )}
+                        </td>
+                        <td className="py-3 px-3 text-right">
+                          <button
+                            type="button"
+                            onClick={() => handleToggleMastered(item, !isMastered)}
+                            className={`inline-flex items-center gap-1 rounded px-2.5 py-1 text-xs font-semibold transition-colors ${
+                              isMastered
+                                ? 'border border-sage-border text-ink-soft hover:bg-sage-tint'
+                                : 'bg-moss text-white hover:bg-moss-hover'
+                            }`}
+                          >
+                            {isMastered ? (
+                              <>
+                                <RotateCcw className="h-3 w-3" />
+                                <span>Học lại</span>
+                              </>
+                            ) : (
+                              <>
+                                <Check className="h-3 w-3" />
+                                <span>Đánh dấu Đã thuộc</span>
+                              </>
+                            )}
+                          </button>
+                        </td>
+                      </tr>
+                    );
+                  })}
+                </tbody>
+              </table>
             </div>
           )}
         </>
       ) : (
-        /* Main Tab 2: Study Notes View */
-        <div className="space-y-4">
+        /* Main Tab 2: Study Notes View — Clean Compact Table */
+        <div className="space-y-3">
           {/* Note Status Filter */}
-          <div className="flex flex-wrap items-center justify-between gap-3 text-xs sm:text-sm">
-            <div className="flex flex-wrap items-center gap-1.5">
+          <div className="flex flex-wrap items-center justify-between gap-2 text-xs">
+            <div className="flex flex-wrap items-center gap-1">
               <span className="text-ink-soft mr-1 font-medium">Trạng thái:</span>
               {(
                 [
@@ -1121,10 +1083,10 @@ export function MistakeNotebookView() {
                   key={tab.key}
                   type="button"
                   onClick={() => setNoteStatusFilter(tab.key)}
-                  className={`rounded-xl px-3 py-1 font-medium transition-colors ${
+                  className={`rounded px-2.5 py-1 font-medium transition-colors ${
                     noteStatusFilter === tab.key
                       ? 'bg-ink text-paper font-semibold'
-                      : 'bg-paper text-ink-soft border border-sage-border hover:bg-sage-tint hover:text-ink'
+                      : 'text-ink-soft hover:bg-sage-tint hover:text-ink'
                   }`}
                 >
                   {tab.label}
@@ -1138,163 +1100,171 @@ export function MistakeNotebookView() {
             </div>
           </div>
 
-          {/* Notes List */}
+          {/* Notes Table */}
           {filteredNotes.length === 0 ? (
-            <div className="rounded-3xl border border-dashed border-sage-border bg-paper p-10 text-center space-y-4 shadow-cozy">
-              <div className="inline-flex h-16 w-16 items-center justify-center rounded-3xl bg-amber-100 text-amber-800 text-3xl">
-                📝
-              </div>
+            <div className="rounded-lg border border-dashed border-sage-border bg-paper p-8 text-center space-y-3">
+              <div className="text-2xl">📝</div>
               <div className="space-y-1">
-                <h3 className="text-lg font-bold text-ink">
+                <h3 className="text-base font-bold text-ink">
                   {noteStatusFilter === 'completed'
                     ? 'Bé chưa đánh dấu hoàn thành ghi chú nào!'
                     : 'Chưa có ghi chú nào cho danh mục này'}
                 </h3>
-                <p className="text-sm text-ink-soft max-w-md mx-auto">
+                <p className="text-xs text-ink-soft max-w-md mx-auto">
                   Trong lúc làm đề thi hoặc luyện tập, bé có thể bấm nút &quot;Ghi chú&quot;
                   để lưu lại công thức, bẫy lý thuyết, hoặc bấm nút &quot;Tạo ghi chú
                   mới&quot; ở trên nhé!
                 </p>
               </div>
-              <div className="pt-2">
+              <div>
                 <button
                   type="button"
                   onClick={() => setShowNewNoteModal(true)}
-                  className="inline-flex items-center gap-2 rounded-2xl bg-moss px-5 py-2.5 text-sm font-semibold text-white shadow-sm hover:bg-moss-hover transition-colors"
+                  className="inline-flex items-center gap-1.5 rounded-md bg-moss px-4 py-2 text-xs font-semibold text-white hover:bg-moss-hover transition-colors"
                 >
-                  <Plus className="h-4 w-4" />
+                  <Plus className="h-3.5 w-3.5" />
                   Tạo ghi chú đầu tiên
                 </button>
               </div>
             </div>
           ) : (
-            <div className="grid gap-4 sm:grid-cols-2">
-              {filteredNotes.map((note) => {
-                const subject = subjects.find((s) => s.id === note.subjectId);
-                const isEditing = editingNoteId === note.id;
+            <div className="overflow-x-auto rounded-lg border border-sage-border bg-paper">
+              <table className="w-full text-left border-collapse text-xs">
+                <thead>
+                  <tr className="border-b border-sage-border bg-mist/60 text-ink-soft uppercase tracking-wider text-[11px]">
+                    <th className="py-2.5 px-3 font-semibold w-44">Trạng thái</th>
+                    <th className="py-2.5 px-3 font-semibold w-24">Môn</th>
+                    <th className="py-2.5 px-3 font-semibold">Nội dung ghi chú</th>
+                    <th className="py-2.5 px-3 font-semibold w-24">Ngày</th>
+                    <th className="py-2.5 px-3 font-semibold text-right w-20">Sửa/Xóa</th>
+                  </tr>
+                </thead>
+                <tbody className="divide-y divide-sage-border/70">
+                  {filteredNotes.map((note) => {
+                    const subject = subjects.find((s) => s.id === note.subjectId);
+                    const isEditing = editingNoteId === note.id;
 
-                return (
-                  <div
-                    key={note.id}
-                    className={`rounded-3xl border p-5 shadow-cozy flex flex-col justify-between gap-4 transition-all ${
-                      note.isCompleted
-                        ? 'border-sage-border/60 bg-paper/60 opacity-80'
-                        : 'border-amber-200 bg-amber-50/40 ring-1 ring-amber-200/50'
-                    }`}
-                  >
-                    <div className="space-y-3">
-                      {/* Note Header: Subject code, date, actions */}
-                      <div className="flex items-center justify-between gap-2 border-b border-sage-border/50 pb-2.5">
-                        <div className="flex items-center gap-2">
-                          <span className="rounded-lg bg-sage-tint px-2 py-0.5 text-xs font-bold text-ink">
+                    return (
+                      <tr
+                        key={note.id}
+                        className={`align-top transition-colors ${
+                          note.isCompleted ? 'bg-mist/20 opacity-75' : 'hover:bg-amber-50/30'
+                        }`}
+                      >
+                        <td className="py-3 px-3">
+                          <button
+                            type="button"
+                            onClick={() => handleToggleNoteCompleted(note.id)}
+                            className={`inline-flex items-center gap-1.5 text-xs font-semibold transition-colors text-left ${
+                              note.isCompleted
+                                ? 'text-emerald-700 hover:text-emerald-800'
+                                : 'text-ink-soft hover:text-ink'
+                            }`}
+                          >
+                            {note.isCompleted ? (
+                              <CheckSquare className="h-4 w-4 shrink-0 text-emerald-600" />
+                            ) : (
+                              <Square className="h-4 w-4 shrink-0 text-ink-soft" />
+                            )}
+                            <span>
+                              {note.isCompleted
+                                ? 'Đã học xong kiến thức này ✨'
+                                : 'Đánh dấu Đã học xong'}
+                            </span>
+                          </button>
+                        </td>
+
+                        <td className="py-3 px-3">
+                          <span className="inline-block rounded bg-sage-tint px-1.5 py-0.5 font-bold text-ink">
                             {subject?.code ?? note.subjectId}
                           </span>
-                          <span className="text-[11px] text-ink-soft flex items-center gap-1">
+                        </td>
+
+                        <td className="py-3 px-3 space-y-1.5">
+                          {note.questionPrompt && (
+                            <div className="text-[11px] text-ink-soft italic border-l-2 border-sage-border pl-2">
+                              <span className="font-semibold not-italic text-ink">
+                                Từ câu hỏi:{' '}
+                              </span>
+                              &quot;{note.questionPrompt}&quot;
+                            </div>
+                          )}
+
+                          {isEditing ? (
+                            <div className="space-y-2">
+                              <textarea
+                                value={editingNoteContent}
+                                onChange={(e) => setEditingNoteContent(e.target.value)}
+                                rows={3}
+                                className="w-full rounded border border-amber-300 bg-white p-2 text-xs text-ink focus:outline-none"
+                              />
+                              <div className="flex justify-end gap-1.5">
+                                <button
+                                  type="button"
+                                  onClick={() => setEditingNoteId(null)}
+                                  className="px-2.5 py-1 text-xs rounded border border-sage-border text-ink-soft hover:bg-sage-tint"
+                                >
+                                  Hủy
+                                </button>
+                                <button
+                                  type="button"
+                                  onClick={() => handleSaveEditNote(note.id)}
+                                  className="px-3 py-1 text-xs rounded bg-moss text-white font-semibold hover:bg-moss-hover"
+                                >
+                                  Lưu
+                                </button>
+                              </div>
+                            </div>
+                          ) : (
+                            <p
+                              className={`text-sm leading-relaxed whitespace-pre-line text-ink ${
+                                note.isCompleted ? 'line-through text-ink-soft' : ''
+                              }`}
+                            >
+                              {note.content}
+                            </p>
+                          )}
+                        </td>
+
+                        <td className="py-3 px-3 text-[11px] text-ink-soft whitespace-nowrap">
+                          <span className="inline-flex items-center gap-1">
                             <Calendar className="h-3 w-3" />
                             {new Date(note.createdAt).toLocaleDateString('vi-VN')}
                           </span>
-                        </div>
+                        </td>
 
-                        <div className="flex items-center gap-1">
-                          <button
-                            type="button"
-                            onClick={() => {
-                              if (isEditing) {
-                                setEditingNoteId(null);
-                              } else {
-                                setEditingNoteId(note.id);
-                                setEditingNoteContent(note.content);
-                              }
-                            }}
-                            className="p-1 rounded-lg text-ink-soft hover:bg-sage-tint hover:text-ink transition-colors"
-                            title="Sửa ghi chú"
-                          >
-                            <Edit2 className="h-3.5 w-3.5" />
-                          </button>
-                          <button
-                            type="button"
-                            onClick={() => handleDeleteNote(note.id)}
-                            className="p-1 rounded-lg text-rose-600/70 hover:bg-rose-50 hover:text-rose-700 transition-colors"
-                            title="Xóa ghi chú"
-                          >
-                            <Trash2 className="h-3.5 w-3.5" />
-                          </button>
-                        </div>
-                      </div>
-
-                      {/* Question Prompt Quote if associated */}
-                      {note.questionPrompt && (
-                        <div className="rounded-xl bg-paper/80 border border-sage-border/60 p-2.5 text-xs text-ink-soft italic">
-                          <span className="font-semibold not-italic text-ink">
-                            Ghi chú từ câu hỏi:{' '}
-                          </span>
-                          &quot;{note.questionPrompt}&quot;
-                        </div>
-                      )}
-
-                      {/* Note Content / Inline Edit */}
-                      {isEditing ? (
-                        <div className="space-y-2">
-                          <textarea
-                            value={editingNoteContent}
-                            onChange={(e) => setEditingNoteContent(e.target.value)}
-                            rows={3}
-                            className="w-full rounded-xl border border-amber-300 bg-white p-2.5 text-xs text-ink focus:outline-none focus:ring-2 focus:ring-amber-200"
-                          />
-                          <div className="flex justify-end gap-2">
+                        <td className="py-3 px-3 text-right whitespace-nowrap">
+                          <div className="inline-flex items-center gap-1">
                             <button
                               type="button"
-                              onClick={() => setEditingNoteId(null)}
-                              className="px-2.5 py-1 text-xs rounded-lg border border-sage-border text-ink-soft hover:bg-sage-tint"
+                              onClick={() => {
+                                if (isEditing) {
+                                  setEditingNoteId(null);
+                                } else {
+                                  setEditingNoteId(note.id);
+                                  setEditingNoteContent(note.content);
+                                }
+                              }}
+                              className="p-1 rounded text-ink-soft hover:bg-sage-tint hover:text-ink transition-colors"
+                              title="Sửa ghi chú"
                             >
-                              Hủy
+                              <Edit2 className="h-3.5 w-3.5" />
                             </button>
                             <button
                               type="button"
-                              onClick={() => handleSaveEditNote(note.id)}
-                              className="px-3 py-1 text-xs rounded-lg bg-moss text-white font-semibold hover:bg-moss-hover"
+                              onClick={() => handleDeleteNote(note.id)}
+                              className="p-1 rounded text-rose-600/70 hover:bg-rose-50 hover:text-rose-700 transition-colors"
+                              title="Xóa ghi chú"
                             >
-                              Lưu
+                              <Trash2 className="h-3.5 w-3.5" />
                             </button>
                           </div>
-                        </div>
-                      ) : (
-                        <p
-                          className={`text-sm leading-relaxed whitespace-pre-line text-ink ${
-                            note.isCompleted ? 'line-through text-ink-soft' : ''
-                          }`}
-                        >
-                          {note.content}
-                        </p>
-                      )}
-                    </div>
-
-                    {/* Completion Toggle */}
-                    <div className="border-t border-sage-border/50 pt-2.5 flex items-center justify-between">
-                      <button
-                        type="button"
-                        onClick={() => handleToggleNoteCompleted(note.id)}
-                        className={`inline-flex items-center gap-1.5 text-xs font-semibold transition-colors ${
-                          note.isCompleted
-                            ? 'text-emerald-700 hover:text-emerald-800'
-                            : 'text-ink-soft hover:text-ink'
-                        }`}
-                      >
-                        {note.isCompleted ? (
-                          <CheckSquare className="h-4 w-4 text-emerald-600" />
-                        ) : (
-                          <Square className="h-4 w-4 text-ink-soft" />
-                        )}
-                        <span>
-                          {note.isCompleted
-                            ? 'Đã học xong kiến thức này ✨'
-                            : 'Đánh dấu Đã học xong'}
-                        </span>
-                      </button>
-                    </div>
-                  </div>
-                );
-              })}
+                        </td>
+                      </tr>
+                    );
+                  })}
+                </tbody>
+              </table>
             </div>
           )}
         </div>
