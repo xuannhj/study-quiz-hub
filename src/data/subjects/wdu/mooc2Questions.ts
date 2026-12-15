@@ -125,7 +125,7 @@ export const mooc2Questions: Question[] = [
       { id: 'D', text: 'What kinds of problems do users face when fixing a spelling error identified by Microsoft Word’s spell-checking feature?' },
     ],
     correctOptionIds: ['A'],
-    explanation: '**Đáp án đúng: A**. Phạm vi vừa đủ hẹp và cụ thể (tính năng kiểm tra chính tả của Word) — B và C quá rộng, D lại quá hẹp.',
+    explanation: '**Đáp án đúng: A**. Phạm vi vừa đủ hẹp và cụ thể (tính năng kiểm tra chính tả của Word) — hỏi cả Microsoft products hay cả Microsoft Word thì quá rộng, còn chỉ hỏi lúc sửa 1 lỗi chính tả lại quá hẹp.',
   },
   {
     id: 'wdu-m2-q08',
@@ -161,7 +161,7 @@ export const mooc2Questions: Question[] = [
       { id: 'D', text: 'How do users feel about Coursera’s interface for quizzes?' },
     ],
     correctOptionIds: ['D'],
-    explanation: '**Đáp án đúng: D**. Giao diện quiz của Coursera có phạm vi vừa phải (A, C quá rộng; B quá nhỏ).',
+    explanation: '**Đáp án đúng: D**. Giao diện quiz của Coursera có phạm vi vừa phải (hỏi về MOOCs nói chung hay websites nói chung quá rộng; chỉ hỏi 1 câu hỏi trong quiz này lại quá nhỏ).',
   },
   {
     id: 'wdu-m2-q10',
@@ -323,7 +323,7 @@ export const mooc2Questions: Question[] = [
       { id: 'D', text: 'Was it because you didn’t know about the "undo" feature that you were unable to complete the task?' },
     ],
     correctOptionIds: ['D'],
-    explanation: '**Đáp án đúng: D**. Câu D vừa dẫn dắt (leading), vừa đóng (Yes/No), vừa mang tính phán xét người dùng.',
+    explanation: '**Đáp án đúng: D**. Câu hỏi *"Was it because you didn’t know about the undo feature..."* vừa dẫn dắt (leading), vừa đóng (Yes/No), vừa mang tính phán xét người dùng.',
   },
   {
     id: 'wdu-m2-q19',

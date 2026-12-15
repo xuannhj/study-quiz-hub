@@ -550,7 +550,7 @@ export const mooc4Questions: Question[] = [
       { id: 'E', text: 'All options on this list except GPS' },
     ],
     correctOptionIds: ['E'],
-    explanation: '**Đáp án đúng: E**. GPS là passive input; các mục B, C, D đều do người dùng chủ động nhập.',
+    explanation: '**Đáp án đúng: E**. GPS là passive input; các lựa chọn còn lại (text fields, calendar pickers/switches, voice input) đều do người dùng chủ động nhập.',
   },
   {
     id: 'wdu-m4-q33',
@@ -805,7 +805,7 @@ export const mooc4Questions: Question[] = [
       { id: 'D', text: 'They should cover the functionality of the whole system' },
     ],
     correctOptionIds: ['C', 'D'],
-    explanation: '**Đối chiếu đáp án: C và D**. Lo-fi prototype KHÔNG cần giống thật (realistic) và KHÔNG cần bao phủ toàn bộ chức năng hệ thống (nếu đề chỉ chọn 1 đáp án thì ưu tiên D theo Quizlet hoặc C theo ngữ cảnh câu hỏi FE).',
+    explanation: '**Đáp án đúng: C và D**. Lo-fi prototype KHÔNG cần giống thật (realistic) và KHÔNG cần bao phủ toàn bộ chức năng hệ thống.',
   },
   {
     id: 'wdu-m4-q48',

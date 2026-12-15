@@ -1088,7 +1088,7 @@ export const mooc5Questions: Question[] = [
       { id: 'F', text: 'Set expectations for role of moderator and observer' },
     ],
     correctOptionIds: ['A', 'B', 'C', 'E', 'F'],
-    explanation: '**Đáp án đúng: A, B, C, E, F**. Không được đưa chỉ dẫn từng bước cách làm (D) vì sẽ dẫn dắt người dùng.',
+    explanation: '**Đáp án đúng: A, B, C, E, F**. Không được đưa chỉ dẫn từng bước cách hoàn thành task vì sẽ dẫn dắt người dùng.',
   },
   {
     id: 'wdu-m5-q61',
