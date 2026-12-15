@@ -70,10 +70,12 @@ describe('MistakeNotebookView (Sổ Tay Câu Sai & Flashcard)', () => {
     expect(screen.getByText(/Sổ Tay/i)).toBeInTheDocument();
     expect(screen.getByText(/Tìm thấy/i)).toBeInTheDocument();
 
-    // Check subjects tabs exist
-    expect(screen.getByText('Tất cả các môn')).toBeInTheDocument();
-    expect(screen.getAllByText('SWR302').length).toBeGreaterThanOrEqual(1);
-    expect(screen.getAllByText('FER202').length).toBeGreaterThanOrEqual(1);
+    // Check subjects dropdown exists
+    const groupSelect = screen.getByLabelText(/Chọn nhóm môn/i);
+    expect(groupSelect).toBeInTheDocument();
+    expect(screen.getByText(/Tất cả các môn/i)).toBeInTheDocument();
+    expect(screen.getAllByText(/SWR302/i).length).toBeGreaterThanOrEqual(1);
+    expect(screen.getAllByText(/FER202/i).length).toBeGreaterThanOrEqual(1);
 
     // Verify flashcard is rendered
     expect(screen.getByText(/Mặt trước: Câu hỏi/i)).toBeInTheDocument();
@@ -85,9 +87,8 @@ describe('MistakeNotebookView (Sổ Tay Câu Sai & Flashcard)', () => {
     // Flip card
     fireEvent.click(flipBtn);
     expect(
-      screen.getByText(/Mặt sau: Đáp án chuẩn & Lời giải/i)
+      screen.getByRole('button', { name: /Lật lại mặt trước/i })
     ).toBeInTheDocument();
-    expect(screen.getByText(/Đáp án chính xác:/i)).toBeInTheDocument();
 
     // Mark as mastered
     const masteredBtn = screen.getByRole('button', {
@@ -115,7 +116,7 @@ describe('MistakeNotebookView (Sổ Tay Câu Sai & Flashcard)', () => {
 
     // Switch to notes tab
     const notesTabBtn = screen.getByRole('button', {
-      name: /Ghi Chú Cần Học/i,
+      name: /Kho đánh dấu & Ghi chú/i,
     });
     fireEvent.click(notesTabBtn);
 

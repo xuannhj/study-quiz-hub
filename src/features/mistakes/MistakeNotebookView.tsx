@@ -7,12 +7,10 @@ import {
   ArrowLeft,
   ArrowRight,
   Play,
-  Sparkles,
   Layers,
   List,
   AlertTriangle,
   Check,
-  HelpCircle,
   BookMarked,
   Plus,
   Trash2,
@@ -34,6 +32,15 @@ import {
   getSubjectCourseGroup,
   type CourseGroup,
 } from '../../utils/courseGrouping';
+
+function stripCorrectPrefix(text: string): string {
+  return text
+    .replace(
+      /^\s*\*{0,2}\s*Đáp án đúng\s*:\s*[^*\n]+?\*{0,2}\s*(?:\([^)]*\))?\s*(?:—|-|:|\.)?\s*/i,
+      ''
+    )
+    .trim();
+}
 
 export interface MistakeItem {
   subject: Subject;
@@ -60,7 +67,7 @@ export function MistakeNotebookView() {
   // Flashcard state
   const [currentIndex, setCurrentIndex] = useState(0);
   const [isFlipped, setIsFlipped] = useState(false);
-  const [selectedOptionId, setSelectedOptionId] = useState<string | null>(null);
+  const [selectedOptionIds, setSelectedOptionIds] = useState<string[]>([]);
 
   // Notes state
   const [notes, setNotes] = useState<StudyNote[]>(() =>
@@ -232,7 +239,7 @@ export function MistakeNotebookView() {
       const validIndex = Math.max(0, Math.min(index, filteredItems.length - 1));
       setCurrentIndex(validIndex);
       setIsFlipped(false);
-      setSelectedOptionId(null);
+      setSelectedOptionIds([]);
     },
     [filteredItems.length]
   );
@@ -263,7 +270,7 @@ export function MistakeNotebookView() {
     refreshSubjects();
     if (mastered && statusFilter === 'unmastered') {
       setIsFlipped(false);
-      setSelectedOptionId(null);
+      setSelectedOptionIds([]);
     }
   };
 
@@ -378,30 +385,15 @@ export function MistakeNotebookView() {
   return (
     <div className="space-y-6">
       {/* Top Header section */}
-      <div className="rounded-3xl border border-sage-border bg-paper p-6 shadow-cozy flex flex-col md:flex-row md:items-center justify-between gap-4">
-        <div>
-          <div className="flex items-center gap-2">
-            <span
-              className="inline-flex h-8 w-8 items-center justify-center rounded-xl bg-firefly-soft border border-firefly/35 text-amber-800"
-              aria-hidden="true"
-            >
-              <Sparkles className="h-4 w-4" />
-            </span>
-            <h1 className="text-xl sm:text-2xl font-bold tracking-tight text-ink">
-              Sổ Tay Ôn Luyện &amp; Ghi Chú 🍮
-            </h1>
-          </div>
-          <p className="text-xs sm:text-sm text-ink-soft mt-1">
-            Không gian học tập cá nhân hóa — Ôn lại câu sai, xem giải thích và
-            ghi chú lại kiến thức mới!
-          </p>
-        </div>
+      <div className="rounded-lg border border-sage-border bg-paper px-4 py-3 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+        <h1 className="text-lg sm:text-xl font-bold tracking-tight text-ink">
+          Sổ Tay Ôn Luyện &amp; Ghi Chú
+        </h1>
 
         {/* Header CTA action buttons */}
         <div className="flex flex-wrap items-center gap-2">
           {mainTab === 'mistakes' ? (
             <>
-              {/* View Mode Toggle */}
               <div className="inline-flex items-center rounded-md bg-mist-deep p-0.5 border border-sage-border">
                 <button
                   type="button"
@@ -453,70 +445,62 @@ export function MistakeNotebookView() {
         </div>
       </div>
 
-      {/* Main Mode Tabs Switcher — Flat underline tabs */}
-      <div className="flex items-center gap-5 border-b border-sage-border">
-        <button
-          type="button"
-          onClick={() => setMainTab('mistakes')}
-          className={`inline-flex items-center gap-1.5 border-b-2 pb-2.5 text-xs sm:text-sm font-semibold transition-colors -mb-px ${
-            mainTab === 'mistakes'
-              ? 'border-moss text-moss'
-              : 'border-transparent text-ink-soft hover:text-ink'
-          }`}
-        >
-          <Layers className="h-4 w-4" />
-          <span>Kho Câu Sai &amp; Flashcard ({subjectStats.all.unmastered})</span>
-        </button>
-
-        <button
-          type="button"
-          onClick={() => setMainTab('notes')}
-          className={`inline-flex items-center gap-1.5 border-b-2 pb-2.5 text-xs sm:text-sm font-semibold transition-colors -mb-px ${
-            mainTab === 'notes'
-              ? 'border-moss text-moss'
-              : 'border-transparent text-ink-soft hover:text-ink'
-          }`}
-        >
-          <BookMarked className="h-4 w-4" />
-          <span>Ghi Chú Cần Học ({notes.length})</span>
-        </button>
-      </div>
-
-      {/* Compact Single-Strip Subject & Sub-subject Filter */}
-      <div className="flex flex-wrap items-center justify-between gap-2 border-b border-sage-border/60 pb-2.5">
-        <div className="flex flex-wrap items-center gap-1">
-          {COURSE_GROUPS.map((tab) => {
-            const isActive = selectedCourseGroup === tab.id;
-            const badgeCount =
+      {/* Main Mode Tabs: 2 clean tabs */}
+      <div className="flex flex-wrap items-center justify-between gap-3 border-b border-sage-border pb-2">
+        <div className="flex items-center gap-5">
+          <button
+            type="button"
+            onClick={() => setMainTab('mistakes')}
+            className={`inline-flex items-center gap-1.5 border-b-2 pb-2 text-xs sm:text-sm font-semibold transition-colors -mb-[9px] ${
               mainTab === 'mistakes'
-                ? courseGroupStats[tab.id].unmastered
-                : courseGroupStats[tab.id].noteCount;
+                ? 'border-moss text-moss'
+                : 'border-transparent text-ink-soft hover:text-ink'
+            }`}
+          >
+            <Layers className="h-4 w-4" />
+            <span>Câu sai ({subjectStats.all.unmastered})</span>
+          </button>
 
-            return (
-              <button
-                key={tab.id}
-                type="button"
-                onClick={() => {
-                  setSelectedCourseGroup(tab.id);
-                  setSelectedSubjectId('all');
-                  goToCard(0);
-                }}
-                className={`inline-flex items-center gap-1 rounded px-2.5 py-1 text-xs font-medium transition-colors ${
-                  isActive
-                    ? 'bg-moss/12 text-moss font-bold'
-                    : 'text-ink-soft hover:text-ink hover:bg-mist/70'
-                }`}
-              >
-                <span>{tab.label}</span>
-                <span className="text-[11px] opacity-75 font-mono">({badgeCount})</span>
-              </button>
-            );
-          })}
+          <button
+            type="button"
+            onClick={() => setMainTab('notes')}
+            className={`inline-flex items-center gap-1.5 border-b-2 pb-2 text-xs sm:text-sm font-semibold transition-colors -mb-[9px] ${
+              mainTab === 'notes'
+                ? 'border-moss text-moss'
+                : 'border-transparent text-ink-soft hover:text-ink'
+            }`}
+          >
+            <BookMarked className="h-4 w-4" />
+            <span>Kho đánh dấu &amp; Ghi chú ({notes.length})</span>
+          </button>
         </div>
 
-        {selectedCourseGroup !== 'all' && (
-          <div className="flex flex-wrap items-center gap-1.5">
-            <span className="text-[11px] text-ink-soft">Môn:</span>
+        {/* Single compact subject dropdown */}
+        <div className="flex items-center gap-2 text-xs">
+          <select
+            aria-label="Chọn nhóm môn"
+            value={selectedCourseGroup}
+            onChange={(e) => {
+              setSelectedCourseGroup(e.target.value as CourseGroup);
+              setSelectedSubjectId('all');
+              goToCard(0);
+            }}
+            className="rounded border border-sage-border bg-paper px-2.5 py-1 text-xs text-ink focus:border-moss focus:outline-none"
+          >
+            {COURSE_GROUPS.map((tab) => {
+              const badgeCount =
+                mainTab === 'mistakes'
+                  ? courseGroupStats[tab.id].unmastered
+                  : courseGroupStats[tab.id].noteCount;
+              return (
+                <option key={tab.id} value={tab.id}>
+                  {tab.label} ({badgeCount})
+                </option>
+              );
+            })}
+          </select>
+
+          {selectedCourseGroup !== 'all' && (
             <select
               aria-label="Lọc môn chi tiết"
               value={selectedSubjectId}
@@ -547,8 +531,8 @@ export function MistakeNotebookView() {
                   );
                 })}
             </select>
-          </div>
-        )}
+          )}
+        </div>
       </div>
 
       {/* Modal / Form: Create New Study Note */}
@@ -761,7 +745,7 @@ export function MistakeNotebookView() {
                           Phím tắt: [Space] Lật thẻ
                         </span>
                       </div>
-                      <div className="text-base sm:text-lg font-semibold text-ink leading-relaxed">
+                      <div className="text-base sm:text-lg font-semibold text-ink leading-relaxed select-text">
                         <FormattedText content={cleanQuestionPrompt(currentItem.question.prompt)} />
                       </div>
                     </div>
@@ -771,27 +755,35 @@ export function MistakeNotebookView() {
                       imageCaption={currentItem.question.imageCaption}
                     />
 
-                    <div className="space-y-2 pt-2">
-                      <p className="text-xs text-ink-soft font-medium">
-                        Chọn đáp án bạn nghĩ là đúng (hoặc bấm lật thẻ để xem ngay):
-                      </p>
+                    <div className="space-y-2 pt-1">
                       <div className="grid gap-2">
                         {currentItem.question.options.map((opt, oIdx) => {
                           const letter = String.fromCharCode(65 + oIdx);
-                          const isSelected = selectedOptionId === opt.id;
+                          const isSelected = selectedOptionIds.includes(opt.id);
                           return (
                             <button
                               key={opt.id}
                               type="button"
-                              onClick={() => setSelectedOptionId(opt.id)}
-                              className={`w-full text-left p-3.5 rounded-2xl border text-sm transition-all flex items-start gap-3 ${
+                              onClick={() => {
+                                if (window.getSelection()?.toString().trim()) return;
+                                if (currentItem.question.type === 'multiple') {
+                                  setSelectedOptionIds((prev) =>
+                                    prev.includes(opt.id)
+                                      ? prev.filter((id) => id !== opt.id)
+                                      : [...prev, opt.id]
+                                  );
+                                } else {
+                                  setSelectedOptionIds([opt.id]);
+                                }
+                              }}
+                              className={`w-full text-left p-3.5 rounded-lg border text-sm transition-colors flex items-start gap-3 select-text ${
                                 isSelected
-                                  ? 'bg-sage-tint border-moss text-ink font-medium shadow-sm'
+                                  ? 'bg-sage-tint border-moss text-ink font-medium'
                                   : 'bg-paper border-sage-border text-ink hover:bg-mist-deep'
                               }`}
                             >
                               <span
-                                className={`inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-lg text-xs font-bold ${
+                                className={`inline-flex h-6 w-6 shrink-0 items-center justify-center rounded text-xs font-bold select-none ${
                                   isSelected
                                     ? 'bg-moss text-white'
                                     : 'bg-mist-deep text-ink-soft border border-sage-border'
@@ -799,7 +791,7 @@ export function MistakeNotebookView() {
                               >
                                 {letter}
                               </span>
-                              <div className="pt-0.5 flex-1">
+                              <div className="pt-0.5 flex-1 select-text">
                                 <FormattedOptionText text={opt.text} />
                               </div>
                             </button>
@@ -808,11 +800,11 @@ export function MistakeNotebookView() {
                       </div>
                     </div>
 
-                    <div className="pt-4 flex justify-center">
+                    <div className="pt-2 flex justify-center">
                       <button
                         type="button"
                         onClick={() => setIsFlipped(true)}
-                        className="inline-flex items-center gap-2.5 rounded-2xl bg-firefly px-6 py-3 text-sm font-bold text-ink shadow-sm hover:bg-firefly-bright transition-all transform hover:scale-[1.02]"
+                        className="inline-flex items-center gap-2 rounded-lg bg-firefly px-5 py-2.5 text-sm font-bold text-ink hover:bg-firefly-bright transition-colors"
                       >
                         <RotateCcw className="h-4 w-4" />
                         Lật thẻ xem đáp án &amp; giải thích
@@ -821,98 +813,75 @@ export function MistakeNotebookView() {
                   </div>
                 ) : (
                   /* Back Side */
-                  <div className="space-y-6 animate-fade-in">
-                    <div className="flex items-center justify-between border-b border-sage-border/60 pb-3">
-                      <span className="text-xs uppercase tracking-wider font-bold text-moss flex items-center gap-1.5">
-                        <Sparkles className="h-4 w-4" />
-                        Mặt sau: Đáp án chuẩn &amp; Lời giải
-                      </span>
+                  <div className="space-y-4">
+                    <div className="flex items-center justify-between border-b border-sage-border/60 pb-2.5">
+                      <div className="text-sm font-semibold text-ink select-text">
+                        <FormattedText content={cleanQuestionPrompt(currentItem.question.prompt)} />
+                      </div>
                       <button
                         type="button"
                         onClick={() => setIsFlipped(false)}
-                        className="text-xs text-ink-soft hover:text-ink inline-flex items-center gap-1"
+                        className="shrink-0 ml-3 text-xs text-ink-soft hover:text-ink inline-flex items-center gap-1"
                       >
                         <RotateCcw className="h-3 w-3" />
                         Lật lại mặt trước
                       </button>
                     </div>
 
-                    <div className="text-sm font-medium text-ink-soft">
-                      <FormattedText content={cleanQuestionPrompt(currentItem.question.prompt)} />
-                    </div>
-
                     {/* Correct Options Highlight */}
-                    <div className="space-y-2">
-                      <p className="text-xs font-bold uppercase tracking-wider text-ink-soft">
-                        Đáp án chính xác:
-                      </p>
-                      <div className="grid gap-2">
-                        {currentItem.question.options.map((opt, oIdx) => {
-                          const letter = String.fromCharCode(65 + oIdx);
-                          const isCorrect =
-                            currentItem.question.correctOptionIds.includes(opt.id);
-                          const isUserSelected = selectedOptionId === opt.id;
+                    <div className="grid gap-2">
+                      {currentItem.question.options.map((opt, oIdx) => {
+                        const letter = String.fromCharCode(65 + oIdx);
+                        const isCorrect =
+                          currentItem.question.correctOptionIds.includes(opt.id);
+                        const isUserSelected = selectedOptionIds.includes(opt.id);
 
-                          if (!isCorrect && !isUserSelected) return null;
+                        if (!isCorrect && !isUserSelected) return null;
 
-                          return (
-                            <div
-                              key={opt.id}
-                              className={`p-3.5 rounded-2xl border text-sm flex items-start gap-3 ${
+                        return (
+                          <div
+                            key={opt.id}
+                            className={`p-3 rounded-lg border text-sm flex items-start gap-3 select-text ${
+                              isCorrect
+                                ? 'bg-emerald-50 border-emerald-300 text-emerald-950 font-medium'
+                                : 'bg-rose-50 border-rose-200 text-rose-950 line-through opacity-75'
+                            }`}
+                          >
+                            <span
+                              className={`inline-flex h-6 w-6 shrink-0 items-center justify-center rounded text-xs font-bold ${
                                 isCorrect
-                                  ? 'bg-emerald-50 border-emerald-300 text-emerald-950 font-medium'
-                                  : 'bg-rose-50 border-rose-200 text-rose-950 line-through opacity-70'
+                                  ? 'bg-emerald-600 text-white'
+                                  : 'bg-rose-500 text-white'
                               }`}
                             >
-                              <span
-                                className={`inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-lg text-xs font-bold ${
-                                  isCorrect
-                                    ? 'bg-emerald-600 text-white'
-                                    : 'bg-rose-500 text-white'
-                                }`}
-                              >
-                                {letter}
-                              </span>
-                              <div className="space-y-0.5 flex-1">
-                                <div><FormattedOptionText text={opt.text} /></div>
-                                {isCorrect && (
-                                  <span className="text-xs text-emerald-700 font-semibold inline-flex items-center gap-1">
-                                    <CheckCircle2 className="h-3 w-3" /> Đáp án đúng
-                                  </span>
-                                )}
-                                {!isCorrect && isUserSelected && (
-                                  <span className="text-xs text-rose-700 font-semibold inline-flex items-center gap-1">
-                                    <XCircle className="h-3 w-3" /> Bạn đã chọn câu này
-                                  </span>
-                                )}
-                              </div>
+                              {letter}
+                            </span>
+                            <div className="space-y-0.5 flex-1">
+                              <div><FormattedOptionText text={opt.text} /></div>
+                              {!isCorrect && isUserSelected && (
+                                <span className="text-xs text-rose-700 font-semibold inline-flex items-center gap-1">
+                                  <XCircle className="h-3 w-3" /> Bạn đã chọn
+                                </span>
+                              )}
                             </div>
-                          );
-                        })}
-                      </div>
+                          </div>
+                        );
+                      })}
                     </div>
 
-                    {/* Detailed Explanation */}
-                    <div className="rounded-2xl border border-sage-border/80 bg-mist-deep p-4 space-y-2">
-                      <div className="flex items-center gap-1.5 text-xs font-bold text-ink">
-                        <HelpCircle className="h-4 w-4 text-moss" />
-                        <span>Giải thích chi tiết &amp; Nguồn kiến thức:</span>
+                    {/* Explanation */}
+                    {currentItem.question.explanation && (
+                      <div className="rounded-lg border border-sage-border/80 bg-mist-deep p-3.5 text-sm text-ink leading-relaxed select-text">
+                        <FormattedText content={stripCorrectPrefix(currentItem.question.explanation)} />
                       </div>
-                      <div className="text-sm text-ink leading-relaxed">
-                        {currentItem.question.explanation ? (
-                          <FormattedText content={currentItem.question.explanation} />
-                        ) : (
-                          'Câu hỏi này cần nắm vững định nghĩa trong Slide bài giảng.'
-                        )}
-                      </div>
-                    </div>
+                    )}
 
                     {/* Personal Note for this question if exists */}
                     {currentQuestionNote && (
-                      <div className="rounded-2xl border border-amber-300/80 bg-amber-50/90 p-4 space-y-1.5 shadow-sm">
+                      <div className="rounded-lg border border-amber-300/80 bg-amber-50/90 p-3.5 space-y-1">
                         <div className="flex items-center gap-1.5 text-xs font-bold text-amber-950">
-                          <BookMarked className="h-4 w-4 text-amber-700" />
-                          <span>Ghi chú của Xuân Nhi cho câu này:</span>
+                          <BookMarked className="h-3.5 w-3.5 text-amber-700" />
+                          <span>Ghi chú:</span>
                         </div>
                         <p className="text-sm text-amber-950 leading-relaxed whitespace-pre-line">
                           {currentQuestionNote.content}
@@ -921,17 +890,17 @@ export function MistakeNotebookView() {
                     )}
 
                     {/* Self-Assessment Action Buttons */}
-                    <div className="pt-2 grid grid-cols-2 gap-3">
+                    <div className="pt-1 grid grid-cols-2 gap-3">
                       <button
                         type="button"
                         onClick={() => {
                           handleToggleMastered(currentItem, false);
                           handleNext();
                         }}
-                        className="inline-flex items-center justify-center gap-2 rounded-2xl border border-rose-200 bg-rose-50/80 px-4 py-3 text-xs sm:text-sm font-bold text-rose-800 hover:bg-rose-100 transition-colors"
+                        className="inline-flex items-center justify-center gap-2 rounded-lg border border-rose-200 bg-rose-50/80 px-4 py-2.5 text-xs sm:text-sm font-bold text-rose-800 hover:bg-rose-100 transition-colors"
                       >
                         <XCircle className="h-4 w-4" />
-                        <span>Vẫn chưa nhớ [Phím 1]</span>
+                        <span>Vẫn chưa nhớ</span>
                       </button>
 
                       <button
@@ -940,10 +909,10 @@ export function MistakeNotebookView() {
                           handleToggleMastered(currentItem, true);
                           handleNext();
                         }}
-                        className="inline-flex items-center justify-center gap-2 rounded-2xl bg-moss px-4 py-3 text-xs sm:text-sm font-bold text-white shadow-sm hover:bg-moss-hover transition-colors"
+                        className="inline-flex items-center justify-center gap-2 rounded-lg bg-moss px-4 py-2.5 text-xs sm:text-sm font-bold text-white hover:bg-moss-hover transition-colors"
                       >
                         <CheckCircle2 className="h-4 w-4" />
-                        <span>Đã hiểu &amp; nhớ rồi! [Phím 2]</span>
+                        <span>Đã hiểu &amp; nhớ rồi!</span>
                       </button>
                     </div>
                   </div>
@@ -1007,8 +976,7 @@ export function MistakeNotebookView() {
 
                           {item.question.explanation && (
                             <div className="text-xs text-ink-soft leading-relaxed">
-                              <strong className="text-moss">Giải thích: </strong>
-                              <FormattedText content={item.question.explanation} className="inline font-normal" />
+                              <FormattedText content={stripCorrectPrefix(item.question.explanation)} className="inline font-normal" />
                             </div>
                           )}
 
