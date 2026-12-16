@@ -17,7 +17,7 @@ export const mooc3Questions: Question[] = [
       { id: 'D', text: 'A/B' },
     ],
     correctOptionIds: ['B'],
-    explanation: '**Đáp án đúng: B** (Formative). Test để tìm lỗi UI cần sửa trước khi phát hành là **Formative Testing**.',
+    explanation: '**Đáp án đúng: B**. **Formative testing** (kiểm thử định hình) được thực hiện trong quá trình phát triển hoặc trước khi phát hành để phát hiện sớm các lỗi giao diện nghiêm trọng nhất nhằm sửa chữa kịp thời. Ngược lại, Summative testing dùng để đánh giá tổng thể sau khi hoàn thiện sản phẩm, còn Competitive hay kiểm thử so sánh hai biến thể chỉ nhằm so sánh giữa các phiên bản hoặc với đối thủ chứ không tập trung tìm lỗi UI để sửa.',
   },
   {
     id: 'wdu-m3-q02',
@@ -35,7 +35,7 @@ export const mooc3Questions: Question[] = [
       { id: 'D', text: 'Microusability' },
     ],
     correctOptionIds: ['C'],
-    explanation: '**Đáp án đúng: C** (Benchmark). Chứng minh đạt ngưỡng định lượng (99% dưới 1 phút) là **Benchmark Testing**.',
+    explanation: '**Đáp án đúng: C**. **Benchmark testing** (kiểm thử chuẩn đối sánh) là dạng kiểm thử định lượng nhằm chứng minh hệ thống đạt một ngưỡng hiệu năng cụ thể đã đặt ra (như 99% chuyên gia y tế hoàn thành dưới 1 phút). Các dạng khác không phù hợp vì Formative chỉ tập trung tìm lỗi để sửa, Comparative dùng để so sánh giữa hai hệ thống, còn "Microusability" không phải thuật ngữ chuẩn.',
   },
   {
     id: 'wdu-m3-q03',
@@ -71,7 +71,7 @@ export const mooc3Questions: Question[] = [
       { id: 'D', text: 'Performance' },
     ],
     correctOptionIds: ['B'],
-    explanation: '**Đáp án đúng: B** (Qualitative). Sự cố nghiêm trọng và lời tường thuật của người dùng là dữ liệu định tính.',
+    explanation: '**Đáp án đúng: B**. Sự cố nghiêm trọng (critical incidents) và lời tường thuật của người dùng (verbal reports) mô tả trải nghiệm, suy nghĩ và nguyên nhân gặp lỗi nên thuộc dữ liệu **định tính (Qualitative)**. Dữ liệu định lượng (Quantitative) hay hiệu năng (Performance) chỉ đo bằng con số như thời gian hoặc tỷ lệ hoàn thành, còn các dữ liệu định tính này rất quan trọng chứ không hề vô nghĩa (Insignificant).',
   },
   {
     id: 'wdu-m3-q05',
@@ -107,7 +107,7 @@ export const mooc3Questions: Question[] = [
       { id: 'D', text: 'It allows you to assess the overall quality of the system being tested' },
     ],
     correctOptionIds: ['C'],
-    explanation: '**Đáp án đúng: C**. Dữ liệu định tính giúp hiểu **tại sao** người dùng gặp khó khăn khi thao tác.',
+    explanation: '**Đáp án đúng: C**. Giá trị cốt lõi của dữ liệu định tính (như lời nói khi nghĩ thành tiếng hay quan sát hành vi) là giúp nhóm thiết kế hiểu **tại sao** người dùng lại vướng mắc khi thao tác. Dữ liệu định tính không thể "chứng minh" bằng thống kê, vẫn cần thời gian phân tích kỹ chứ không tự động tiết kiệm công sức, và cũng không dùng để chấm điểm chất lượng tổng thể của hệ thống.',
   },
   {
     id: 'wdu-m3-q07',
@@ -161,7 +161,7 @@ export const mooc3Questions: Question[] = [
       { id: 'D', text: 'Focus on getting users to rate the quality of your system on a five-point scale.' },
     ],
     correctOptionIds: ['C'],
-    explanation: '**Đáp án đúng: C**. Chỉ hỏi những thông tin giúp giải thích sự khác biệt trong kết quả thực hiện task.',
+    explanation: '**Đáp án đúng: C**. Bảng hỏi chỉ nên tập trung vào các thông tin đặc điểm, hành vi hay thái độ có khả năng **giải thích sự khác biệt** trong kết quả thực hiện tác vụ (ví dụ: người mới dùng khác người dùng lâu năm thế nào). Hỏi tràn lan mọi thứ sẽ làm người tham gia mệt mỏi và gây nhiễu, không hỏi gì sẽ thiếu ngữ cảnh lý giải, còn chấm điểm chất lượng trên thang 5 điểm chỉ đo cảm nhận chung chứ không giải thích được nguyên nhân kết quả.',
   },
   {
     id: 'wdu-m3-q10',
@@ -197,7 +197,7 @@ export const mooc3Questions: Question[] = [
       { id: 'D', text: 'Tasks' },
     ],
     correctOptionIds: ['A'],
-    explanation: '**Đáp án đúng: A** (Recruiting criteria — tiêu chí sàng lọc tuyển người tham gia).',
+    explanation: '**Đáp án đúng: A**. **Recruiting criteria** (tiêu chí tuyển chọn/sàng lọc) là những điều kiện rạch ròi ("đạt" hoặc "loại") để xác định một người có thuộc nhóm người dùng mục tiêu của buổi test hay không. Đừng nhầm với Diversity criteria — tiêu chí đa dạng chỉ giúp đảm bảo mẫu người tham gia có sự khác biệt phong phú sau khi đã qua vòng tuyển chọn.',
   },
   {
     id: 'wdu-m3-q12',
@@ -215,7 +215,7 @@ export const mooc3Questions: Question[] = [
       { id: 'D', text: 'Tasks' },
     ],
     correctOptionIds: ['B'],
-    explanation: '**Đáp án đúng: B** (Diversity criteria — tiêu chí đa dạng hóa mẫu người test).',
+    explanation: '**Đáp án đúng: B**. **Diversity criteria** (tiêu chí đa dạng) thể hiện các khía cạnh mà bạn dự đoán người dùng sẽ khác nhau (như độ tuổi, mức độ thành thạo công nghệ) để mẫu thử nghiệm đại diện cho nhiều nhóm đối tượng. Khác với Recruiting criteria dùng để sàng lọc vào/ra đối tượng mục tiêu, hay Success criteria dùng để đánh giá việc hoàn thành tác vụ.',
   },
   {
     id: 'wdu-m3-q13',
@@ -233,7 +233,7 @@ export const mooc3Questions: Question[] = [
       { id: 'D', text: 'Can people find stuff they want on Nomaza.com?' },
     ],
     correctOptionIds: ['A', 'C'],
-    explanation: '**Đáp án đúng: A và C**. Cả hai đều xác định rõ nhóm người dùng (experienced / novice) và tác vụ cụ thể có thể kiểm chứng ngay trong buổi test.',
+    explanation: '**Đáp án đúng: A và C**. Một mục tiêu user test tốt phải chỉ rõ nhóm đối tượng cụ thể (người mua sắm có kinh nghiệm hoặc người mới) và tác vụ kiểm chứng được ngay trong buổi test (tìm mua đồ gia dụng hoặc hoàn tất thanh toán). Mục tiêu hỏi khả năng quay lại lần hai không thể đo được trong một buổi thử nghiệm ngắn, còn "tìm thứ họ muốn" lại quá mơ hồ và khó kiểm chứng.',
   },
   {
     id: 'wdu-m3-q14',
@@ -251,7 +251,7 @@ export const mooc3Questions: Question[] = [
       { id: 'D', text: 'Attitudinal' },
     ],
     correctOptionIds: ['B'],
-    explanation: '**Đáp án đúng: B** (Behavioral — hỏi về tần suất/hành vi sử dụng trong tuần qua).',
+    explanation: '**Đáp án đúng: B**. Câu hỏi khảo sát số giờ học trên edX trong tuần qua đo lường tần suất và thói quen hành động thực tế, nên thuộc tiêu chí **hành vi (Behavioral)**. Nó không hỏi về trình độ chuyên môn (Expertise), đặc điểm nhân khẩu học cố định (Characteristic), hay quan điểm cảm nhận (Attitudinal).',
   },
   {
     id: 'wdu-m3-q15',
@@ -269,7 +269,7 @@ export const mooc3Questions: Question[] = [
       { id: 'D', text: 'Leaves room for different users’ interpretation' },
     ],
     correctOptionIds: ['D'],
-    explanation: '**Đáp án đúng: D**. Đề bài test task phải rõ ràng, KHÔNG để mỗi người hiểu một kiểu khác nhau.',
+    explanation: '**Đáp án đúng: D**. Một tác vụ kiểm thử tốt phải rõ ràng và thống nhất để mọi người tham gia đều hiểu cùng một mục tiêu, KHÔNG được mập mờ khiến mỗi người diễn giải một kiểu. Các đặc điểm còn lại — thực tế (Realistic), kiểm chứng được (Verifiable), và không gợi ý cách làm (Doesn’t lead the witness) — đều là tiêu chuẩn bắt buộc của một task tốt.',
   },
   {
     id: 'wdu-m3-q16',
@@ -323,7 +323,7 @@ export const mooc3Questions: Question[] = [
       { id: 'D', text: 'Exhaustively test every possible path a user could take through the interface.' },
     ],
     correctOptionIds: ['B'],
-    explanation: '**Đáp án đúng: B**. Sắp xếp từ dễ đến khó để người tham gia làm quen và tự tin dần.',
+    explanation: '**Đáp án đúng: B**. Sắp xếp các tác vụ từ **dễ đến khó** giúp người tham gia làm quen với hệ thống, cảm thấy thoải mái và tự tin hơn trước khi bước vào các tình huống phức tạp. Nếu đưa bài khó lên đầu, người dùng dễ nản chí ngay từ đầu; còn lặp lại nhiều task giống hệt nhau hoặc thử mọi đường đi có thể sẽ gây mệt mỏi và lãng phí thời gian.',
   },
   {
     id: 'wdu-m3-q19',
@@ -341,7 +341,7 @@ export const mooc3Questions: Question[] = [
       { id: 'D', text: 'Screening' },
     ],
     correctOptionIds: ['B'],
-    explanation: '**Đáp án đúng: B** (The Think-Aloud Protocol).',
+    explanation: '**Đáp án đúng: B**. Yêu cầu người tham gia vừa thao tác vừa nói thành lời những gì họ đang nghĩ được gọi là **The Think-Aloud Protocol** (quy trình nghĩ thành tiếng). Trong khi đó, Debriefing là buổi phỏng vấn trao đổi sau khi test xong, Screening là khâu sàng lọc tuyển người, còn WYSIWYG là khái niệm về trình soạn thảo trực quan.',
   },
   {
     id: 'wdu-m3-q20',
@@ -377,7 +377,7 @@ export const mooc3Questions: Question[] = [
       { id: 'D', text: 'Measuring the time it takes participants to complete a task' },
     ],
     correctOptionIds: ['C'],
-    explanation: '**Đáp án đúng: C**. Bảng hỏi sau test (như SUS) dùng để lượng hóa cảm nhận chủ quan của người dùng.',
+    explanation: '**Đáp án đúng: C**. Bảng hỏi sau khi test (post-test questionnaire, chẳng hạn như SUS) phát huy hiệu quả nhất khi dùng để **lượng hóa cảm nhận chủ quan** của người tham gia về hệ thống thông qua các thang điểm. Các câu hỏi mở hoặc hỏi sâu lý do phù hợp hơn cho buổi phỏng vấn debriefing trực tiếp, còn thời gian hoàn thành task là dữ liệu khách quan được đo trong lúc thực hiện tác vụ.',
   },
   {
     id: 'wdu-m3-q22',
@@ -413,7 +413,7 @@ export const mooc3Questions: Question[] = [
       { id: 'D', text: 'Number of usability principles violated' },
     ],
     correctOptionIds: ['A'],
-    explanation: '**Đáp án đúng: A** (Perceived usability — mức độ khả dụng theo cảm nhận của người dùng).',
+    explanation: '**Đáp án đúng: A**. **System Usability Scale (SUS)** là bộ câu hỏi chuẩn hóa gồm 10 câu nhằm đo **mức độ khả dụng theo cảm nhận chủ quan (Perceived usability)** của người dùng. Số task hoàn thành và tần suất lỗi là chỉ số hiệu năng khách quan đo bằng quan sát, còn số nguyên tắc khả dụng bị vi phạm là kết quả của phương pháp đánh giá chuyên gia (Heuristic Evaluation).',
   },
   {
     id: 'wdu-m3-q24',
@@ -449,7 +449,7 @@ export const mooc3Questions: Question[] = [
       { id: 'D', text: 'Researchers shouldn’t ask participants to do anything in particular' },
     ],
     correctOptionIds: ['B'],
-    explanation: '**Đáp án đúng: B**. Người tham gia có xu hướng nói/làm những gì họ nghĩ là người nghiên cứu muốn nghe.',
+    explanation: '**Đáp án đúng: B**. Khái niệm **demand characteristics** cảnh báo rằng người tham gia thường đoán mục đích của người nghiên cứu và có xu hướng trả lời hoặc hành xử theo cách họ nghĩ là làm vừa lòng người nghiên cứu. Ý nói người dùng thao tác khác đi khi bị quan sát là hiệu ứng Hawthorne chứ không phải demand characteristics.',
   },
   {
     id: 'wdu-m3-q26',
@@ -503,7 +503,7 @@ export const mooc3Questions: Question[] = [
       { id: 'D', text: 'Informed Consent' },
     ],
     correctOptionIds: ['D'],
-    explanation: '**Đáp án đúng: D** (Informed Consent — sự đồng thuận sau khi được giải thích đầy đủ).',
+    explanation: '**Đáp án đúng: D**. **Informed Consent** (sự đồng thuận có hiểu biết) là nguyên tắc đạo đức đảm bảo người tham gia nắm rõ mục đích nghiên cứu, việc họ sẽ làm, quyền dừng tham gia bất cứ lúc nào và cách dữ liệu được sử dụng. Các khái niệm như Usability (tính khả dụng), Perceived usefulness (tính hữu ích cảm nhận) hay Acquiescence (xu hướng đồng tình) không phải nguyên tắc đạo đức nghiên cứu.',
   },
   {
     id: 'wdu-m3-q29',
@@ -537,7 +537,7 @@ export const mooc3Questions: Question[] = [
       { id: 'B', text: 'False' },
     ],
     correctOptionIds: ['B'],
-    explanation: '**Đáp án đúng: False**. Chỉ dùng khi thực sự cần thông tin bổ sung, không bắt buộc mọi buổi test.',
+    explanation: '**Đáp án đúng: B**. Nhận định này là **False (Sai)**. Không phải lúc nào cũng bắt buộc dùng bảng hỏi trước khi test (pre-test questionnaire); bạn chỉ nên dùng khi thực sự cần thu thập thông tin nền tảng giúp giải thích cho kết quả thực hiện tác vụ, tránh làm mất thời gian hoặc gây mệt mỏi không cần thiết cho người tham gia.',
   },
   {
     id: 'wdu-m3-q31',
@@ -609,7 +609,7 @@ export const mooc3Questions: Question[] = [
       { id: 'D', text: 'Technician' },
     ],
     correctOptionIds: ['B'],
-    explanation: '**Đáp án đúng: B** (Moderator).',
+    explanation: '**Đáp án đúng: B**. **Moderator** (người điều phối) là người trực tiếp chào đón, hướng dẫn, giao tác vụ và trò chuyện với người tham gia trong suốt buổi kiểm thử. Ngược lại, Logger chỉ chuyên ghi chép nhật ký sự cố từ bên ngoài, còn Technician phụ trách kỹ thuật thiết bị chứ không trực tiếp điều phối người dùng.',
   },
   {
     id: 'wdu-m3-q35',
@@ -627,7 +627,7 @@ export const mooc3Questions: Question[] = [
       { id: 'D', text: '20-50' },
     ],
     correctOptionIds: ['C'],
-    explanation: '**Đáp án đúng: C** (5–10 phát hiện trọng tâm).',
+    explanation: '**Đáp án đúng: C**. Một báo cáo user test điển hình nên chắt lọc khoảng **5–10 phát hiện trọng tâm (key findings)** để nhóm sản phẩm dễ tiếp thu và ưu tiên xử lý. Nếu chỉ nêu 1–3 điểm thì quá ít và dễ bỏ sót vấn đề quan trọng, còn liệt kê 20–50 lỗi sẽ làm báo cáo quá tải và khiến người đọc không biết nên sửa gì trước.',
   },
   {
     id: 'wdu-m3-q36',
@@ -680,7 +680,7 @@ export const mooc3Questions: Question[] = [
       { id: 'B', text: 'False' },
     ],
     correctOptionIds: ['A'],
-    explanation: '**Đáp án đúng: True**.',
+    explanation: '**Đáp án đúng: A**. Nhận định này là **True (Đúng)**. Các số liệu thống kê cơ sở (baseline statistics) như tỷ lệ hoàn thành tác vụ, thời gian thực hiện và tỷ lệ lỗi nên được đưa vào báo cáo để cung cấp bức tranh định lượng khách quan về mức độ khả dụng hiện tại của hệ thống và làm mốc so sánh cho các lần cải tiến sau.',
   },
   {
     id: 'wdu-m3-q39',
@@ -696,7 +696,7 @@ export const mooc3Questions: Question[] = [
       { id: 'B', text: 'False' },
     ],
     correctOptionIds: ['B'],
-    explanation: '**Đáp án đúng: False**. Chính UX Researcher là người gán mức độ nghiêm trọng (Severity) cho các lỗi tìm thấy.',
+    explanation: '**Đáp án đúng: B**. Nhận định này là **False (Sai)**. Chính UX Researcher là người trực tiếp quan sát tác động của lỗi lên người dùng nên có trách nhiệm gán mức độ nghiêm trọng (Severity) cho từng vấn đề tìm thấy, giúp Product Owner và đội ngũ kỹ thuật có cơ sở ưu tiên khắc phục chính xác.',
   },
   {
     id: 'wdu-m3-q40',
@@ -712,6 +712,6 @@ export const mooc3Questions: Question[] = [
       { id: 'B', text: 'False' },
     ],
     correctOptionIds: ['B'],
-    explanation: '**Đáp án đúng: False**. Ghi màn hình và âm thanh giúp xem lại bằng chứng chính xác những gì người dùng thao tác khi ghi chú bị sót.',
+    explanation: '**Đáp án đúng: B**. Nhận định này là **False (Sai)**. Dù ghi chú cẩn thận đến đâu, người quan sát vẫn có thể bỏ sót chi tiết thao tác nhanh hoặc ngữ cảnh chính xác lúc lỗi xảy ra; việc ghi lại màn hình (và âm thanh) giúp kiểm chứng lại bằng chứng trực quan và trích xuất minh họa thuyết phục cho báo cáo.',
   },
 ];

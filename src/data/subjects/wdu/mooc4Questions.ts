@@ -69,7 +69,7 @@ export const mooc4Questions: Question[] = [
       { id: 'E', text: 'All of the above' },
     ],
     correctOptionIds: ['E'],
-    explanation: '**Đáp án đúng: E** (Tất cả các vòng lặp trên đều có thể xảy ra trong thiết kế UX).',
+    explanation: '**Đáp án đúng: E**. Quá trình thiết kế UX mang tính lặp (iterative) rất cao nên cả bốn vòng quay lại này đều có thể xảy ra: khi lên ý tưởng (ideation) hoặc viết kịch bản/storyboard ta có thể nhận ra vấn đề ban đầu chưa chuẩn nên quay lại định hình vấn đề (problem framing); khi dựng storyboard hay làm prototype ta cũng có thể phát hiện thiếu sót để quay lại bổ sung ý tưởng mới.',
   },
   {
     id: 'wdu-m4-q05',
@@ -119,7 +119,7 @@ export const mooc4Questions: Question[] = [
       { id: 'B', text: 'False' },
     ],
     correctOptionIds: ['A'],
-    explanation: '**Đáp án đúng: True**.',
+    explanation: '**Đáp án đúng: True**. Xác định phạm vi vấn đề (problem scoping) là bước nền tảng giúp designer làm rõ bản chất vấn đề, ranh giới, ràng buộc và đối tượng người dùng cần giải quyết ngay từ đầu, tránh tốn công thiết kế giải pháp cho sai bài toán.',
   },
   {
     id: 'wdu-m4-q08',
@@ -170,7 +170,7 @@ export const mooc4Questions: Question[] = [
       { id: 'E', text: 'All of the above' },
     ],
     correctOptionIds: ['E'],
-    explanation: '**Đáp án đúng: E** (Tất cả các phương pháp trên đều dùng được).',
+    explanation: '**Đáp án đúng: E**. Nghiên cứu tiền kỳ (formative research) rất linh hoạt để thu thập góc nhìn về người dùng và bối cảnh sử dụng, nên có thể áp dụng cả phương pháp chính thức (phỏng vấn, quan sát, nhóm đồng thiết kế) lẫn phương pháp không chính thức (hỏi trải nghiệm bạn bè, người thân).',
   },
   {
     id: 'wdu-m4-q11',
@@ -186,7 +186,7 @@ export const mooc4Questions: Question[] = [
       { id: 'B', text: 'False' },
     ],
     correctOptionIds: ['A'],
-    explanation: '**Đáp án đúng: True**.',
+    explanation: '**Đáp án đúng: True**. Việc tạo ra nhiều phương án thay thế giúp designer không bị bó hẹp vào ý tưởng đầu tiên, khám phá rộng hơn các khả năng thiết kế và kết hợp được những điểm mạnh nhất để nâng cao chất lượng sản phẩm cuối cùng.',
   },
   {
     id: 'wdu-m4-q12',
@@ -204,7 +204,7 @@ export const mooc4Questions: Question[] = [
       { id: 'D', text: 'Because quick idea generation helps designers generate a lot of ideas' },
     ],
     correctOptionIds: ['D'],
-    explanation: '**Đáp án đúng: D**. Tốc độ nhanh giúp tạo ra số lượng lớn ý tưởng đa dạng.',
+    explanation: '**Đáp án đúng: D**. Giai đoạn lên ý tưởng (ideation) nhấn mạnh tốc độ nhằm giúp designer tạo ra thật nhiều ý tưởng đa dạng và vượt qua các ý tưởng rập khuôn ban đầu. Điều này không phải vì lịch trình gấp gáp, cũng không phải vì ý tưởng nảy ra đầu tiên luôn là tốt nhất hay chất lượng ban đầu hoàn toàn vô nghĩa.',
   },
   {
     id: 'wdu-m4-q13',
@@ -239,7 +239,7 @@ export const mooc4Questions: Question[] = [
       { id: 'E', text: 'Sketching' },
     ],
     correctOptionIds: ['D'],
-    explanation: '**Đáp án đúng: D** (Tradeoff analysis — đây là bước đánh giá/chọn lọc ý tưởng, không phải bước phát sinh ý tưởng).',
+    explanation: '**Đáp án đúng: D**. Phân tích đánh đổi (tradeoff analysis) là bước đánh giá, so sánh ưu nhược điểm để chọn lọc giữa các phương án đã có, không phải kỹ thuật phát sinh ý tưởng. Ngược lại, brainstorming, mind-mapping, tạo ý tưởng giới hạn thời gian và phác thảo (sketching) đều là các phương pháp ideation.',
   },
   {
     id: 'wdu-m4-q15',
@@ -271,7 +271,7 @@ export const mooc4Questions: Question[] = [
       { id: 'B', text: 'False' },
     ],
     correctOptionIds: ['A'],
-    explanation: '**Đáp án đúng: True**.',
+    explanation: '**Đáp án đúng: True**. Phác thảo (sketching) vừa là công cụ giúp designer tự nghĩ và phát triển ý tưởng mới nhanh chóng trên giấy, vừa giúp trực quan hóa để truyền đạt và thảo luận ý tưởng đó với đồng đội hoặc khách hàng.',
   },
   {
     id: 'wdu-m4-q17',
@@ -290,7 +290,7 @@ export const mooc4Questions: Question[] = [
       { id: 'E', text: 'Ambiguous' },
     ],
     correctOptionIds: ['D'],
-    explanation: '**Đáp án đúng: D** (Refined). Bản phác thảo ideation cần nhanh, bỏ được, gợi mở chứ không trau chuốt tỉ mỉ (refined).',
+    explanation: '**Đáp án đúng: D**. Bản phác thảo dùng để lên ý tưởng (ideation sketch) cần vẽ nhanh, dễ bỏ đi làm lại, mang tính gợi mở và có độ mơ hồ nhất định để kích thích thêm nhiều hướng suy nghĩ mới. Ngược lại, bản vẽ quá trau chuốt, hoàn thiện tỉ mỉ (refined) sẽ tốn thời gian và khiến designer ngại thay đổi.',
   },
   {
     id: 'wdu-m4-q18',
@@ -306,7 +306,7 @@ export const mooc4Questions: Question[] = [
       { id: 'B', text: 'False' },
     ],
     correctOptionIds: ['B'],
-    explanation: '**Đáp án đúng: False**.',
+    explanation: '**Đáp án đúng: False**. Bạn không cần vẽ đẹp như họa sĩ mới tạo được sketch hữu ích trong thiết kế. Chỉ cần những nét đơn giản như hình hộp, mũi tên, người que đủ để truyền đạt cấu trúc, ý tưởng và luồng tương tác là đạt yêu cầu.',
   },
   {
     id: 'wdu-m4-q19',
@@ -325,7 +325,7 @@ export const mooc4Questions: Question[] = [
       { id: 'E', text: 'All of the above' },
     ],
     correctOptionIds: ['E'],
-    explanation: '**Đáp án đúng: E** (Tất cả các vai trò điều phối trên).',
+    explanation: '**Đáp án đúng: E**. Người điều phối (facilitator) rất cần thiết trong buổi brainstorming để giữ đúng trọng tâm và nhịp độ cho nhóm: ngăn mọi người đi lạc đề quá xa, kịp thời gợi mở hướng mới khi cả nhóm bị bí, nhắc nhở không phê bình ý tưởng giữa chừng và ngăn việc sa đà bàn quá sâu vào một ý tưởng duy nhất.',
   },
   {
     id: 'wdu-m4-q20',
@@ -341,7 +341,7 @@ export const mooc4Questions: Question[] = [
       { id: 'B', text: 'False' },
     ],
     correctOptionIds: ['A'],
-    explanation: '**Đáp án đúng: True**.',
+    explanation: '**Đáp án đúng: True**. Trong lúc brainstorming, việc phê bình hay đánh giá sớm sẽ làm người tham gia e ngại và chặn đứng dòng chảy sáng tạo. Mọi ý tưởng cần được ghi nhận tự do trước, sau đó mới chọn lọc và đánh giá ở bước tiếp theo.',
   },
   {
     id: 'wdu-m4-q21',
@@ -376,7 +376,7 @@ export const mooc4Questions: Question[] = [
       { id: 'E', text: 'Three to four personas are usually a sweet spot' },
     ],
     correctOptionIds: ['C'],
-    explanation: '**Đáp án đúng: C** (Khớp cả Quizlet MOOC 4 lẫn đề FE SU26 RE!). Số lượng persona nên tương ứng với số nhóm/lớp người dùng mục tiêu (*classes of target users*) được xác định từ nghiên cứu tiền kỳ (formative work), tránh tạo thừa hoặc thiếu.',
+    explanation: '**Đáp án đúng: C**. Số lượng persona nên tương ứng với số nhóm/lớp người dùng mục tiêu (*classes of target users*) được xác định từ nghiên cứu tiền kỳ (formative work), tránh tạo thừa hoặc thiếu (khớp cả Quizlet MOOC 4 lẫn đề FE SU26 RE).',
   },
   {
     id: 'wdu-m4-q23',
@@ -428,7 +428,7 @@ export const mooc4Questions: Question[] = [
       { id: 'B', text: 'False' },
     ],
     correctOptionIds: ['A'],
-    explanation: '**Đáp án đúng: True**.',
+    explanation: '**Đáp án đúng: True**. Kịch bản sử dụng (scenarios) đặt người dùng và công nghệ vào một câu chuyện cụ thể, giúp designer suy ngẫm sâu hơn về nhu cầu thực tế, cách sản phẩm đáp ứng nhu cầu đó và phát hiện sớm các tình huống hoặc vấn đề có thể phát sinh.',
   },
   {
     id: 'wdu-m4-q26',
@@ -447,7 +447,7 @@ export const mooc4Questions: Question[] = [
       { id: 'E', text: 'Events' },
     ],
     correctOptionIds: ['C'],
-    explanation: '**Đáp án đúng: C** (Location). Các thành phần cốt lõi của scenario gồm: Setting, Agents/Actors, Goals/Objectives, Actions & Events.',
+    explanation: '**Đáp án đúng: C**. Một kịch bản (scenario) điển hình gồm các thành phần cốt lõi: bối cảnh (Setting), nhân vật thực hiện (Agents/Actors), mục tiêu (Goals), hành động (Actions) và sự kiện (Events). Yếu tố địa điểm (Location) đã được gộp chung trong phần bối cảnh (Setting) chứ không tách thành một thành phần riêng biệt.',
   },
   {
     id: 'wdu-m4-q27',
@@ -465,7 +465,7 @@ export const mooc4Questions: Question[] = [
       { id: 'D', text: 'All of the above' },
     ],
     correctOptionIds: ['D'],
-    explanation: '**Đáp án đúng: D** (Tất cả lý do trên).',
+    explanation: '**Đáp án đúng: D**. So với kịch bản viết bằng chữ (scenario), bảng phân cảnh bằng hình vẽ (storyboard) giúp minh họa trực quan hơn môi trường vật lý nơi công nghệ được sử dụng, mối quan hệ tương tác giữa nhiều người với nhau và kích thước hay giới hạn vật lý của thiết bị.',
   },
   {
     id: 'wdu-m4-q28',
@@ -481,7 +481,7 @@ export const mooc4Questions: Question[] = [
       { id: 'B', text: 'False' },
     ],
     correctOptionIds: ['B'],
-    explanation: '**Đáp án đúng: False**.',
+    explanation: '**Đáp án đúng: False**. Tương tự sketching, storyboard hiệu quả chỉ cần truyền đạt rõ bối cảnh, hành động và cảm xúc của người dùng qua các nét vẽ đơn giản (thậm chí là hình que hoặc ảnh ghép), không đòi hỏi kỹ năng hội họa xuất sắc.',
   },
   {
     id: 'wdu-m4-q29',
@@ -515,7 +515,7 @@ export const mooc4Questions: Question[] = [
       { id: 'D', text: 'None of the above' },
     ],
     correctOptionIds: ['C'],
-    explanation: '**Đáp án đúng: C** (Criteria — tiêu chí/ràng buộc đánh giá các phương án).',
+    explanation: '**Đáp án đúng: C**. Trong khung phân tích QOC (Questions – Options – Criteria), Questions nêu câu hỏi/vấn đề thiết kế, Options liệt kê các phương án giải quyết, còn Criteria là các tiêu chí, điều kiện hoặc ràng buộc mà thiết kế cần đáp ứng để đánh giá và chọn phương án phù hợp.',
   },
   {
     id: 'wdu-m4-q31',
@@ -584,7 +584,7 @@ export const mooc4Questions: Question[] = [
       { id: 'B', text: 'False' },
     ],
     correctOptionIds: ['A'],
-    explanation: '**Đáp án đúng: True**.',
+    explanation: '**Đáp án đúng: True**. Độ chi tiết của thông tin đầu vào (granularity) ảnh hưởng trực tiếp đến trải nghiệm và khả năng xử lý của hệ thống. Ví dụ: chỉ cần hỏi năm sinh thay vì bắt nhập đủ ngày/tháng/năm, hay hỏi mã vùng thay vì địa chỉ chi tiết — chọn mức chi tiết vừa đủ sẽ giúp người dùng nhập nhanh và ít lỗi hơn.',
   },
   {
     id: 'wdu-m4-q35',
@@ -602,7 +602,7 @@ export const mooc4Questions: Question[] = [
       { id: 'D', text: 'Tactile/Haptic' },
     ],
     correctOptionIds: ['C'],
-    explanation: '**Đáp án đúng: C** (Olfactory — khứu giác/mùi hương chưa phổ biến trong ứng dụng tương tác thông thường).',
+    explanation: '**Đáp án đúng: C**. Các kênh đầu ra (output modalities) phổ biến trong ứng dụng tương tác hiện nay gồm thị giác (hình ảnh, chữ trên màn hình), thính giác (âm thanh, giọng nói) và xúc giác (rung/haptic). Kênh khứu giác/mùi hương (Olfactory) vẫn rất hiếm và chưa được dùng phổ biến.',
   },
   {
     id: 'wdu-m4-q36',
@@ -620,7 +620,7 @@ export const mooc4Questions: Question[] = [
       { id: 'D', text: 'All of the above' },
     ],
     correctOptionIds: ['D'],
-    explanation: '**Đáp án đúng: D**.',
+    explanation: '**Đáp án đúng: D**. Để thiết kế đầu ra (output) hiệu quả, designer cần nắm đủ cả ba yếu tố: người dùng cần thông tin gì để hoàn thành tác vụ, bối cảnh họ sẽ tiếp nhận thông tin đó (ví dụ đang lái xe hay ngồi văn phòng), và nền tảng kiến thức của họ để trình bày nội dung dễ hiểu nhất.',
   },
   {
     id: 'wdu-m4-q37',
@@ -636,7 +636,7 @@ export const mooc4Questions: Question[] = [
       { id: 'B', text: 'False' },
     ],
     correctOptionIds: ['A'],
-    explanation: '**Đáp án đúng: True** (Người dùng chủ động kéo/yêu cầu xem khi cần).',
+    explanation: '**Đáp án đúng: True**. Đầu ra dạng "Pull" (người dùng chủ động kéo/yêu cầu thông tin khi cần, như mở app tra cứu hoặc bấm nút làm mới) giúp người dùng kiểm soát hoàn toàn thời điểm và lượng thông tin mình muốn tiếp nhận, tránh bị làm phiền.',
   },
   {
     id: 'wdu-m4-q38',
@@ -652,7 +652,7 @@ export const mooc4Questions: Question[] = [
       { id: 'B', text: 'False' },
     ],
     correctOptionIds: ['A'],
-    explanation: '**Đáp án đúng: True** (Thông báo đẩy đúng thời điểm).',
+    explanation: '**Đáp án đúng: True**. Đầu ra dạng "Push" (hệ thống chủ động đẩy thông tin tới người dùng, như thông báo nhắc lịch hoặc cảnh báo giao thông) có ưu điểm là gửi thông tin đúng thời điểm cần thiết để mang lại hiệu quả cao nhất mà không cần người dùng tự đi tìm.',
   },
   {
     id: 'wdu-m4-q39',
@@ -670,7 +670,7 @@ export const mooc4Questions: Question[] = [
       { id: 'D', text: 'Current values of all system inputs and variables, and rules for operating on those values' },
     ],
     correctOptionIds: ['D'],
-    explanation: '**Đáp án đúng: D**.',
+    explanation: '**Đáp án đúng: D**. Trạng thái của hệ thống (system state) được xác định bởi giá trị hiện tại của toàn bộ các đầu vào, biến trạng thái bên trong hệ thống cùng các quy tắc xử lý trên những giá trị đó. Chỉ riêng vị trí người dùng, hồ sơ cá nhân hay quy tắc phản hồi chỉ là một phần nhỏ chứ chưa đủ đại diện cho toàn bộ trạng thái hệ thống.',
   },
   {
     id: 'wdu-m4-q40',
@@ -686,7 +686,7 @@ export const mooc4Questions: Question[] = [
       { id: 'B', text: 'False' },
     ],
     correctOptionIds: ['A'],
-    explanation: '**Đáp án đúng: True**.',
+    explanation: '**Đáp án đúng: True**. Chế độ (mode) quyết định cách hệ thống diễn giải thao tác và phản hồi. Khi chuyển sang một chế độ khác (ví dụ chế độ chỉnh sửa so với chế độ xem, hoặc bật Caps Lock), cùng một hành động của người dùng có thể tạo ra hành vi hoàn toàn khác ở nhiều phần của hệ thống.',
   },
   {
     id: 'wdu-m4-q41',
@@ -702,7 +702,7 @@ export const mooc4Questions: Question[] = [
       { id: 'B', text: 'False' },
     ],
     correctOptionIds: ['A'],
-    explanation: '**Đáp án đúng: True**.',
+    explanation: '**Đáp án đúng: True**. Làm prototype giúp designer kiểm chứng ý tưởng thiết kế với người dùng và phát hiện lỗi sớm với chi phí thấp, trước khi đội ngũ kỹ thuật đầu tư nhiều thời gian và ngân sách vào lập trình phần mềm hoàn chỉnh.',
   },
   {
     id: 'wdu-m4-q42',
@@ -721,7 +721,7 @@ export const mooc4Questions: Question[] = [
       { id: 'E', text: 'All of the above' },
     ],
     correctOptionIds: ['E'],
-    explanation: '**Đáp án đúng: E**.',
+    explanation: '**Đáp án đúng: E**. Tùy mức độ hoàn thiện (từ lo-fi đến hi-fi), prototype có thể giúp designer kiểm thử cả ý tưởng thiết kế tổng thể, hoạt động của các thành phần chức năng, bố cục màn hình lẫn cách người dùng tương tác thực tế với hệ thống.',
   },
   {
     id: 'wdu-m4-q43',
@@ -755,7 +755,7 @@ export const mooc4Questions: Question[] = [
       { id: 'D', text: 'Do the screens provide adequate navigation?' },
     ],
     correctOptionIds: ['C'],
-    explanation: '**Đáp án đúng: C** (Theo key Quizlet MOOC 4; ngoài ra wireframe cũng không dùng để đánh giá phối màu).',
+    explanation: '**Đáp án đúng: C**. Wireframe ở giai đoạn đầu dùng để kiểm tra bố cục tổng thể, màn hình đã có đúng các thành phần chức năng cần thiết chưa và hệ thống điều hướng đã hợp lý chưa. Vì wireframe thường dùng nội dung giả/mẫu (placeholder) nên việc đánh giá thứ tự chi tiết của nội dung hiển thị thực tế không phải câu hỏi trọng tâm của bước này.',
   },
   {
     id: 'wdu-m4-q45',
@@ -771,7 +771,7 @@ export const mooc4Questions: Question[] = [
       { id: 'B', text: 'False' },
     ],
     correctOptionIds: ['A'],
-    explanation: '**Đáp án đúng: True**.',
+    explanation: '**Đáp án đúng: True**. Wireframe vừa giúp kiểm chứng ý tưởng thiết kế tổng thể, vừa cho phép designer phác ra nhiều phương án bố trí và so sánh các cách thiết kế khác nhau cho cùng một chức năng trước khi chọn hướng tối ưu.',
   },
   {
     id: 'wdu-m4-q46',
@@ -787,7 +787,7 @@ export const mooc4Questions: Question[] = [
       { id: 'B', text: 'False' },
     ],
     correctOptionIds: ['A'],
-    explanation: '**Đáp án đúng: True** (Paper prototyping).',
+    explanation: '**Đáp án đúng: True**. Đây chính là kỹ thuật paper prototyping (prototype trên giấy): chỉ với giấy, giấy nhớ (post-it) và băng dính, designer vẫn tạo được bản mẫu có thể bấm/tương tác thử luồng sử dụng thực tế rất nhanh và tiết kiệm.',
   },
   {
     id: 'wdu-m4-q47',
@@ -839,7 +839,7 @@ export const mooc4Questions: Question[] = [
       { id: 'D', text: 'They can be used as a part of the spec given to developers' },
     ],
     correctOptionIds: ['C'],
-    explanation: '**Đáp án đúng: C**. Hi-fi prototype rất hữu ích để test usability chi tiết.',
+    explanation: '**Đáp án đúng: C**. Nhận định cho rằng hi-fi prototype ít hữu ích khi test usability là sai — thực tế hi-fi prototype rất hiệu quả để kiểm thử chi tiết tính khả dụng gần giống sản phẩm thật. Các đặc điểm còn lại đều đúng với hi-fi prototype: tốn nhiều công sức xây dựng hơn, người tham gia test có thể tự thao tác độc lập và có thể dùng làm tài liệu đặc tả cho lập trình viên.',
   },
   {
     id: 'wdu-m4-q50',
@@ -871,7 +871,7 @@ export const mooc4Questions: Question[] = [
       { id: 'B', text: 'False' },
     ],
     correctOptionIds: ['B'],
-    explanation: '**Đáp án đúng: False**.',
+    explanation: '**Đáp án đúng: False**. Affordance (dấu hiệu gợi ý cách sử dụng của giao diện, như nút bấm có đổ bóng trông như nhấn được) ảnh hưởng rất lớn đến việc người dùng mới học cách sử dụng hệ thống nhanh hay chậm, vì nó giúp họ đoán đúng thao tác mà không cần đọc hướng dẫn.',
   },
   {
     id: 'wdu-m4-q52',
@@ -905,7 +905,7 @@ export const mooc4Questions: Question[] = [
       { id: 'D', text: 'The delay in responding to a button press' },
     ],
     correctOptionIds: ['C'],
-    explanation: '**Đáp án đúng: C**.',
+    explanation: '**Đáp án đúng: C**. Khoảng cách thực thi (Gulf of execution) là sự chênh lệch giữa ý định của người dùng (muốn làm gì) và những gì giao diện hệ thống cho phép hoặc gợi ý để họ thực hiện được ý định đó. Nó không phải thời gian xử lý thuật toán, độ trễ phản hồi nút bấm hay kết quả đầu ra mong muốn.',
   },
   {
     id: 'wdu-m4-q54',
@@ -923,7 +923,7 @@ export const mooc4Questions: Question[] = [
       { id: 'D', text: 'The difference between app store ratings and actual quality' },
     ],
     correctOptionIds: ['B'],
-    explanation: '**Đáp án đúng: B**.',
+    explanation: '**Đáp án đúng: B**. Khoảng cách đánh giá (Gulf of evaluation) nói về mức độ dễ dàng để người dùng quan sát phản hồi của hệ thống và nhận biết xem hệ thống đã thực hiện đúng điều họ vừa muốn làm hay chưa. Nó không phải việc đọc biểu đồ, đánh giá app phù hợp nhu cầu hay xếp hạng trên kho ứng dụng.',
   },
   {
     id: 'wdu-m4-q55',
@@ -957,7 +957,7 @@ export const mooc4Questions: Question[] = [
       { id: 'D', text: 'Defaults can have large consequences.' },
     ],
     correctOptionIds: ['B'],
-    explanation: '**Đáp án đúng: B**.',
+    explanation: '**Đáp án đúng: B**. Lý do cần thiết kế giá trị mặc định (defaults) thật tốt chính là vì phần lớn người dùng rất ít khi thay đổi cài đặt mặc định, nên nói "mặc định dễ được thay đổi" không phải là lý do thiết kế default tốt. Ngược lại, defaults quyết định trải nghiệm ngay khi mở hộp, rút ngắn thời gian làm quen (onboarding) và có thể gây hệ quả lớn nếu chọn sai.',
   },
   {
     id: 'wdu-m4-q57',
@@ -974,7 +974,7 @@ export const mooc4Questions: Question[] = [
       { id: 'C', text: 'Interactionists' },
     ],
     correctOptionIds: ['A'],
-    explanation: '**Đáp án đúng: A** (Social determinists).',
+    explanation: '**Đáp án đúng: A**. Thuyết quyết định xã hội (Social determinists) cho rằng việc công nghệ được đón nhận và sử dụng như thế nào chủ yếu do nhu cầu của các nhóm xã hội quyết định. Ngược lại, Technical determinists tin rằng đặc tính kỹ thuật của công nghệ sẽ chi phối hệ quả xã hội, còn Interactionists xem xét sự tác động qua lại giữa cả hai phía.',
   },
   {
     id: 'wdu-m4-q58',
@@ -990,7 +990,7 @@ export const mooc4Questions: Question[] = [
       { id: 'B', text: 'False' },
     ],
     correctOptionIds: ['A'],
-    explanation: '**Đáp án đúng: True**.',
+    explanation: '**Đáp án đúng: True**. Những người theo thuyết quyết định kỹ thuật (Technical determinists) tin rằng chính các đặc tính nội tại của một công nghệ có thể gần như tất yếu dẫn đến những hệ quả và cách hành xử nhất định trong xã hội khi công nghệ đó được áp dụng.',
   },
   {
     id: 'wdu-m4-q59',
@@ -1009,6 +1009,6 @@ export const mooc4Questions: Question[] = [
       { id: 'E', text: 'None of the above' },
     ],
     correctOptionIds: ['E'],
-    explanation: '**Đáp án đúng: E** (Tất cả các xu hướng A–D đều đòi hỏi thay đổi cách prototype và test).',
+    explanation: '**Đáp án đúng: E**. Không có xu hướng nào trong danh sách là ngoại lệ — cả bốn xu hướng (màn hình đa dạng như smartwatch/màn hình nhúng, môi trường gắn cảm biến, hệ thống trí tuệ nhân tạo AI, và thực tế ảo/tăng cường VR/AR) đều khiến cách làm prototype và kiểm thử truyền thống trên màn hình phẳng không còn đủ, buộc designer phải thay đổi phương pháp.',
   },
 ];

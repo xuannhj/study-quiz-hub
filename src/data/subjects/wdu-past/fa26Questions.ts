@@ -141,7 +141,7 @@ export const fa26Questions: Question[] = [
       { id: 'D', text: 'Moderator' },
     ],
     correctOptionIds: ['D'],
-    explanation: '**Đáp án đúng: D** (Moderator).',
+    explanation: '**Đáp án đúng: D**. Câu hỏi hỏi tên gọi của người chào đón và giao tiếp với người tham gia suốt buổi kiểm thử người dùng (user test). Đáp án đúng là Moderator (người điều phối), vì họ trực tiếp hướng dẫn và dẫn dắt buổi test; còn Logger chỉ ghi chép quan sát, Technician lo thiết bị kỹ thuật, và Interviewer là người phỏng vấn riêng lẻ.',
   },
   {
     id: 'wdu-past-exam-05-q09',
@@ -214,7 +214,7 @@ export const fa26Questions: Question[] = [
       { id: 'D', text: 'I and III' },
     ],
     correctOptionIds: ['C'],
-    explanation: '**Đáp án đúng: C** (I, II và III).',
+    explanation: '**Đáp án đúng: C**. Câu hỏi hỏi những tiêu chí cần hướng tới khi sắp xếp phỏng vấn người dùng. Cả ba ý (I, II và III) đều đúng: người tham gia phải là người dùng thực tế hoặc tiềm năng để phản ánh đúng nhu cầu, đồng thời buổi phỏng vấn nên diễn ra tại đúng nơi và đúng thời điểm sản phẩm thường được sử dụng để nắm bắt bối cảnh tự nhiên nhất.',
   },
   {
     id: 'wdu-past-exam-05-q13',
@@ -232,7 +232,7 @@ export const fa26Questions: Question[] = [
       { id: 'D', text: 'Task timing' },
     ],
     correctOptionIds: ['A'],
-    explanation: '**Đáp án đúng: A** (Expected purchase price).',
+    explanation: '**Đáp án đúng: A**. Câu hỏi hỏi loại dữ liệu nào thường KHÔNG được thu thập trong buổi kiểm thử khả năng sử dụng (user test). Mức giá dự kiến sẵn sàng chi trả (Expected purchase price) thuộc nghiên cứu thị trường và định giá chứ không đánh giá độ dễ dùng; trong khi các sự cố nghiêm trọng, tỷ lệ hoàn thành tác vụ và thời gian thao tác đều là dữ liệu cốt lõi của user test.',
   },
   {
     id: 'wdu-past-exam-05-q14',
@@ -248,7 +248,7 @@ export const fa26Questions: Question[] = [
       { id: 'B', text: 'True' },
     ],
     correctOptionIds: ['B'],
-    explanation: '**Đáp án đúng: B (True)**.',
+    explanation: '**Đáp án đúng: B**. Câu hỏi kiểm tra nhận định rằng phác thảo (sketching) được dùng cho cả việc tạo ý tưởng lẫn truyền đạt ý tưởng. Nhận định này là Đúng (True), vì vẽ phác thảo nhanh vừa giúp nhà thiết kế tự do khám phá nhiều phương án mới, vừa tạo hình ảnh trực quan để trao đổi hiệu quả với đồng đội hoặc các bên liên quan.',
   },
   {
     id: 'wdu-past-exam-05-q15',
@@ -284,7 +284,7 @@ export const fa26Questions: Question[] = [
       { id: 'D', text: 'Support Materials for Test Sessions' },
     ],
     correctOptionIds: ['D'],
-    explanation: '**Đáp án đúng: D** (Support Materials for Test Sessions).',
+    explanation: '**Đáp án đúng: D**. Câu hỏi mô tả các tài liệu nhóm UX chuẩn bị trước buổi kiểm thử gồm hướng dẫn tác vụ, phiếu đồng thuận (consent form), bảng hỏi và kịch bản điều phối. Tập hợp này chính là Support Materials for Test Sessions (tài liệu hỗ trợ cho buổi kiểm thử); còn Affinity Mapping hay User Personas là công cụ phân tích ở các giai đoạn khác.',
   },
   {
     id: 'wdu-past-exam-05-q17',
@@ -318,7 +318,7 @@ export const fa26Questions: Question[] = [
       { id: 'D', text: 'Contrast' },
     ],
     correctOptionIds: ['A'],
-    explanation: '**Đáp án đúng: A** (Consistency — tính nhất quán).',
+    explanation: '**Đáp án đúng: A**. Tình huống mô tả nhà thiết kế giữ đồng bộ nút bấm, phông chữ và màu sắc trên tất cả các trang để người dùng dễ hiểu cách tương tác. Đây là nguyên lý Consistency (tính nhất quán), giúp người dùng áp dụng kinh nghiệm từ trang này sang trang khác mà không phải học lại; khác với Contrast (tương phản nổi bật), Proximity (nhóm gần nhau) hay Emphasis (nhấn mạnh).',
   },
   {
     id: 'wdu-past-exam-05-q19',
@@ -336,7 +336,7 @@ export const fa26Questions: Question[] = [
       { id: 'D', text: 'Proximity' },
     ],
     correctOptionIds: ['C'],
-    explanation: '**Đáp án đúng: C** (Contrast — độ tương phản).',
+    explanation: '**Đáp án đúng: C**. Tình huống mô tả việc đặt chữ sáng màu trên nền tối cho nút bấm quan trọng để nó lập tức nổi bật khỏi các thành phần xung quanh. Đây là nguyên lý Contrast (độ tương phản), dùng sự khác biệt rõ rệt về màu sắc hoặc sắc độ để thu hút chú ý; còn Alignment (căn lề), Consistency (nhất quán) và Proximity (gần gũi) chủ yếu phục vụ bố cục và sự đồng bộ.',
   },
   {
     id: 'wdu-past-exam-05-q20',
@@ -370,7 +370,7 @@ export const fa26Questions: Question[] = [
       { id: 'B', text: 'True' },
     ],
     correctOptionIds: ['A'],
-    explanation: '**Đáp án đúng: A (False)**.',
+    explanation: '**Đáp án đúng: A**. Câu hỏi hỏi có phải lúc nào cũng cần đưa bảng hỏi trước kiểm thử (pre-test questionnaire) vào mọi buổi user test hay không. Đáp án là Sai (False), vì không phải buổi test nào cũng cần bảng hỏi đầu vào; chỉ nên dùng khi thực sự cần thu thập thông tin nền của người dùng để tránh kéo dài thời gian và gây mệt mỏi không cần thiết.',
   },
   {
     id: 'wdu-past-exam-05-q22',
@@ -388,7 +388,7 @@ export const fa26Questions: Question[] = [
       { id: 'D', text: 'The Gulf of Execution' },
     ],
     correctOptionIds: ['D'],
-    explanation: '**Đáp án đúng: D** (The Gulf of Execution).',
+    explanation: '**Đáp án đúng: D**. Câu hỏi mô tả trường hợp người dùng không tìm thấy tùy chọn hành động để tiến gần hơn tới mục tiêu của họ. Hệ thống đã không thu hẹp được The Gulf of Execution (khoảng cách thực thi — khoảng cách giữa ý định muốn làm của người dùng và các nút/thao tác hệ thống cung cấp). Tránh nhầm với The Gulf of Evaluation (khó hiểu phản hồi của hệ thống sau khi đã thao tác).',
   },
   {
     id: 'wdu-past-exam-05-q23',
@@ -407,7 +407,7 @@ export const fa26Questions: Question[] = [
       { id: 'E', text: 'The overall design concept' },
     ],
     correctOptionIds: ['B'],
-    explanation: '**Đáp án đúng: B** (All of the others).',
+    explanation: '**Đáp án đúng: B**. Câu hỏi hỏi prototype (nguyên mẫu) có thể giúp nhà thiết kế kiểm thử những gì. Đáp án đúng là Tất cả các phương án còn lại (All of the others), vì tùy mức độ chi tiết, prototype có thể dùng để kiểm thử bố cục màn hình, tương tác người dùng, chức năng của các thành phần hệ thống cũng như ý tưởng thiết kế tổng thể.',
   },
   {
     id: 'wdu-past-exam-05-q24',
@@ -425,7 +425,7 @@ export const fa26Questions: Question[] = [
       { id: 'D', text: 'Storyboard' },
     ],
     correctOptionIds: ['D'],
-    explanation: '**Đáp án đúng: D** (Storyboard — chuỗi khung hình minh họa tương tác).',
+    explanation: '**Đáp án đúng: D**. Câu hỏi hỏi tài liệu UX nào thể hiện trình tự tương tác của người dùng dưới dạng câu chuyện trực quan. Đáp án đúng là Storyboard (bảng phân cảnh minh họa từng bước bối cảnh và thao tác); còn Sitemap là sơ đồ cấu trúc trang, Heatmap là bản đồ nhiệt theo dõi điểm bấm/nhìn, và Persona là hồ sơ chân dung người dùng.',
   },
   {
     id: 'wdu-past-exam-05-q25',
@@ -441,7 +441,7 @@ export const fa26Questions: Question[] = [
       { id: 'B', text: 'True' },
     ],
     correctOptionIds: ['A'],
-    explanation: '**Đáp án đúng: A (False)**.',
+    explanation: '**Đáp án đúng: A**. Câu hỏi kiểm tra nhận định rằng nhà thiết kế thường giải quyết đúng nguyên vẹn bài toán thiết kế ban đầu được giao. Nhận định này là Sai (False), vì đề bài ban đầu thường chỉ phản ánh triệu chứng bề mặt; sau khi nghiên cứu nhu cầu thực tế của người dùng, nhà thiết kế thường phải tái định nghĩa (reframe) lại đúng vấn đề cốt lõi cần giải quyết.',
   },
   {
     id: 'wdu-past-exam-05-q26',
@@ -459,7 +459,7 @@ export const fa26Questions: Question[] = [
       { id: 'D', text: 'Let the participant hear what you’re thinking while you observe them.' },
     ],
     correctOptionIds: ['C'],
-    explanation: '**Đáp án đúng: C**.',
+    explanation: '**Đáp án đúng: C**. Câu hỏi hỏi người điều phối nên làm gì khi áp dụng phương pháp suy nghĩ thành tiếng (think-aloud protocol). Đáp án đúng là khéo léo nhắc người dùng nói ra suy nghĩ bằng các câu hỏi ngắn (ví dụ khi họ im lặng quá lâu). Ngồi im hoàn toàn sẽ bỏ lỡ suy nghĩ bên trong, đánh giá đúng/sai gây áp lực, còn nói ra suy nghĩ của người quan sát sẽ làm nhiễu kết quả.',
   },
   {
     id: 'wdu-past-exam-05-q27',
@@ -477,7 +477,7 @@ export const fa26Questions: Question[] = [
       { id: 'D', text: 'A financial report of the research budget' },
     ],
     correctOptionIds: ['C'],
-    explanation: '**Đáp án đúng: C**.',
+    explanation: '**Đáp án đúng: C**. Câu hỏi hỏi thành phần cốt lõi của một quy trình/kịch bản phỏng vấn (interview protocol) trong nghiên cứu UX. Đáp án đúng là bản hướng dẫn có cấu trúc gồm phần giới thiệu, hệ thống câu hỏi và lời kết thúc buổi phỏng vấn để đảm bảo tính nhất quán; các lựa chọn về công cụ tạo prototype, giao diện cuối cùng hay báo cáo ngân sách không thuộc tài liệu này.',
   },
   {
     id: 'wdu-past-exam-05-q28',
@@ -495,7 +495,7 @@ export const fa26Questions: Question[] = [
       { id: 'D', text: 'They reduce the importance of information architecture' },
     ],
     correctOptionIds: ['B'],
-    explanation: '**Đáp án đúng: B**.',
+    explanation: '**Đáp án đúng: B**. Câu hỏi hỏi tại sao nguyên mẫu bấm được (clickable prototype) lại có giá trị khi đánh giá UX. Đáp án đúng là vì chúng giúp người dùng trải nghiệm luồng điều hướng và tương tác gần với thực tế nhất để sớm phát hiện lỗi; chúng không thay thế được bước kiểm thử người dùng, không tự sinh mã nguồn hoàn chỉnh và cũng không làm giảm vai trò của kiến trúc thông tin.',
   },
   {
     id: 'wdu-past-exam-05-q29',
@@ -531,7 +531,7 @@ export const fa26Questions: Question[] = [
       { id: 'D', text: 'Performance Testing' },
     ],
     correctOptionIds: ['B'],
-    explanation: '**Đáp án đúng: B** (Heuristic Evaluation).',
+    explanation: '**Đáp án đúng: B**. Câu hỏi mô tả việc nhà thiết kế UX rà soát website dựa trên một bộ nguyên tắc khả dụng có sẵn để tìm lỗi trước khi đưa cho người dùng thật thử nghiệm. Quy trình này gọi là Heuristic Evaluation (đánh giá theo bộ nguyên tắc kinh nghiệm); khác với kiểm thử nghiệm thu (UAT), kiểm thử so sánh hai phiên bản với người dùng hay kiểm thử hiệu năng hệ thống.',
   },
   {
     id: 'wdu-past-exam-05-q31',
@@ -549,7 +549,7 @@ export const fa26Questions: Question[] = [
       { id: 'D', text: 'It allows the moderator to pay less attention to the current task and start to prepare for the next one' },
     ],
     correctOptionIds: ['A'],
-    explanation: '**Đáp án đúng: A**.',
+    explanation: '**Đáp án đúng: A**. Câu hỏi hỏi vì sao cần yêu cầu người tham gia tự thông báo khi họ nghĩ mình đã hoàn thành tác vụ. Lý do là nếu người điều phối tự tuyên bố "xong rồi", họ vô tình cung cấp thêm dấu hiệu xác nhận mà ngoài đời thực người dùng không có, làm sai lệch đánh giá xem giao diện có phản hồi rõ ràng hay không — chứ không phải để tạo cảm giác thành tựu hay giúp người điều phối lơ là quan sát.',
   },
   {
     id: 'wdu-past-exam-05-q32',
@@ -567,7 +567,7 @@ export const fa26Questions: Question[] = [
       { id: 'D', text: 'They are quick and inexpensive to create, allowing for rapid iteration' },
     ],
     correctOptionIds: ['D'],
-    explanation: '**Đáp án đúng: D**.',
+    explanation: '**Đáp án đúng: D**. Câu hỏi hỏi ưu điểm chính của nguyên mẫu độ trung thực thấp (low-fidelity prototype) trong quy trình thiết kế. Đáp án đúng là chúng được tạo ra nhanh và ít tốn kém, cho phép lặp lại và chỉnh sửa ý tưởng liên tục; ngược lại, bản lo-fi không đủ chức năng để triển khai thật, không thay thế bản hi-fi về sau và vẫn cần kiểm thử với người dùng.',
   },
   {
     id: 'wdu-past-exam-05-q33',
@@ -585,7 +585,7 @@ export const fa26Questions: Question[] = [
       { id: 'D', text: 'Test Cases, Bug Reports, and Sprint Retrospectives' },
     ],
     correctOptionIds: ['A'],
-    explanation: '**Đáp án đúng: A**.',
+    explanation: '**Đáp án đúng: A**. Câu hỏi liệt kê một báo cáo thiết kế gồm: vấn đề người dùng, giải pháp đề xuất, hồ sơ người dùng mục tiêu, bối cảnh sử dụng, so sánh đối thủ và tài liệu nghiên cứu phụ trợ. Bộ sản phẩm này tương ứng với Needs Finding Report, Design Concept, Personas and Scenarios, Competitive Analysis và Appendix; các bộ tài liệu còn lại thuộc về lập trình, quy trình Scrum hoặc kiểm thử phần mềm.',
   },
   {
     id: 'wdu-past-exam-05-q34',
@@ -603,7 +603,7 @@ export const fa26Questions: Question[] = [
       { id: 'D', text: 'Help should be small and searchable' },
     ],
     correctOptionIds: ['B'],
-    explanation: '**Đáp án đúng: B**.',
+    explanation: '**Đáp án đúng: B**. Câu hỏi hỏi điều nào KHÔNG nằm trong khuyến nghị của Jakob Nielsen về phần trợ giúp và tài liệu (Help and Documentation). Đáp án đúng là việc viết tài liệu theo góc nhìn của lập trình viên hệ thống, vì điều này gây khó hiểu cho người dùng cuối; theo Nielsen, phần trợ giúp phải ngắn gọn, dễ tìm kiếm, tập trung vào tác vụ của người dùng và hướng dẫn từng bước rõ ràng.',
   },
   {
     id: 'wdu-past-exam-05-q35',
@@ -639,7 +639,7 @@ export const fa26Questions: Question[] = [
       { id: 'D', text: 'They function independently without overlap' },
     ],
     correctOptionIds: ['A'],
-    explanation: '**Đáp án đúng: A**.',
+    explanation: '**Đáp án đúng: A**. Câu hỏi hỏi affordance và signifier phối hợp với nhau như thế nào trong thiết kế. Đáp án đúng là affordance gợi mở các hành động có thể thực hiện được, còn signifier chỉ rõ thao tác cụ thể và điều gì sẽ xảy ra khi thực hiện (ví dụ tay nắm gợi ý có thể cầm, còn nhãn "Kéo" chỉ rõ hướng mở); chúng bổ trợ cho nhau chứ không dùng để hạn chế hành vi hay hoạt động tách rời.',
   },
   {
     id: 'wdu-past-exam-05-q37',
@@ -657,7 +657,7 @@ export const fa26Questions: Question[] = [
       { id: 'D', text: 'Prototype' },
     ],
     correctOptionIds: ['A'],
-    explanation: '**Đáp án đúng: A** (Persona).',
+    explanation: '**Đáp án đúng: A**. Câu hỏi mô tả một hồ sơ giả định đại diện cho người dùng mục tiêu điển hình gồm mục tiêu, hành vi, nhu cầu và khó khăn của họ. Đây chính là Persona (chân dung người dùng); khác với Wireframe (khung sườn màn hình), User Flow (sơ đồ luồng bước đi) hay Prototype (nguyên mẫu tương tác).',
   },
   {
     id: 'wdu-past-exam-05-q38',
@@ -675,7 +675,7 @@ export const fa26Questions: Question[] = [
       { id: 'D', text: 'The summary should be neither too long nor too short.' },
     ],
     correctOptionIds: ['A'],
-    explanation: '**Đáp án đúng: A**.',
+    explanation: '**Đáp án đúng: A**. Câu hỏi hỏi thế nào là cân bằng giữa tính khái quát (abstraction) và độ chính xác (precision) khi viết nhãn tóm tắt một nhóm ghi chú trên Affinity Wall. Đáp án đúng là câu tóm tắt phải đại diện được cho toàn bộ các ghi chú trong nhóm đó, đồng thời càng cụ thể và giàu giá trị nhận định càng tốt — không được bỏ sót ghi chú nào nhưng cũng tránh viết chung chung mơ hồ.',
   },
   {
     id: 'wdu-past-exam-05-q39',
@@ -693,7 +693,7 @@ export const fa26Questions: Question[] = [
       { id: 'D', text: 'Coverage error, sampling error, non-response error, and measurement error' },
     ],
     correctOptionIds: ['D'],
-    explanation: '**Đáp án đúng: D**.',
+    explanation: '**Đáp án đúng: D**. Câu hỏi hỏi 4 nguồn sai số chính trong khảo sát (Total Survey Error). Đáp án đúng gồm: Coverage error (sai số bao phủ đối tượng), Sampling error (sai số chọn mẫu), Non-response error (sai số do không phản hồi) và Measurement error (sai số đo lường từ câu hỏi hoặc câu trả lời); các lựa chọn còn lại pha trộn các yếu tố rời rạc không đúng bộ phân loại chuẩn này.',
   },
   {
     id: 'wdu-past-exam-05-q40',
@@ -711,7 +711,7 @@ export const fa26Questions: Question[] = [
       { id: 'D', text: 'Failure to identify critical usability issues before development' },
     ],
     correctOptionIds: ['D'],
-    explanation: '**Đáp án đúng: D**.',
+    explanation: '**Đáp án đúng: D**. Tình huống mô tả nhóm UX nghiên cứu ban đầu kỹ lưỡng nhưng bỏ qua usability testing trước khi lập trình vì thiếu thời gian. Rủi ro lớn nhất là không phát hiện kịp các vấn đề khả dụng nghiêm trọng trước khi bắt đầu phát triển, khiến chi phí sửa chữa về sau rất đắt đỏ; nghiên cứu nhu cầu ban đầu không thể thay thế việc kiểm thử thiết kế thực tế.',
   },
   {
     id: 'wdu-past-exam-05-q41',
@@ -729,7 +729,7 @@ export const fa26Questions: Question[] = [
       { id: 'D', text: 'Results can be biased because people, semi-consciously, will try to look acceptable to the interviewer.' },
     ],
     correctOptionIds: ['D'],
-    explanation: '**Đáp án đúng: D**.',
+    explanation: '**Đáp án đúng: D**. Câu hỏi hỏi bản chất của hiệu ứng mong muốn xã hội (social desirability) trong khảo sát có người phỏng vấn trực tiếp. Đáp án đúng là kết quả dễ bị thiên lệch vì người tham gia, một cách bán vô thức, có xu hướng trả lời sao cho bản thân trông chuẩn mực và dễ được chấp nhận trước mặt người phỏng vấn — thay vì chỉ đơn thuần muốn tỏ ra đồng thuận hay do người phỏng vấn né tránh câu hỏi.',
   },
   {
     id: 'wdu-past-exam-05-q42',
@@ -745,7 +745,7 @@ export const fa26Questions: Question[] = [
       { id: 'B', text: 'False' },
     ],
     correctOptionIds: ['B'],
-    explanation: '**Đáp án đúng: B (False)**.',
+    explanation: '**Đáp án đúng: B**. Câu hỏi kiểm tra nhận định rằng mối quan tâm chính của thiết kế là tạo ra các sản phẩm và hệ thống đẹp mắt về mặt thẩm mỹ. Nhận định này là Sai (False), vì mục tiêu cốt lõi của thiết kế (đặc biệt trong UX/HCI) là giải quyết vấn đề và đảm bảo tính hữu ích, dễ sử dụng cho người dùng; thẩm mỹ là yếu tố hỗ trợ quan trọng nhưng không phải mục đích duy nhất hay hàng đầu.',
   },
   {
     id: 'wdu-past-exam-05-q43',
@@ -763,7 +763,7 @@ export const fa26Questions: Question[] = [
       { id: 'D', text: 'System images' },
     ],
     correctOptionIds: ['B'],
-    explanation: '**Đáp án đúng: B** (Conceptual models).',
+    explanation: '**Đáp án đúng: B**. Câu hỏi yêu cầu điền khái niệm giúp người dùng dự đoán kết quả của những hành động họ chưa từng thực hiện trên hệ thống. Đáp án đúng là Conceptual models (mô hình khái niệm về cách hệ thống vận hành). Tránh nhầm với Feedback (phản hồi xuất hiện sau khi đã thao tác) hay System image (giao diện biểu hiện bên ngoài của hệ thống).',
   },
   {
     id: 'wdu-past-exam-05-q44',
@@ -781,7 +781,7 @@ export const fa26Questions: Question[] = [
       { id: 'D', text: 'Include long, detailed explanations in your notes.' },
     ],
     correctOptionIds: ['D'],
-    explanation: '**Đáp án đúng: D**.',
+    explanation: '**Đáp án đúng: D**. Câu hỏi hỏi thói quen nào cần TRÁNH khi tạo ghi chú cho sơ đồ tương đồng (affinity notes). Đáp án đúng là viết các đoạn giải thích dài dòng, chi tiết trong từng mẩu ghi chú, vì affinity note cần ngắn gọn, súc tích và tự đủ nghĩa để dễ đọc và phân nhóm nhanh; các việc như ghi khoảng một note mỗi phút phỏng vấn, dùng ngôn ngữ rõ ràng và đảm bảo mỗi note đứng độc lập vẫn hiểu được đều là cách làm đúng.',
   },
   {
     id: 'wdu-past-exam-05-q45',
@@ -817,7 +817,7 @@ export const fa26Questions: Question[] = [
       { id: 'D', text: 'To encourage detailed user responses' },
     ],
     correctOptionIds: ['D'],
-    explanation: '**Đáp án đúng: D**.',
+    explanation: '**Đáp án đúng: D**. Câu hỏi hỏi vì sao việc đặt câu hỏi mở (open-ended questions) lại quan trọng trong phỏng vấn UX. Đáp án đúng là để khuyến khích người dùng trả lời chi tiết, giúp nhóm nghiên cứu hiểu sâu bối cảnh, lý do và trải nghiệm thực tế thay vì chỉ thu được câu trả lời ngắn gọn hay số liệu đơn thuần.',
   },
   {
     id: 'wdu-past-exam-05-q47',
@@ -853,7 +853,7 @@ export const fa26Questions: Question[] = [
       { id: 'D', text: 'To redesign existing products without user input' },
     ],
     correctOptionIds: ['B'],
-    explanation: '**Đáp án đúng: B**.',
+    explanation: '**Đáp án đúng: B**. Câu hỏi hỏi mục tiêu chính của việc đánh giá nhu cầu người dùng (user needs assessment). Đáp án đúng là hiểu được người dùng muốn hoặc cần gì ở sản phẩm, cùng lý do (why) và cách thức (how) họ thực hiện công việc; điều này giúp định hướng giải pháp đúng trọng tâm thay vì chỉ đếm số người thích hay thiết kế lại mà không hỏi ý kiến người dùng.',
   },
   {
     id: 'wdu-past-exam-05-q49',
@@ -871,7 +871,7 @@ export const fa26Questions: Question[] = [
       { id: 'D', text: 'What kinds of problems do users face when using Microsoft Word?' },
     ],
     correctOptionIds: ['C'],
-    explanation: '**Đáp án đúng: C** (Phạm vi vừa đủ tập trung vào tính năng spell-checking của Word).',
+    explanation: '**Đáp án đúng: C**. Câu hỏi yêu cầu chọn câu hỏi nghiên cứu có phạm vi phù hợp nhất cho một dự án đánh giá nhu cầu nhỏ. Phạm vi tập trung vào tính năng kiểm tra chính tả của Microsoft Word là vừa đủ rõ ràng để khảo sát sâu; các câu hỏi về toàn bộ sản phẩm Microsoft hay toàn bộ Microsoft Word quá rộng, còn câu hỏi chỉ xét riêng thao tác sửa một lỗi chính tả cụ thể lại quá hẹp.',
   },
   {
     id: 'wdu-past-exam-05-q50',
@@ -889,6 +889,6 @@ export const fa26Questions: Question[] = [
       { id: 'D', text: 'Number of wireframes created' },
     ],
     correctOptionIds: ['C'],
-    explanation: '**Đáp án đúng: C** (Conversion rate — tỷ lệ chuyển đổi).',
+    explanation: '**Đáp án đúng: C**. Câu hỏi hỏi chỉ số nào được đánh giá phổ biến nhất trong kiểm thử A/B (A/B test). Đáp án đúng là Conversion rate (tỷ lệ chuyển đổi — tỷ lệ người dùng hoàn thành hành động mục tiêu như đăng ký hoặc mua hàng) khi so sánh trực tiếp hiệu quả hai phiên bản giao diện; các chỉ số như năng suất lập trình viên hay số lượng wireframe không phản ánh hành vi người dùng cuối.',
   },
 ];

@@ -119,7 +119,7 @@ export const mooc1Questions: Question[] = [
       { id: 'D', text: 'UX Marketing methods' },
     ],
     correctOptionIds: ['C'],
-    explanation: '**Đáp án đúng: C** (UX Research methods). Đây đều là các phương pháp nghiên cứu và đánh giá trải nghiệm người dùng.',
+    explanation: '**Đáp án đúng: C**. Phỏng vấn, quan sát, khảo sát, kiểm thử người dùng và các phương pháp kiểm tra giao diện đều là **phương pháp nghiên cứu UX (UX Research methods)** nhằm thu thập dữ liệu, thấu hiểu nhu cầu và đánh giá mức độ dễ dùng của sản phẩm. Đây không phải phương pháp thiết kế (tạo giải pháp/bản mẫu), càng không phải lỗi UX hay hoạt động tiếp thị.',
   },
   {
     id: 'wdu-m1-q08',
@@ -139,7 +139,7 @@ export const mooc1Questions: Question[] = [
       { id: 'F', text: 'Monetizability' },
     ],
     correctOptionIds: ['A', 'B', 'C', 'D'],
-    explanation: '**Đáp án đúng: A, B, C, D**. 4 thành phần cốt lõi của UX là Value, Usability, Desirability và Adoptability.',
+    explanation: '**Đáp án đúng: A, B, C, D**. Theo khung khái niệm UX trong khóa học, trải nghiệm người dùng gồm 4 thành phần cốt lõi: **Value** (mang lại giá trị thực cho người dùng), **Usability** (dễ học, dễ thao tác), **Desirability** (hấp dẫn, tạo thiện cảm về mặt cảm xúc/thẩm mỹ) và **Adoptability** (dễ tìm thấy, tiếp cận và bắt đầu sử dụng). Khả năng cuộn trang (Scrollability) chỉ là một chi tiết tương tác nhỏ, còn khả năng kiếm tiền (Monetizability) là mục tiêu kinh doanh chứ không phải thành phần cốt lõi của UX.',
   },
   {
     id: 'wdu-m1-q09',
@@ -263,7 +263,7 @@ export const mooc1Questions: Question[] = [
       { id: 'D', text: 'User Testing' },
     ],
     correctOptionIds: ['A'],
-    explanation: '**Đáp án đúng: A** (Sketching). Phác thảo nhanh (sketching) là trung tâm của tư duy thiết kế.',
+    explanation: '**Đáp án đúng: A**. Theo Bill Buxton, **phác thảo (Sketching)** không chỉ tạo ra bản vẽ minh họa mà là công cụ cốt lõi giúp nhà thiết kế suy nghĩ, khám phá nhanh nhiều phương án và học hỏi trực tiếp từ ý tưởng của chính mình. Yếu tố thẩm mỹ (Beauty), chức năng hoàn chỉnh (Functionality) hay kiểm thử người dùng (User Testing) là những khía cạnh hoặc giai đoạn khác, không phải thứ đóng vai trò trung tâm của quá trình tư duy tạo ý tưởng như phác thảo.',
   },
   {
     id: 'wdu-m1-q16',
@@ -329,7 +329,7 @@ export const mooc1Questions: Question[] = [
       { id: 'D', text: 'Poor' },
     ],
     correctOptionIds: ['A'],
-    explanation: '**Đáp án đúng: A** (Ideation). Đây đều là các kỹ thuật lên ý tưởng (Ideation).',
+    explanation: '**Đáp án đúng: A**. Động não (brainstorming), phân tích hình thái (morphological analysis) và nghĩ ra "ý tưởng tệ nhất" đều là các kỹ thuật **lên ý tưởng (Ideation)** nhằm mở rộng tư duy và tạo ra thật nhiều hướng giải quyết đa dạng. Chúng không phải kỹ thuật làm bản mẫu (lo-fi prototyping) để kiểm thử, cũng không phải bước hội tụ (convergence) dùng để thu hẹp và chọn lọc phương án.',
   },
   {
     id: 'wdu-m1-q20',
@@ -347,7 +347,7 @@ export const mooc1Questions: Question[] = [
       { id: 'D', text: '180°' },
     ],
     correctOptionIds: ['A'],
-    explanation: '**Đáp án đúng: A** (5°). Vùng nhìn trung tâm (foveal/central vision) chỉ rộng khoảng 5 độ.',
+    explanation: '**Đáp án đúng: A**. Dù toàn bộ trường nhìn của mắt người rộng tới khoảng 180°, phần **thị giác trung tâm (central/foveal vision)** — nơi mắt tập trung đủ sắc nét để đọc chữ và nhận diện chi tiết ảnh — chỉ rộng khoảng **5°**. Các góc lớn hơn thuộc vùng thị giác ngoại vi, chủ yếu giúp nhận biết chuyển động hoặc mảng khối mờ chứ không đọc được chi tiết.',
   },
   {
     id: 'wdu-m1-q21',
@@ -365,7 +365,7 @@ export const mooc1Questions: Question[] = [
       { id: 'D', text: 'The letter "Z"' },
     ],
     correctOptionIds: ['C'],
-    explanation: '**Đáp án đúng: C** (Chữ F — F-shaped pattern). Người dùng thường quét mắt theo hình chữ F khi đọc trang web.',
+    explanation: '**Đáp án đúng: C**. Các nghiên cứu theo dõi chuyển động mắt (eye-tracking) cho thấy khi đọc trang web, người dùng thường quét theo **hình chữ F**: đọc ngang hết phần đầu trang, dịch xuống một chút rồi quét ngang ngắn hơn, sau đó lia dọc theo mép trái để tìm từ khóa. Quy luật hình chữ Z hay xuất hiện ở bố cục quảng cáo ít chữ, còn hình tròn hay xoắn ốc không phản ánh thói quen quét nội dung web.',
   },
   {
     id: 'wdu-m1-q22',
@@ -419,7 +419,7 @@ export const mooc1Questions: Question[] = [
       { id: 'D', text: 'There is no measurable limit' },
     ],
     correctOptionIds: ['B'],
-    explanation: '**Đáp án đúng: B** (Khoảng 7 mục — quy luật Miller 7 ± 2).',
+    explanation: '**Đáp án đúng: B**. Theo nghiên cứu kinh điển của George Miller (quy luật 7 ± 2), trí nhớ ngắn hạn của con người chỉ giữ được **khoảng 7 mục** thông tin (dao động từ 5 đến 9 mục) cùng một lúc. Con số 1–2 mục là quá ít, còn 10 mục hay "không giới hạn" đều vượt quá dung lượng thực tế của trí nhớ ngắn hạn — vì vậy giao diện nên gom nhóm thông tin thay vì nhồi nhét quá nhiều lựa chọn.',
   },
   {
     id: 'wdu-m1-q25',
@@ -473,7 +473,7 @@ export const mooc1Questions: Question[] = [
       { id: 'D', text: 'Up to an hour' },
     ],
     correctOptionIds: ['B'],
-    explanation: '**Đáp án đúng: B** (A few seconds — vài giây nếu không được nhẩm/lặp lại).',
+    explanation: '**Đáp án đúng: B**. Nếu không được chủ động nhẩm lại hoặc ghi nhớ tích cực (rehearsal), thông tin trong trí nhớ ngắn hạn sẽ phai rất nhanh, chỉ tồn tại trong **vài giây**. Dưới 1 giây là đặc trưng của trí nhớ cảm giác (sensory memory), còn vài phút đến một giờ là quá lâu so với thời gian lưu giữ tự nhiên của trí nhớ ngắn hạn.',
   },
   {
     id: 'wdu-m1-q28',
@@ -689,7 +689,7 @@ export const mooc1Questions: Question[] = [
       { id: 'D', text: '1 minute' },
     ],
     correctOptionIds: ['B'],
-    explanation: '**Đáp án đúng: B** (100 milliseconds / 0.1 giây). Phản hồi dưới 100ms tạo cảm giác tức thì.',
+    explanation: '**Đáp án đúng: B**. Theo các nghiên cứu về thời gian phản hồi trong UX (như ngưỡng của Jakob Nielsen), mức tối đa để người dùng cảm thấy hệ thống phản hồi **tức thì** là **100 mili-giây (0,1 giây)**. Phản hồi trong khoảng 1 giây vẫn giữ được mạch suy nghĩ nhưng người dùng đã nhận ra độ trễ, còn 1 phút sẽ khiến họ mất kiên nhẫn hoặc tưởng hệ thống bị treo; mốc 10 mili-giây thì khắt khe hơn ngưỡng cảm nhận cần thiết.',
   },
   {
     id: 'wdu-m1-q40',
@@ -707,7 +707,7 @@ export const mooc1Questions: Question[] = [
       { id: 'D', text: 'Match between system and the real world' },
     ],
     correctOptionIds: ['D'],
-    explanation: '**Đáp án đúng: D** (Match between system and the real world).',
+    explanation: '**Đáp án đúng: D**. Việc dùng mã lỗi khó hiểu hoặc biểu tượng xa lạ, thiếu trực quan đã vi phạm nguyên tắc **Tương thích giữa hệ thống và thế giới thực (Match between system and the real world)** — tức hệ thống phải nói "ngôn ngữ của người dùng" bằng từ ngữ, khái niệm và hình ảnh quen thuộc ngoài đời thực. Các nguyên tắc về quyền kiểm soát/hoàn tác (User control and freedom), phím tắt tăng tốc (Flexibility and efficiency of use) hay tối giản giao diện (Aesthetic and minimalist design) không trực tiếp giải quyết vấn đề thuật ngữ và ẩn dụ khó hiểu này.',
   },
   {
     id: 'wdu-m1-q41',
@@ -761,7 +761,7 @@ export const mooc1Questions: Question[] = [
       { id: 'D', text: 'It keeps users focused on the current task rather than getting distracted' },
     ],
     correctOptionIds: ['C'],
-    explanation: '**Đáp án đúng: C** (Error prevention — ngăn lỗi trước khi người dùng bấm Submit).',
+    explanation: '**Đáp án đúng: C**. Phản hồi ngay trong lúc nhập liệu (kiểm tra định dạng email, độ mạnh mật khẩu...) giúp **ngăn lỗi xảy ra trước khi người dùng bấm gửi (Error prevention)**, nhờ họ phát hiện và sửa sai tức thì ngay tại trường đang gõ. Cách này không nhằm thao túng người dùng, không bắt họ phải tra cứu tài liệu hướng dẫn và cũng không phải để chống xao nhãng.',
   },
   {
     id: 'wdu-m1-q44',

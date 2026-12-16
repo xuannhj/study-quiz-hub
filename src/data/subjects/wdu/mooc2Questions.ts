@@ -17,7 +17,7 @@ export const mooc2Questions: Question[] = [
       { id: 'D', text: 'To see what problems users have when using a product or service.' },
     ],
     correctOptionIds: ['B'],
-    explanation: '**Đáp án đúng: B**. So sánh phiên bản A hay B tốt hơn là việc của A/B Testing hoặc Benchmark Testing, không phải User Needs Assessment.',
+    explanation: '**Đáp án đúng: B**. Đánh giá nhu cầu người dùng (User Needs Assessment) nhằm tìm hiểu lý do họ dùng sản phẩm, cách dùng thực tế và các khó khăn gặp phải, chứ không dùng để so sánh xem phiên bản này có tốt hơn phiên bản khác hay không (đó là việc của thử nghiệm đối chiếu như split testing hay benchmark testing).',
   },
   {
     id: 'wdu-m2-q02',
@@ -35,7 +35,7 @@ export const mooc2Questions: Question[] = [
       { id: 'D', text: 'II and III' },
     ],
     correctOptionIds: ['C'],
-    explanation: '**Đáp án đúng: C** (I và II). Nghiên cứu nhu cầu làm trước khi thiết kế mới hoặc trước khi thiết kế lại (re-design).',
+    explanation: '**Đáp án đúng: C**. Đánh giá nhu cầu người dùng cần thực hiện trước khi bắt đầu thiết kế sản phẩm mới (I) hoặc trước khi cân nhắc thiết kế lại sản phẩm hiện có (II). Nếu đợi đến ngay trước khi phát hành sản phẩm đã thiết kế xong (III) mới làm thì đã quá muộn để định hướng thiết kế.',
   },
   {
     id: 'wdu-m2-q03',
@@ -53,7 +53,7 @@ export const mooc2Questions: Question[] = [
       { id: 'D', text: 'I, II, and III' },
     ],
     correctOptionIds: ['D'],
-    explanation: '**Đáp án đúng: D** (Cả 3 bước: Phỏng vấn, Quan sát và Phân tích dữ liệu định tính).',
+    explanation: '**Đáp án đúng: D**. Một quy trình đánh giá nhu cầu người dùng hoàn chỉnh gồm cả ba bước: chuẩn bị và thực hiện phỏng vấn (I), quan sát người dùng sử dụng sản phẩm/dịch vụ (II), và phân tích dữ liệu định tính thu được để rút ra các insight thiết kế (III).',
   },
   {
     id: 'wdu-m2-q04',
@@ -89,7 +89,7 @@ export const mooc2Questions: Question[] = [
       { id: 'D', text: 'I, II, and III' },
     ],
     correctOptionIds: ['D'],
-    explanation: '**Đáp án đúng: D**. Định tính và định lượng bổ trợ chặt chẽ cho nhau theo cả 3 cách trên.',
+    explanation: '**Đáp án đúng: D**. Nghiên cứu định tính và định lượng bổ trợ cho nhau theo cả ba cách: định tính giúp hình thành giả thuyết để định lượng kiểm chứng (I), giúp giải thích nguyên nhân phía sau các con số định lượng (II), và mô tả chi tiết, chuyên sâu ở quy mô nhỏ trong khi định lượng tổng hợp xu hướng ở quy mô lớn (III).',
   },
   {
     id: 'wdu-m2-q06',
@@ -197,7 +197,7 @@ export const mooc2Questions: Question[] = [
       { id: 'D', text: 'Group, in-person, unstructured.' },
     ],
     correctOptionIds: ['C'],
-    explanation: '**Đáp án đúng: C** (Phỏng vấn cá nhân, trực tiếp, bán cấu trúc — Individual, in-person, semi-structured).',
+    explanation: '**Đáp án đúng: C**. Khóa học này tập trung vào phỏng vấn cá nhân (individual), gặp trực tiếp (in-person) và theo dạng bán cấu trúc (semi-structured) vì hình thức này giúp quan sát ngữ cảnh tự nhiên, tạo sự tin cậy và linh hoạt đào sâu suy nghĩ riêng của từng người dùng.',
   },
   {
     id: 'wdu-m2-q12',
@@ -305,7 +305,7 @@ export const mooc2Questions: Question[] = [
       { id: 'D', text: 'I, II and III' },
     ],
     correctOptionIds: ['B'],
-    explanation: '**Đáp án đúng: B** (I và III: Gom nhóm các câu hỏi liên quan và bổ sung câu hỏi đào sâu follow-up).',
+    explanation: '**Đáp án đúng: B**. Sau khi có danh sách câu hỏi cốt lõi, bước tiếp theo khi xây dựng kịch bản phỏng vấn là gom nhóm các câu hỏi liên quan lại với nhau (I) và bổ sung các câu hỏi đào sâu/gợi mở (III) trước khi đem đi phỏng vấn thử.',
   },
   {
     id: 'wdu-m2-q18',
@@ -341,7 +341,7 @@ export const mooc2Questions: Question[] = [
       { id: 'D', text: 'I, II and III' },
     ],
     correctOptionIds: ['D'],
-    explanation: '**Đáp án đúng: D** (Cả 3 lý do: dẫn dắt, câu hỏi đóng Yes/No, và mang tính phán xét).',
+    explanation: '**Đáp án đúng: D**. Câu hỏi này mắc cả ba lỗi cần tránh: dẫn dắt người trả lời theo giả định có sẵn (leading), là câu hỏi đóng chỉ trả lời Có/Không (closed-ended), và mang tính phán xét khiến người dùng cảm thấy bị đổ lỗi là do không biết tính năng (judgmental).',
   },
   {
     id: 'wdu-m2-q20',
@@ -359,7 +359,7 @@ export const mooc2Questions: Question[] = [
       { id: 'D', text: 'I and III' },
     ],
     correctOptionIds: ['A'],
-    explanation: '**Đáp án đúng: A** (I only). Nhớ kỹ bộ câu hỏi để buổi nói chuyện tự nhiên, linh hoạt chứ không đọc theo thứ tự cứng nhắc.',
+    explanation: '**Đáp án đúng: A**. Khi dùng kịch bản phỏng vấn, bạn nên nắm thuộc các ý chính để không phải nhìn giấy quá nhiều (I), giúp cuộc trò chuyện tự nhiên. Không nên hỏi cứng nhắc đúng thứ tự (III) và cũng không cấm tuyệt đối mọi câu hỏi đóng khi cần làm rõ chi tiết (II).',
   },
   {
     id: 'wdu-m2-q21',
@@ -395,7 +395,7 @@ export const mooc2Questions: Question[] = [
       { id: 'D', text: 'Running a marathon, because it is exhausting.' },
     ],
     correctOptionIds: ['C'],
-    explanation: '**Đáp án đúng: C** (Chơi nhạc Jazz — vì đòi hỏi sự ứng biến linh hoạt theo câu trả lời của người tham gia).',
+    explanation: '**Đáp án đúng: C**. Phỏng vấn bán cấu trúc giống như chơi nhạc Jazz vì dù có khung sườn cơ bản, người phỏng vấn vẫn phải liên tục ứng biến linh hoạt dựa trên những gì người tham gia chia sẻ.',
   },
   {
     id: 'wdu-m2-q23',
@@ -413,7 +413,7 @@ export const mooc2Questions: Question[] = [
       { id: 'D', text: 'Answers that show off the participant’s cleverness.' },
     ],
     correctOptionIds: ['B'],
-    explanation: '**Đáp án đúng: B** (Những câu trả lời bất ngờ/ngoài dự đoán).',
+    explanation: '**Đáp án đúng: B**. Cần đặc biệt chú ý đến những câu trả lời bất ngờ hoặc ngoài dự đoán, vì đó thường là nơi chứa đựng những hiểu biết mới (insights) giá trị nhất mà bạn chưa từng nghĩ tới, thay vì chỉ tìm kiếm những gì xác nhận lại giả định cũ.',
   },
   {
     id: 'wdu-m2-q24',
@@ -539,7 +539,7 @@ export const mooc2Questions: Question[] = [
       { id: 'D', text: 'Musicians make good interviewers.' },
     ],
     correctOptionIds: ['C'],
-    explanation: '**Đáp án đúng: C**. Phỏng vấn là kỹ năng cần luyện tập nhiều mới giỏi.',
+    explanation: '**Đáp án đúng: C**. Câu chuyện đùa về phòng hòa nhạc Carnegie Hall ("Làm sao để đến được Carnegie Hall? — Luyện tập!") nhấn mạnh rằng phỏng vấn cũng như mọi kỹ năng khác, muốn thành thạo thì bắt buộc phải luyện tập nhiều.',
   },
   {
     id: 'wdu-m2-q31',
@@ -557,7 +557,7 @@ export const mooc2Questions: Question[] = [
       { id: 'D', text: 'The formal analysis of how good something is.' },
     ],
     correctOptionIds: ['A'],
-    explanation: '**Đáp án đúng: A**. Phân tích dữ liệu phi số lượng (lời nói, hành vi, quan sát).',
+    explanation: '**Đáp án đúng: A**. Qualitative là "định tính" (dữ liệu phi số lượng như lời nói, phỏng vấn, hành vi quan sát được), KHÔNG phải "product quality" (chất lượng sản phẩm). Vì vậy, phân tích dữ liệu định tính là phân tích một cách bài bản các dữ liệu chưa được số hóa hoặc không thể lượng hóa bằng con số.',
   },
   {
     id: 'wdu-m2-q32',
@@ -575,7 +575,7 @@ export const mooc2Questions: Question[] = [
       { id: 'D', text: 'I, II and III' },
     ],
     correctOptionIds: ['D'],
-    explanation: '**Đáp án đúng: D** (Cả trích dẫn, hành động quan sát được, và dữ kiện suy luận từ phỏng vấn).',
+    explanation: '**Đáp án đúng: D**. Phân tích dữ liệu định tính sử dụng toàn bộ thông tin phi số lượng thu thập được trong quá trình nghiên cứu, bao gồm lời trích dẫn trực tiếp từ buổi phỏng vấn (I), hành động hay sự kiện quan sát được (II), và cả những dữ kiện suy luận hợp lý từ lời kể của người dùng (III).',
   },
   {
     id: 'wdu-m2-q33',
@@ -593,7 +593,7 @@ export const mooc2Questions: Question[] = [
       { id: 'D', text: 'I, II and III' },
     ],
     correctOptionIds: ['C'],
-    explanation: '**Đáp án đúng: C** (I và III: Gom cụm Clustering và Tìm quy luật/mẫu chung Finding patterns; hồi quy thống kê là định lượng).',
+    explanation: '**Đáp án đúng: C**. Phân tích dữ liệu định tính thường dùng kỹ thuật gom cụm các thông tin liên quan (I) và tìm ra các quy luật/mẫu chung (III). Còn chạy hồi quy thống kê (II) là kỹ thuật dành cho dữ liệu số trong nghiên cứu định lượng.',
   },
   {
     id: 'wdu-m2-q34',
@@ -611,7 +611,7 @@ export const mooc2Questions: Question[] = [
       { id: 'D', text: 'Focus on the arrangement of items in each cluster.' },
     ],
     correctOptionIds: ['B'],
-    explanation: '**Đáp án đúng: B**. Gom các thông tin có liên quan về mặt ý nghĩa vào cùng nhóm.',
+    explanation: '**Đáp án đúng: B**. Khi gom cụm (clustering), mục tiêu là tập hợp những mẩu thông tin có liên quan về mặt ý nghĩa vào cùng một nhóm để nhận diện chủ đề chung, chứ không ép các cụm phải có kích thước bằng nhau hay vứt bỏ dữ liệu chưa có chỗ xếp.',
   },
   {
     id: 'wdu-m2-q35',
@@ -629,7 +629,7 @@ export const mooc2Questions: Question[] = [
       { id: 'D', text: 'Eliminating' },
     ],
     correctOptionIds: ['B'],
-    explanation: '**Đáp án đúng: B** (Condensing — cô đọng thông tin).',
+    explanation: '**Đáp án đúng: B**. Theo giảng viên, việc cô đọng (condensing) thông tin rời rạc thành các cụm ý nghĩa cốt lõi chính là sự thấu hiểu (understanding), và từ sự thấu hiểu đó mới hình thành nên tri thức/trí tuệ (intelligence) phục vụ thiết kế.',
   },
   {
     id: 'wdu-m2-q36',
@@ -647,7 +647,7 @@ export const mooc2Questions: Question[] = [
       { id: 'D', text: 'I, II and III' },
     ],
     correctOptionIds: ['C'],
-    explanation: '**Đáp án đúng: C** (I và II — không bắt buộc phải dán lên tường thật, có thể làm trên bảng, bàn hoặc Miro/FigJam).',
+    explanation: '**Đáp án đúng: C**. Affinity Wall là một phương pháp phân tích dữ liệu định tính (I) sử dụng các ghi chú affinity notes làm dữ liệu thô (II). Dù gọi là "wall", bạn không bắt buộc phải dán lên tường thật (III) mà có thể làm trên bàn, bảng hoặc công cụ trực tuyến.',
   },
   {
     id: 'wdu-m2-q37',

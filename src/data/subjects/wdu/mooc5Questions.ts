@@ -17,7 +17,7 @@ export const mooc5Questions: Question[] = [
       { id: 'D', text: 'Conducting Exploratory Work' },
     ],
     correctOptionIds: ['C'],
-    explanation: '**Đáp án đúng: C**. Khảo sát (Surveys) mạnh nhất ở việc mô tả ý kiến/thái độ của một nhóm đông người.',
+    explanation: '**Đáp án đúng: C**. Câu hỏi hỏi đâu là điểm mạnh của khảo sát (surveys) trong UX. Khảo sát mạnh nhất ở việc thu thập và mô tả ý kiến, thái độ của một nhóm đông người. Các phương án khác là điểm yếu của khảo sát vì dữ liệu tự báo cáo không đo chính xác hành vi thực tế, thiếu đối thoại đào sâu để hiểu "tại sao" (phù hợp với phỏng vấn), và không dùng để khám phá mở khi chưa có mục tiêu rõ ràng.',
   },
   {
     id: 'wdu-m5-q02',
@@ -35,7 +35,7 @@ export const mooc5Questions: Question[] = [
       { id: 'D', text: 'Define goals before choosing metrics.' },
     ],
     correctOptionIds: ['A'],
-    explanation: '**Đáp án đúng: A**. Phải xác định UX goals trước, không tung survey bừa để đi tìm mục tiêu.',
+    explanation: '**Đáp án đúng: A**. Câu hỏi hỏi điều nào KHÔNG phải cách gắn kết mục tiêu UX với phương pháp khảo sát. Bạn phải xác định rõ mục tiêu UX trước rồi mới thiết kế bảng hỏi, chứ không tung khảo sát thăm dò bừa để đi tìm mục tiêu. Ngược lại, tự hỏi vì sao cần dữ liệu, lý giải vì sao khảo sát phù hợp nhất với mục tiêu, và xác định mục tiêu trước khi chọn chỉ số đo đều là bước làm đúng.',
   },
   {
     id: 'wdu-m5-q03',
@@ -53,7 +53,7 @@ export const mooc5Questions: Question[] = [
       { id: 'D', text: 'Population' },
     ],
     correctOptionIds: ['D'],
-    explanation: '**Đáp án đúng: D** (Population — tổng thể mục tiêu).',
+    explanation: '**Đáp án đúng: D**. Câu hỏi hỏi thuật ngữ chỉ toàn bộ tập hợp người mà kết quả khảo sát muốn đại diện, đó là **Population** (tổng thể mục tiêu). Các thuật ngữ nhiễu khác mang nghĩa hẹp hơn: Sample (mẫu) chỉ là nhóm nhỏ được chọn ra từ tổng thể, Respondents là những người thực sự trả lời, còn Response Rate là tỷ lệ phần trăm người được mời đã phản hồi.',
   },
   {
     id: 'wdu-m5-q04',
@@ -71,7 +71,7 @@ export const mooc5Questions: Question[] = [
       { id: 'D', text: 'Population' },
     ],
     correctOptionIds: ['B'],
-    explanation: '**Đáp án đúng: B** (Instrument — công cụ/bộ câu hỏi khảo sát).',
+    explanation: '**Đáp án đúng: B**. Câu hỏi hỏi thuật ngữ dùng để chỉ chính bộ câu hỏi bạn đặt ra cho người tham gia, đó là **Instrument** (công cụ khảo sát/bảng hỏi). Các lựa chọn còn lại dễ nhầm nhưng khác nghĩa: Respondent là người trả lời, Frame (sampling frame) là danh sách nguồn để chọn mẫu, còn Population là toàn bộ tổng thể mục tiêu.',
   },
   {
     id: 'wdu-m5-q05',
@@ -89,7 +89,7 @@ export const mooc5Questions: Question[] = [
       { id: 'D', text: 'Surveys should never be trusted because of how much error they involve.' },
     ],
     correctOptionIds: ['A'],
-    explanation: '**Đáp án đúng: A**. Không thể triệt tiêu sai số về 0, chỉ có thể tối ưu thiết kế để giảm thiểu trong giới hạn nguồn lực.',
+    explanation: '**Đáp án đúng: A**. Câu hỏi hỏi nhận định chính xác nhất về sai số khảo sát (survey error). Trong thực tế không thể triệt tiêu sai số về 0, mà chỉ có thể giảm thiểu tối đa bằng cách thiết kế khảo sát thật tốt trong giới hạn thời gian và ngân sách. Các nhận định cực đoan như phải đưa sai số về 0, không thể tác động gì tới sai số, hay không bao giờ nên tin khảo sát đều sai.',
   },
   {
     id: 'wdu-m5-q06',
@@ -107,7 +107,7 @@ export const mooc5Questions: Question[] = [
       { id: 'D', text: 'Nonresponse Error' },
     ],
     correctOptionIds: ['C'],
-    explanation: '**Đáp án đúng: C** (Measurement error — lỗi đo lường do câu hỏi không đo đúng khái niệm cần hỏi).',
+    explanation: '**Đáp án đúng: C**. Câu hỏi mô tả loại sai số phát sinh khi câu hỏi không thực sự đo đúng khái niệm bạn quan tâm — đó là **Measurement error** (sai số đo lường do câu hỏi mơ hồ hoặc lệch ý). Trong khi đó, Coverage error là do khung mẫu bỏ sót nhóm người, Sampling error là chênh lệch tự nhiên khi chỉ hỏi một mẫu nhỏ, và Nonresponse error là do người được chọn từ chối trả lời.',
   },
   {
     id: 'wdu-m5-q07',
@@ -125,7 +125,7 @@ export const mooc5Questions: Question[] = [
       { id: 'D', text: 'Measurement error' },
     ],
     correctOptionIds: ['B'],
-    explanation: '**Đáp án đúng: B** (Nonresponse error).',
+    explanation: '**Đáp án đúng: B**. Câu hỏi mô tả sai số xảy ra khi một bộ phận trong tổng thể từ chối trả lời khảo sát — đó là **Nonresponse error** (sai số do không phản hồi, khiến nhóm trả lời không đại diện cho nhóm im lặng). Các lỗi khác có nguyên nhân riêng: Coverage error do danh sách chọn mẫu thiếu nhóm, Sampling error do chỉ chọn một phần tổng thể, còn Measurement error do câu hỏi thiết kế kém.',
   },
   {
     id: 'wdu-m5-q08',
@@ -143,7 +143,7 @@ export const mooc5Questions: Question[] = [
       { id: 'D', text: 'Sampling error' },
     ],
     correctOptionIds: ['D'],
-    explanation: '**Đáp án trên Quizlet: D** (Sampling error). *Lưu ý đối chiếu lý thuyết: về mặt học thuật, bỏ sót hẳn một nhóm trong tổng thể do kênh/khung chọn mẫu còn được gọi là **Coverage error** (trong 4 lựa chọn trên không có Coverage error nên chọn Sampling error).*',
+    explanation: '**Đáp án đúng: D**. Câu hỏi mô tả sai số phát sinh khi cách thức chọn/hỏi bỏ sót hẳn một mảng lớn của tổng thể mục tiêu — trong bốn lựa chọn sẵn có thì đáp án được chọn là **Sampling error** (lưu ý về mặt lý thuyết, việc bỏ sót một nhóm do kênh hoặc danh sách lấy mẫu được gọi chính xác hơn là Coverage error, nhưng phương án này không xuất hiện ở đây). Các lựa chọn khác đều không khớp: Measurement error là lỗi diễn đạt câu hỏi, Nonresponse error là lỗi do người được mời từ chối trả lời, còn Sampling frame chỉ là danh sách nguồn lấy mẫu chứ không phải một loại sai số.',
   },
   {
     id: 'wdu-m5-q09',
@@ -161,7 +161,7 @@ export const mooc5Questions: Question[] = [
       { id: 'D', text: 'Surveys are good at measuring behavioral outcomes.' },
     ],
     correctOptionIds: ['A'],
-    explanation: '**Đáp án đúng: A**. Survey tốt để mô tả bức tranh chung của nhóm, không phải để đo lường hành vi chính xác tuyệt đối.',
+    explanation: '**Đáp án đúng: A**. Câu hỏi tìm nhận định đúng nhất về khảo sát. Khảo sát giỏi ở việc phác họa bức tranh tổng quan về một nhóm đông người, nhưng không phù hợp để đo lường chính xác hành vi thực tế (vì phụ thuộc vào trí nhớ và lời tự khai). Các ý còn lại đều sai: khảo sát vẫn được dùng rộng rãi ngày nay và nên kết hợp với các phương pháp UX khác thay vì tách rời.',
   },
   {
     id: 'wdu-m5-q10',
@@ -179,7 +179,7 @@ export const mooc5Questions: Question[] = [
       { id: 'D', text: 'Convenience' },
     ],
     correctOptionIds: ['B'],
-    explanation: '**Đáp án đúng: B** (Sampling Frame — đây là danh sách nguồn để lấy mẫu, không phải phương pháp chọn mẫu).',
+    explanation: '**Đáp án đúng: B**. Câu hỏi hỏi khái niệm nào KHÔNG phải một kiểu chọn mẫu (sampling). **Sampling Frame** (khung chọn mẫu) là danh sách cụ thể dùng để lấy mẫu (ví dụ danh bạ email), chứ không phải phương pháp chọn mẫu. Ngược lại, Census (điều tra toàn bộ), Probability (chọn mẫu xác suất) và Convenience (chọn mẫu thuận tiện) đều là các cách tiếp cận lấy mẫu/thu thập dữ liệu.',
   },
   {
     id: 'wdu-m5-q11',
@@ -197,7 +197,7 @@ export const mooc5Questions: Question[] = [
       { id: 'D', text: 'Relationship to the product' },
     ],
     correctOptionIds: ['A'],
-    explanation: '**Đáp án đúng: A**.',
+    explanation: '**Đáp án đúng: A**. Câu hỏi hỏi yếu tố nào KHÔNG quan trọng khi xác định tổng thể mục tiêu (population). Số lượng câu hỏi bạn định hỏi thuộc về khâu thiết kế bảng hỏi, không liên quan đến việc bạn muốn khảo sát nhóm người nào. Ngược lại, đặc điểm nhân khẩu/hành vi của nhóm người quan tâm, hình thức khảo sát (ảnh hưởng tới khả năng tiếp cận) và mối liên hệ của họ với sản phẩm đều quyết định ranh giới của tổng thể.',
   },
   {
     id: 'wdu-m5-q12',
@@ -215,7 +215,7 @@ export const mooc5Questions: Question[] = [
       { id: 'D', text: 'You invite every member of the population to participate' },
     ],
     correctOptionIds: ['C'],
-    explanation: '**Đáp án đúng: C**. Mẫu xác suất nghĩa là mọi thành viên trong tổng thể đều có cơ hội (xác suất > 0) được chọn.',
+    explanation: '**Đáp án đúng: C**. Câu hỏi yêu cầu định nghĩa đúng nhất về mẫu xác suất (probability sample). Theo định nghĩa, **mọi** thành viên trong tổng thể đều phải có cơ hội (xác suất > 0) được chọn. Các phương án gây nhiễu đều sai ở chỗ: "hầu hết mọi người" vẫn loại trừ một số người nên gây lệch, mời toàn bộ mọi người là điều tra toàn dân (Census) chứ không phải lấy mẫu, còn chỉ lấy người có vẻ sẽ trả lời sẽ tạo sai lệch chọn mẫu.',
   },
   {
     id: 'wdu-m5-q13',
@@ -233,7 +233,7 @@ export const mooc5Questions: Question[] = [
       { id: 'D', text: 'User names of everyone who logged into the site this month' },
     ],
     correctOptionIds: ['A'],
-    explanation: '**Đáp án đúng: A**. Twitter không phải là danh sách hữu hạn đại diện cho tổng thể rõ ràng như danh bạ email hay log đăng nhập.',
+    explanation: '**Đáp án đúng: A**. Câu hỏi tìm ví dụ KHÔNG phải khung chọn mẫu (sampling frame — danh sách hữu hạn liệt kê các thành viên để rút mẫu). Một mạng xã hội mở như Twitter không phải danh sách ranh giới rõ ràng đại diện cho một tổng thể xác định. Trong khi đó, danh bạ email nội bộ, tập hợp số điện thoại tại Mỹ, hay danh sách tên người dùng đã đăng nhập tháng này đều là những danh sách cụ thể có thể dùng làm khung chọn mẫu.',
   },
   {
     id: 'wdu-m5-q14',
@@ -251,7 +251,7 @@ export const mooc5Questions: Question[] = [
       { id: 'D', text: 'Ability to get more responses' },
     ],
     correctOptionIds: ['C'],
-    explanation: '**Đáp án đúng: C** (Cost — chi phí rẻ và nhanh hơn).',
+    explanation: '**Đáp án đúng: C**. Câu hỏi hỏi lý do bạn chọn mẫu phi xác suất (non-probability) thay vì mẫu xác suất (probability). Lý do thực tế phổ biến nhất là **chi phí (Cost)** và thời gian triển khai rẻ, nhanh hơn nhiều. Các lựa chọn còn lại thực chất lại là ưu thế của mẫu xác suất (đại diện tổng thể tốt hơn và chất lượng dữ liệu cao hơn), chứ không phải lý do chọn mẫu phi xác suất.',
   },
   {
     id: 'wdu-m5-q15',
@@ -269,7 +269,7 @@ export const mooc5Questions: Question[] = [
       { id: 'D', text: 'Emailing all students at a university based on a random sample of email addresses provided by the administration.' },
     ],
     correctOptionIds: ['D'],
-    explanation: '**Đáp án đúng: D**. Đây là Probability Sampling (chọn ngẫu nhiên từ danh sách toàn trường), không phải Convenience Sampling.',
+    explanation: '**Đáp án đúng: D**. Câu hỏi tìm trường hợp KHÔNG phải chọn mẫu thuận tiện (convenience sampling — gặp ai tiện thì hỏi người đó). Gửi email tới một mẫu chọn ngẫu nhiên từ danh sách sinh viên toàn trường do ban quản trị cung cấp là **chọn mẫu xác suất (probability sampling)** vì mọi sinh viên đều có cơ hội được chọn. Ba tình huống còn lại (hỏi người đi đường, dán tờ rơi ở phòng khám, nhờ bạn bè trên mạng xã hội) đều là chọn mẫu thuận tiện.',
   },
   {
     id: 'wdu-m5-q16',
@@ -287,7 +287,7 @@ export const mooc5Questions: Question[] = [
       { id: 'D', text: 'Asking respondents to forward the survey invite to their networks.' },
     ],
     correctOptionIds: ['B'],
-    explanation: '**Đáp án đúng: B**. Chọn đúng nhóm người đang dùng tính năng giỏ hàng để hỏi về trải nghiệm giỏ hàng.',
+    explanation: '**Đáp án đúng: B**. Câu hỏi tìm ví dụ của chọn mẫu có mục đích (purposive sampling — chủ động chọn đúng nhóm người có trải nghiệm phù hợp với mục tiêu nghiên cứu). Hỏi chính những người dùng tính năng giỏ hàng về trải nghiệm giỏ hàng là ví dụ điển hình. Các lựa chọn khác thuộc kiểu khác: hỏi bạn bè trên Facebook là chọn mẫu thuận tiện, chọn ngẫu nhiên nhân viên mới là mẫu xác suất, còn nhờ người trả lời chuyển tiếp cho mạng lưới quen biết là mẫu quả cầu tuyết (snowball sampling).',
   },
   {
     id: 'wdu-m5-q17',
@@ -305,7 +305,7 @@ export const mooc5Questions: Question[] = [
       { id: 'D', text: 'To avoid having a convenience sample' },
     ],
     correctOptionIds: ['A'],
-    explanation: '**Đáp án đúng: A** (Giảm chi phí và thời gian tuyển người).',
+    explanation: '**Đáp án đúng: A**. Câu hỏi hỏi lý do chính để dùng panel (nhóm người đăng ký sẵn để nhận khảo sát) khi tuyển người tham gia. Lợi ích lớn nhất là **giảm chi phí và công sức tuyển mẫu**. Các phương án nhiễu đều không đúng: panel thường vẫn mang tính thuận tiện/phi xác suất nên không tránh được nhược điểm của convenience sample, và những người quá "dạn dày" kinh nghiệm làm khảo sát thực tế lại có thể làm giảm (chứ không tăng) chất lượng dữ liệu.',
   },
   {
     id: 'wdu-m5-q18',
@@ -323,7 +323,7 @@ export const mooc5Questions: Question[] = [
       { id: 'D', text: 'Response rates for Turkers' },
     ],
     correctOptionIds: ['D'],
-    explanation: '**Đáp án đúng: D**.',
+    explanation: '**Đáp án đúng: D**. Câu hỏi hỏi điều gì KHÔNG phải vấn đề cần bận tâm khi tuyển người qua Amazon Mechanical Turk (MTurk). Tỷ lệ phản hồi (response rates) không phải nỗi lo trên MTurk vì người làm tự chủ động nhận việc có trả thù lao nên đủ số lượng rất nhanh. Ngược lại, trả thù lao công bằng, dữ liệu nhân khẩu học thiếu tin cậy của người tham gia, và cách kiểm tra độ hợp lệ (chống bot hoặc bấm bừa) đều là những điều bắt buộc phải cân nhắc.',
   },
   {
     id: 'wdu-m5-q19',
@@ -341,7 +341,7 @@ export const mooc5Questions: Question[] = [
       { id: 'D', text: 'Results can be biased because some interviewers get more surveys.' },
     ],
     correctOptionIds: ['C'],
-    explanation: '**Đáp án đúng: C** (Social desirability bias — người trả lời muốn tỏ ra đẹp/chuẩn mực trước mặt người phỏng vấn).',
+    explanation: '**Đáp án đúng: C**. Câu hỏi mô tả thiên kiến mong muốn xã hội (social desirability bias) khi khảo sát có người phỏng vấn trực tiếp. Người trả lời có xu hướng bán ý thức điều chỉnh câu trả lời để trông đẹp đẽ, chuẩn mực và dễ được chấp nhận hơn trước mặt người hỏi. Phương án nhiễu "muốn tỏ ra dễ tính/đồng tình với người phỏng vấn" thiên về sự xuôi chiều (acquiescence), còn việc người phỏng vấn né câu hỏi khó hay chia số lượng khảo sát không đều không phải bản chất của thiên kiến này.',
   },
   {
     id: 'wdu-m5-q20',
@@ -359,7 +359,7 @@ export const mooc5Questions: Question[] = [
       { id: 'D', text: 'Flexibility' },
     ],
     correctOptionIds: ['C'],
-    explanation: '**Đáp án đúng: C** (Sampling frame).',
+    explanation: '**Đáp án đúng: C**. Câu hỏi hỏi yếu tố nào KHÔNG phải một chiều cạnh của hình thức triển khai khảo sát (survey modes như web, điện thoại, gặp mặt trực tiếp). **Sampling frame** (khung chọn mẫu) là danh sách nguồn dùng để chọn người tham gia, không phải đặc tính của kênh phát khảo sát. Ngược lại, chi phí triển khai (cost), gánh nặng cho người trả lời (respondent burden) và độ linh hoạt (flexibility) đều thay đổi tùy theo hình thức khảo sát.',
   },
   {
     id: 'wdu-m5-q21',
@@ -377,7 +377,7 @@ export const mooc5Questions: Question[] = [
       { id: 'D', text: 'It’s better to get a high response rate from a small sample than a low response rate from a big sample.' },
     ],
     correctOptionIds: ['D'],
-    explanation: '**Đáp án đúng: D**. Tỷ lệ phản hồi cao từ mẫu nhỏ giúp giảm sai lệch do Nonresponse Bias.',
+    explanation: '**Đáp án đúng: D**. Câu hỏi tìm nhận định đúng nhất về tỷ lệ phản hồi (response rate). Nhận được tỷ lệ phản hồi cao từ một mẫu nhỏ tốt hơn nhiều so với tỷ lệ phản hồi thấp từ một mẫu lớn, vì tỷ lệ phản hồi thấp dễ gây sai lệch do không phản hồi (chỉ nhóm quá hài lòng hoặc quá bức xúc mới trả lời) mà cỡ mẫu lớn không bù đắp nổi. Các ý phủ nhận vai trò của tỷ lệ phản hồi với chất lượng khảo sát đều sai.',
   },
   {
     id: 'wdu-m5-q22',
@@ -395,7 +395,7 @@ export const mooc5Questions: Question[] = [
       { id: 'D', text: 'If you want to detect smaller, or more subtle differences/changes.' },
     ],
     correctOptionIds: ['C'],
-    explanation: '**Đáp án đúng: C**.',
+    explanation: '**Đáp án đúng: C**. Câu hỏi tìm điều KHÔNG phải lý do cần tỷ lệ phản hồi cao. Bạn không cần tỷ lệ phản hồi cao chỉ để "chạy được các phân tích thống kê phức tạp hơn". Ngược lại, tỷ lệ phản hồi cao rất cần thiết khi tổng thể đa dạng (heterogeneous), khi muốn phát hiện các khác biệt nhỏ tinh tế, và khi muốn tự tin hơn rằng sự thay đổi đo được là có thật chứ không do sai lệch mẫu.',
   },
   {
     id: 'wdu-m5-q23',
@@ -413,7 +413,7 @@ export const mooc5Questions: Question[] = [
       { id: 'D', text: 'People use trust as a basis to make a cost/benefit guess on the value of a social exchange.' },
     ],
     correctOptionIds: ['D'],
-    explanation: '**Đáp án đúng: D**.',
+    explanation: '**Đáp án đúng: D**. Câu hỏi hỏi điều gì đúng nhất về Lý thuyết trao đổi xã hội (Social Exchange Theory) trong khảo sát. Con người dựa trên **niềm tin (trust)** để cân nhắc giữa lợi ích nhận lại và công sức bỏ ra khi quyết định có tham gia khảo sát hay không. Họ không chỉ tính toán đơn thuần theo giá trị tiền bạc hay chỉ nhìn vào rủi ro, cũng không phải hoàn toàn không biết ước lượng được lợi ích và chi phí.',
   },
   {
     id: 'wdu-m5-q24',
@@ -431,7 +431,7 @@ export const mooc5Questions: Question[] = [
       { id: 'D', text: 'Stress that opportunities to respond are limited' },
     ],
     correctOptionIds: ['C'],
-    explanation: '**Đáp án đúng: C**. Làm khảo sát ngắn đi là cách **giảm gánh nặng (reduce burden)**, không phải tăng lợi ích cảm nhận.',
+    explanation: '**Đáp án đúng: C**. Câu hỏi tìm cách KHÔNG phải để tăng "lợi ích cảm nhận" (perceived benefit) khi tham gia khảo sát. Việc rút ngắn khảo sát nhất có thể là cách **giảm gánh nặng/chi phí** cho người trả lời chứ không làm tăng lợi ích họ nhận được. Ngược lại, nêu rõ kết quả sẽ được dùng làm gì, khẳng định độ uy tín của đơn vị thực hiện, và nhấn mạnh cơ hội đóng góp ý kiến có giới hạn đều giúp tăng giá trị cảm nhận.',
   },
   {
     id: 'wdu-m5-q25',
@@ -449,7 +449,7 @@ export const mooc5Questions: Question[] = [
       { id: 'D', text: 'Lotteries (a chance to win a larger reward) are not very effective as incentives.' },
     ],
     correctOptionIds: ['C'],
-    explanation: '**Đáp án đúng: C** (Quá nhiều tiền không tỷ lệ thuận mãi và có thể gây phản tác dụng/lệch mẫu).',
+    explanation: '**Đáp án đúng: C**. Câu hỏi tìm nhận định ÍT ĐÚNG nhất về phần thưởng vật chất (extrinsic incentives). Việc "càng trả nhiều tiền thì người ta càng chắc chắn tham gia" không đúng hoàn toàn: mức tiền quá cao có thể phá vỡ niềm tin trao đổi xã hội hoặc thu hút người trả lời đối phó. Các nguyên tắc còn lại đều đúng: nên xem phần thưởng như quà cảm ơn thay vì tiền công, tặng trước khi làm khảo sát hiệu quả hơn hứa tặng sau, và hình thức quay số trúng thưởng lớn thường kém hiệu quả.',
   },
   {
     id: 'wdu-m5-q26',
@@ -467,7 +467,7 @@ export const mooc5Questions: Question[] = [
       { id: 'D', text: 'Asking one group of respondents to forward the survey invite to their social networks.' },
     ],
     correctOptionIds: ['A'],
-    explanation: '**Đáp án đúng: A** (Theo key Quizlet MOOC 5 — câu A là ví dụ của Purposive Sampling).',
+    explanation: '**Đáp án đúng: A**. Câu hỏi hỏi hành động nào KHÔNG phải cách giảm gánh nặng cho người trả lời khảo sát. Việc tìm đúng những người dùng tính năng giỏ hàng để hỏi cảm nhận thực chất là ví dụ của **chọn mẫu có mục đích (purposive sampling)**, không liên quan đến việc giảm công sức trả lời bảng hỏi. Ngược lại, giữ khảo sát ngắn gọn và diễn đạt câu hỏi đơn giản, dễ hiểu đều trực tiếp giúp người tham gia đỡ mệt mỏi (còn việc nhờ chuyển tiếp lời mời là chọn mẫu quả cầu tuyết, nhưng phương án nhắm vào người dùng giỏ hàng là đáp án chuẩn theo bộ câu hỏi gốc).',
   },
   {
     id: 'wdu-m5-q27',
@@ -485,7 +485,7 @@ export const mooc5Questions: Question[] = [
       { id: 'D', text: 'Memory fades over time, and often doesn’t capture routine actions.' },
     ],
     correctOptionIds: ['D'],
-    explanation: '**Đáp án đúng: D**. Trí nhớ phai dần theo thời gian và thường quên các hành động lặp đi lặp lại hằng ngày.',
+    explanation: '**Đáp án đúng: D**. Câu hỏi hỏi nhận định đúng nhất về cách con người ghi nhớ sự việc khi trả lời khảo sát. Trí nhớ con người phai nhạt dần theo thời gian và **thường bỏ sót hoặc nhầm lẫn các hành động lặp đi lặp lại hằng ngày**. Các ý cho rằng người dùng nhớ đủ chính xác quá khứ, nhớ tốt hành động thường nhật, hay chỉ cần gợi ý khéo là nhớ chuẩn xác trở lại (gợi ý quá đà thậm chí còn tạo ký ức giả) đều không đúng.',
   },
   {
     id: 'wdu-m5-q28',
@@ -503,7 +503,7 @@ export const mooc5Questions: Question[] = [
       { id: 'D', text: 'Writing a question that every respondent is willing to answer.' },
     ],
     correctOptionIds: ['B'],
-    explanation: '**Đáp án đúng: B**. Mọi người phải *hiểu* cùng một nghĩa, chứ không phải *trả lời* giống hệt nhau.',
+    explanation: '**Đáp án đúng: B**. Câu hỏi hỏi điều gì KHÔNG quan trọng đối với mọi câu hỏi khảo sát. Bạn không cần mọi người đều **trả lời giống hệt nhau** — trái lại, trải nghiệm và quan điểm mỗi người khác nhau nên câu trả lời cần phản ánh sự khác biệt đó. Điều thực sự bắt buộc là mọi người đều phải **hiểu câu hỏi theo cùng một nghĩa** như nhà nghiên cứu dự định, sẵn lòng trả lời và trả lời được chính xác.',
   },
   {
     id: 'wdu-m5-q29',
@@ -521,7 +521,7 @@ export const mooc5Questions: Question[] = [
       { id: 'D', text: 'Pre-testing a survey is rarely worth the time it takes.' },
     ],
     correctOptionIds: ['A'],
-    explanation: '**Đáp án đúng: A**.',
+    explanation: '**Đáp án đúng: A**. Câu hỏi tìm phát biểu đúng nhất về việc viết câu hỏi khảo sát. Rất khó để cụ thể hóa các khái niệm trừu tượng (như "hài lòng" hay "tin cậy") thành câu hỏi mà ai cũng hiểu giống nhau. Các ý còn lại đều sai: phải xác định mục tiêu nghiên cứu trước khi viết câu hỏi chứ không viết đại rồi sửa dần, câu trả lời của con người thay đổi theo thời gian, và việc thử nghiệm trước (pre-testing) rất đáng thời gian bỏ ra.',
   },
   {
     id: 'wdu-m5-q30',
@@ -539,7 +539,7 @@ export const mooc5Questions: Question[] = [
       { id: 'D', text: 'They are often used when we haven’t pre-defined response categories.' },
     ],
     correctOptionIds: ['A'],
-    explanation: '**Đáp án đúng: A**. Câu hỏi mở rất tốn công phân tích và mã hóa (coding), KHÔNG phải loại dễ phân tích nhất.',
+    explanation: '**Đáp án đúng: A**. Câu hỏi tìm nhận định SAI nhất về câu hỏi mở (open-ended). Khẳng định đây là loại câu hỏi "dễ phân tích nhất" là hoàn toàn sai, vì dữ liệu chữ tự do rất tốn công đọc, làm sạch và mã hóa (coding) theo chủ đề. Ba nhận định còn lại đều đúng: câu hỏi mở không giới hạn phạm vi trả lời, dễ bị người dùng bỏ qua hơn câu hỏi đóng, và thường dùng khi chưa định nghĩa trước các lựa chọn đáp án.',
   },
   {
     id: 'wdu-m5-q31',
@@ -557,7 +557,7 @@ export const mooc5Questions: Question[] = [
       { id: 'D', text: 'It’s a series of questions that are used together to form a scale.' },
     ],
     correctOptionIds: ['C'],
-    explanation: '**Đáp án đúng: C** (Phần câu hỏi chính khơi gợi câu trả lời).',
+    explanation: '**Đáp án đúng: C**. Câu hỏi hỏi mô tả đúng nhất cho thuật ngữ **question stem** (phần thân câu hỏi). Đây là câu hỏi chính giúp cụ thể hóa khái niệm cần đo và khơi gợi phản hồi từ người tham gia. Các phương án còn lại mô tả thành phần khác: phần hướng dẫn cách trả lời là instructions, tập các lựa chọn sẵn là response options, còn chuỗi câu hỏi gộp thành thang đo là scale.',
   },
   {
     id: 'wdu-m5-q32',
@@ -575,7 +575,7 @@ export const mooc5Questions: Question[] = [
       { id: 'D', text: 'List-of-items open-ended' },
     ],
     correctOptionIds: ['C'],
-    explanation: '**Đáp án đúng: C** (Nominal closed-ended — các lựa chọn mang tính danh định, không có thứ tự lớn/bé).',
+    explanation: '**Đáp án đúng: C**. Câu hỏi hỏi loại câu hỏi yêu cầu người trả lời so sánh các nhóm lựa chọn không có thứ tự tự nhiên lớn hơn hay bé hơn — đó là **Nominal closed-ended** (câu hỏi đóng định danh, ví dụ chọn trình duyệt đang dùng). Ngược lại, Ordinal closed-ended có thứ tự xếp hạng rõ ràng (như mức độ hài lòng), còn Descriptive và List-of-items open-ended là câu hỏi mở tự điền chứ không chọn từ danh mục có sẵn.',
   },
   {
     id: 'wdu-m5-q33',
@@ -593,7 +593,7 @@ export const mooc5Questions: Question[] = [
       { id: 'D', text: 'Open-ended' },
     ],
     correctOptionIds: ['A'],
-    explanation: '**Đáp án đúng: A** (Bipolar ordinal — thang đo có thứ tự 2 cực đối lập từ cực thích đến cực ghét).',
+    explanation: '**Đáp án đúng: A**. Câu hỏi đưa ra ví dụ hỏi mức độ thích hay ghét khảo sát với thang từ "Extremely like" đến "Extremely dislike" qua điểm trung lập. Vì thang đo có thứ tự đi qua **hai cực đối lập** (thích và ghét) nên đây là **Bipolar ordinal** (thang thứ bậc hai cực). Thang Unipolar ordinal chỉ đo một chiều từ mức 0 lên cao (ví dụ "không hài lòng chút nào" đến "cực kỳ hài lòng"), Nominal không có thứ tự, còn Open-ended không có đáp án cố định.',
   },
   {
     id: 'wdu-m5-q34',
@@ -611,7 +611,7 @@ export const mooc5Questions: Question[] = [
       { id: 'D', text: 'Ordinal closed-ended, choice forced' },
     ],
     correctOptionIds: ['B'],
-    explanation: '**Đáp án đúng: B** (Nominal closed-ended, choice forced).',
+    explanation: '**Đáp án đúng: B**. Câu hỏi hỏi dạng câu trắc nghiệm chọn một đáp án đúng nhất như chính câu hỏi này thuộc loại nào. Các phương án là những danh mục độc lập không xếp thứ tự cao thấp (**Nominal**), được liệt kê sẵn (**closed-ended**) và bắt buộc chọn một phương án (**choice forced**). Vì không có thứ tự xếp hạng nên không phải Ordinal, và vì bắt buộc chọn một đáp án nên không phải unforced.',
   },
   {
     id: 'wdu-m5-q35',
@@ -629,7 +629,7 @@ export const mooc5Questions: Question[] = [
       { id: 'D', text: 'Making the question sound scientific.' },
     ],
     correctOptionIds: ['D'],
-    explanation: '**Đáp án đúng: D**. Không cần cố viết cho có vẻ hàn lâm/khoa học mà phải dễ hiểu cho người thường.',
+    explanation: '**Đáp án đúng: D**. Câu hỏi tìm điều bạn KHÔNG cần quan tâm khi viết câu hỏi khảo sát. Không cần cố viết câu hỏi nghe "hàn lâm/khoa học", vì ngôn ngữ học thuật dễ khiến người trả lời hiểu nhầm hoặc nản lòng. Ngược lại, tránh thuật ngữ chuyên ngành (jargon), dùng ngôn ngữ đơn giản nhất có thể và mỗi lần chỉ hỏi một ý (tránh câu hỏi gộp) đều là nguyên tắc bắt buộc.',
   },
   {
     id: 'wdu-m5-q36',
@@ -647,7 +647,7 @@ export const mooc5Questions: Question[] = [
       { id: 'D', text: 'The mode your survey will be delivered in' },
     ],
     correctOptionIds: ['B'],
-    explanation: '**Đáp án đúng: B**. Loại phân tích dữ liệu dự kiến sẽ quyết định kiểu câu hỏi cần thiết kế.',
+    explanation: '**Đáp án đúng: B**. Câu hỏi hỏi yếu tố quan trọng nhất khi chọn loại câu hỏi (mở, định danh hay thứ bậc). **Kiểu phân tích dữ liệu dự kiến** là yếu tố quyết định hàng đầu — ví dụ muốn tính toán thống kê hay so sánh tỷ lệ cần câu hỏi đóng, còn muốn khám phá ý tưởng mới cần câu hỏi mở. Đặc điểm nhân khẩu học, cách lấy mẫu hay kênh triển khai chỉ là các ràng buộc phụ trợ.',
   },
   {
     id: 'wdu-m5-q37',
@@ -665,7 +665,7 @@ export const mooc5Questions: Question[] = [
       { id: 'D', text: 'There’s nothing wrong with this question.' },
     ],
     correctOptionIds: ['B'],
-    explanation: '**Đáp án đúng: B**. Câu hỏi chỉ hỏi "How likely" (1 cực) nhưng thang đáp án lại có cả "unlikely" (2 cực) — nên hỏi "How likely or unlikely...".',
+    explanation: '**Đáp án đúng: B**. Câu hỏi hỏi lỗi chính của câu "How likely are you..." đi kèm thang đo từ "Very likely" tới "Very unlikely". Phần thân câu hỏi chỉ nhắc một cực ("How likely") nhưng thang trả lời lại có hai cực (cả "likely" và "unlikely"), dễ dẫn dắt người đọc nghĩ theo hướng có khả năng — cách sửa đúng là hỏi "How likely or unlikely...". Vì vậy đây không phải câu hỏi bình thường, chủ đề vẫn khớp với thang đo nếu bổ sung đủ hai cực, và không bắt buộc phải đổi thành thang một cực.',
   },
   {
     id: 'wdu-m5-q38',
@@ -683,7 +683,7 @@ export const mooc5Questions: Question[] = [
       { id: 'D', text: 'Specify the response wanted in the question stem.' },
     ],
     correctOptionIds: ['A'],
-    explanation: '**Đáp án đúng: A**. Đặt câu hỏi mở sau mọi câu hỏi đóng sẽ làm người trả lời kiệt sức và bỏ dở khảo sát.',
+    explanation: '**Đáp án đúng: A**. Câu hỏi tìm thực hành KHÔNG đúng khi viết câu hỏi mở. Đặt thêm câu hỏi mở ngay sau *mọi* câu hỏi đóng sẽ làm người trả lời quá tải, mệt mỏi và bỏ dở khảo sát. Ngược lại, dùng gợi mở trung lập (neutral probes), tạo thêm động lực để người dùng chịu khó viết và nêu rõ kiểu câu trả lời mong muốn ngay trong thân câu hỏi đều là cách làm chuẩn.',
   },
   {
     id: 'wdu-m5-q39',
@@ -701,7 +701,7 @@ export const mooc5Questions: Question[] = [
       { id: 'D', text: 'They provide bad data because responses are not standardized.' },
     ],
     correctOptionIds: ['D'],
-    explanation: '**Đáp án đúng: D**. Dữ liệu câu hỏi mở rất giá trị (không phải "bad data"), chỉ là khó phân tích hơn.',
+    explanation: '**Đáp án đúng: D**. Câu hỏi tìm nhận định ÍT ĐÚNG nhất về câu hỏi mở. Cho rằng câu hỏi mở "tạo dữ liệu kém vì không chuẩn hóa" là sai — câu trả lời mở cung cấp góc nhìn định tính rất sâu sắc và giá trị, chỉ khó xử lý hơn thôi. Ba ý còn lại đều đúng thực tế: câu hỏi mở tốn công mã hóa và phân tích, hay bị bỏ qua hơn và cần nhiều công làm sạch dữ liệu hơn.',
   },
   {
     id: 'wdu-m5-q40',
@@ -719,7 +719,7 @@ export const mooc5Questions: Question[] = [
       { id: 'D', text: 'They are often used when we haven’t pre-defined response categories.' },
     ],
     correctOptionIds: ['C'],
-    explanation: '**Đáp án đúng: C**.',
+    explanation: '**Đáp án đúng: C**. Câu hỏi tìm phát biểu SAI về công sức phân tích câu hỏi mở. Nói câu hỏi mở "là loại dễ phân tích nhất" là sai, vì văn bản tự do không có cấu trúc sẵn nên đòi hỏi nhiều thời gian đọc hiểu, phân loại và mã hóa. Ngược lại, câu hỏi mở thực sự không giới hạn đáp án, có tỷ lệ bị bỏ qua cao hơn và hữu ích khi chưa có sẵn danh sách lựa chọn.',
   },
   {
     id: 'wdu-m5-q41',
@@ -737,7 +737,7 @@ export const mooc5Questions: Question[] = [
       { id: 'D', text: 'The "Don’t Know" option should only be used for opinion questions.' },
     ],
     correctOptionIds: ['C'],
-    explanation: '**Đáp án đúng: C**. Nên có "Don’t Know" khi hỏi về trí nhớ/sự kiện thực tế (recall), tránh dùng cho câu hỏi ý kiến vì người dùng hay chọn cho lẹ.',
+    explanation: '**Đáp án đúng: C**. Câu hỏi tìm nhận định ĐÚNG NHẤT về việc thêm lựa chọn "Don’t Know" (Không biết). Chỉ nên dùng "Don’t Know" khi hỏi về trí nhớ hoặc sự kiện thực tế (recall) mà người dùng có thể quên thật, và tránh dùng cho câu hỏi quan điểm/ý kiến vì người trả lời hay chọn bừa cho nhanh (satisficing). Nghiên cứu cho thấy người dùng *thực sự* hay bấm "Don’t Know" khi được cung cấp sẵn, nên không bao giờ nên đặt lựa chọn này một cách tùy tiện ở mọi câu hỏi.',
   },
   {
     id: 'wdu-m5-q42',
@@ -755,7 +755,7 @@ export const mooc5Questions: Question[] = [
       { id: 'D', text: 'Pick, Group and Rank' },
     ],
     correctOptionIds: ['B'],
-    explanation: '**Đáp án đúng: B** (Nominal là loại câu hỏi phổ biến nhất, không phải loại hiếm gặp).',
+    explanation: '**Đáp án đúng: B**. Câu hỏi dùng phủ định kép ("NOT an uncommon type" = loại câu hỏi **phổ biến**). Trong bốn kiểu được liệt kê, **Nominal** (câu hỏi chọn danh mục không thứ tự) là dạng cơ bản và phổ biến nhất trong mọi khảo sát. Ngược lại, Drill Down (chọn phân cấp theo tầng), Heat Map (chọn điểm trên hình ảnh) và Pick, Group and Rank đều là những dạng câu hỏi chuyên biệt ít gặp hơn.',
   },
   {
     id: 'wdu-m5-q43',
@@ -773,7 +773,7 @@ export const mooc5Questions: Question[] = [
       { id: 'D', text: 'Cognitive burden' },
     ],
     correctOptionIds: ['D'],
-    explanation: '**Đáp án đúng: D** (Cognitive burden). Đảo thứ tự đáp án để tránh thiên kiến vị trí (Anchoring, Primacy, Recency).',
+    explanation: '**Đáp án đúng: D**. Câu hỏi tìm yếu tố KHÔNG phải lý do để xáo trộn ngẫu nhiên thứ tự đáp án trong câu hỏi định danh (nominal). Việc đảo ngẫu nhiên KHÔNG giúp giảm **Cognitive burden** (gánh nặng nhận thức — thậm chí có thể làm người đọc tốn sức tìm kiếm hơn). Mục đích thực sự của việc đảo thứ tự là triệt tiêu các thiên kiến theo vị trí: Anchoring (neo tâm lý vào lựa chọn đầu), Primacy (thiên vị chọn các mục đầu tiên) và Recency (thiên vị chọn các mục cuối cùng).',
   },
   {
     id: 'wdu-m5-q44',
@@ -791,7 +791,7 @@ export const mooc5Questions: Question[] = [
       { id: 'D', text: 'Randomize response options when necessary' },
     ],
     correctOptionIds: ['B'],
-    explanation: '**Đáp án đúng: B**. Forced choice (Yes/No cho từng mục) thường cho dữ liệu chính xác hơn "select all that apply" (vì user hay bỏ sót các mục cuối).',
+    explanation: '**Đáp án đúng: B**. Câu hỏi tìm cách làm KHÔNG phải thực hành tốt khi viết câu hỏi đóng định danh (nominal). Dùng dạng "chọn tất cả đáp án đúng" (select all that apply) thường kém hơn dạng chọn bắt buộc từng mục (forced choice, như Có/Không cho từng dòng) vì người dùng dễ bỏ sót các mục phía cuối. Ngược lại, giữ các lựa chọn cân xứng nhau, giới hạn số lượng phương án và xáo trộn thứ tự khi cần đều là các chuẩn thiết kế tốt.',
   },
   {
     id: 'wdu-m5-q45',
@@ -809,7 +809,7 @@ export const mooc5Questions: Question[] = [
       { id: 'D', text: 'Not understood by most respondents' },
     ],
     correctOptionIds: ['B'],
-    explanation: '**Đáp án đúng: B** (Acquiescence bias — người dùng có xu hướng dễ bấm "Đồng ý" một cách máy móc).',
+    explanation: '**Đáp án đúng: B**. Câu hỏi tìm nhược điểm chính của thang đo "Đồng ý / Không đồng ý" (Agree/Disagree). Vấn đề lớn nhất của dạng thang này là **acquiescence bias** (thiên kiến đồng thuận) — người trả lời có xu hướng dễ gật đầu "Đồng ý" với phát biểu đưa ra một cách máy móc. Những lý do như người dùng không hiểu thang đo hay quá nặng nề nhận thức không phải nguyên nhân cốt lõi của dạng câu hỏi này.',
   },
   {
     id: 'wdu-m5-q46',
@@ -827,7 +827,7 @@ export const mooc5Questions: Question[] = [
       { id: 'D', text: 'Provide scales that approximate the real world distribution' },
     ],
     correctOptionIds: ['B'],
-    explanation: '**Đáp án đúng: B**. Nên dùng con số/mốc cụ thể (vd: 1–2 lần/tuần) thay vì từ định lượng mơ hồ ("thường xuyên", "đôi khi").',
+    explanation: '**Đáp án đúng: B**. Câu hỏi tìm điểm KHÔNG phải thực hành tốt khi thiết kế câu hỏi đóng có thứ bậc (ordinal). Việc dùng **từ định lượng mơ hồ** (vague quantifiers như "thường xuyên", "thỉnh thoảng") thay cho mốc đo cụ thể (như "1–2 lần/tuần") là lỗi sai vì mỗi người hiểu "thường xuyên" một kiểu khác nhau. Ngược lại, gán nhãn trực tiếp, tạo thang cân đối và thiết kế các mốc sát với phân bố thực tế đều là thực hành chuẩn.',
   },
   {
     id: 'wdu-m5-q47',
@@ -846,7 +846,7 @@ export const mooc5Questions: Question[] = [
       { id: 'E', text: 'Remote testing' },
     ],
     correctOptionIds: ['C'],
-    explanation: '**Đáp án đúng: C** (Concept Testing — dùng để thử ý tưởng mới chưa ra mắt).',
+    explanation: '**Đáp án đúng: C**. Câu hỏi hỏi phương pháp nào KHÔNG dùng để tìm hiểu vì sao người dùng sử dụng một sản phẩm hiện có vào những thời điểm nhất định. **Concept Testing** chỉ dùng để đánh giá phản ứng với ý tưởng hoặc sản phẩm mới chưa hoàn thiện trước khi ra mắt. Trong khi đó, khảo sát, phân tích luồng nhấp chuột (clickstream analytics), phỏng vấn và kiểm thử từ xa đều giúp khám phá bối cảnh, thời điểm và lý do sử dụng sản phẩm.',
   },
   {
     id: 'wdu-m5-q48',
@@ -864,7 +864,7 @@ export const mooc5Questions: Question[] = [
       { id: 'D', text: 'I, II, III, and IV' },
     ],
     correctOptionIds: ['B'],
-    explanation: '**Đáp án đúng: B** (I và III: Interviews và Surveys).',
+    explanation: '**Đáp án đúng: B**. Câu hỏi hỏi những phương pháp nào giúp tìm hiểu thái độ, sở thích, bối cảnh và nhu cầu của người dùng. Phỏng vấn (Interviews — mục I) và khảo sát thái độ (Surveys — mục III) trực tiếp khai thác được suy nghĩ, cảm nhận và bối cảnh sử dụng. Ngược lại, Clickstream analytics (mục II) và A/B Testing (mục IV) chỉ đo lường hành vi nhấp chuột hoặc tỷ lệ chuyển đổi định lượng chứ không giải thích thái độ hay nhu cầu.',
   },
   {
     id: 'wdu-m5-q49',
@@ -883,7 +883,7 @@ export const mooc5Questions: Question[] = [
       { id: 'E', text: 'I, III, IV, and V' },
     ],
     correctOptionIds: ['E'],
-    explanation: '**Đáp án đúng: E** (I, III, IV, V).',
+    explanation: '**Đáp án đúng: E**. Câu hỏi hỏi các tiêu chí đặc trưng của một câu hỏi nghiên cứu tốt (hallmarks of good research questions). Theo khung lý thuyết của khóa học, bốn tiêu chí cốt lõi gồm: rõ ràng (Clarity — I), có thể trả lời được bằng dữ liệu (Ability to be answered — III), chuẩn mực đạo đức (Ethical excellence — IV) và mang lại ý nghĩa/giá trị thực tiễn (Significance — V). Yếu tố "Consistency" (II) không nằm trong bốn tiêu chí chuẩn này.',
   },
   {
     id: 'wdu-m5-q50',
@@ -902,7 +902,7 @@ export const mooc5Questions: Question[] = [
       { id: 'E', text: 'Brief executive summary' },
     ],
     correctOptionIds: ['B', 'C', 'D', 'E'],
-    explanation: '**Đáp án đúng: B, C, D, E**. Báo cáo quá dài (Extensive report) thường ít người đọc hết.',
+    explanation: '**Đáp án đúng: B, C, D, E**. Câu hỏi hỏi những cách thay thế hiệu quả để giúp các bên liên quan (stakeholders) hứng thú và tiếp nhận kết quả nghiên cứu. Mời họ trực tiếp dự buổi kiểm thử và cùng phân tích, chiếu video cắt các khoảnh khắc đắt giá, gửi email tóm tắt gạch đầu dòng và viết bản tóm tắt điều hành ngắn gọn đều rất hiệu quả. Riêng báo cáo quá dài và dày đặc (Extensive report) thường bị bỏ qua vì ít người đủ thời gian đọc hết.',
   },
   {
     id: 'wdu-m5-q51',
@@ -921,7 +921,7 @@ export const mooc5Questions: Question[] = [
       { id: 'E', text: 'II and IV' },
     ],
     correctOptionIds: ['B'],
-    explanation: '**Đáp án đúng: B** (II: Feature driven usability testing).',
+    explanation: '**Đáp án đúng: B**. Câu hỏi hỏi hoạt động nghiên cứu nào thường được nhóm thiết kế nhỏ chỉ gồm 2–3 người thực hiện. Với nguồn lực tinh gọn, nhóm nhỏ thường tập trung vào **Feature driven usability testing** (kiểm thử tính khả dụng theo từng tính năng — mục II) vì nhanh và thực tế. Các hoạt động như A/B Testing (I), kiểm thử đối thủ quy mô lớn (III) hay phân tích thái độ diện rộng (IV) thường đòi hỏi hạ tầng dữ liệu và đội ngũ chuyên trách lớn hơn.',
   },
   {
     id: 'wdu-m5-q52',
@@ -939,7 +939,7 @@ export const mooc5Questions: Question[] = [
       { id: 'D', text: 'Customer Journey Maps' },
     ],
     correctOptionIds: ['A', 'B', 'D'],
-    explanation: '**Đáp án đúng: A, B, D** (Diary Study là phương pháp thu thập dữ liệu, không phải deliverable kể chuyện).',
+    explanation: '**Đáp án đúng: A, B, D**. Câu hỏi hỏi những sản phẩm đầu ra (deliverables) nào thường dùng để kể câu chuyện về người dùng. **Personas** (chân dung người dùng), **Scenarios** (kịch bản bối cảnh) và **Customer Journey Maps** (bản đồ hành trình khách hàng) đều là công cụ truyền đạt câu chuyện và trải nghiệm người dùng cho cả nhóm. Riêng **Diary Study** là một *phương pháp nghiên cứu* dùng để thu thập dữ liệu theo thời gian, chứ không phải tài liệu kể chuyện đầu ra.',
   },
   {
     id: 'wdu-m5-q53',
@@ -957,7 +957,7 @@ export const mooc5Questions: Question[] = [
       { id: 'D', text: 'Remote usability testing' },
     ],
     correctOptionIds: ['B'],
-    explanation: '**Đáp án đúng: B** (Analytics Review).',
+    explanation: '**Đáp án đúng: B**. Câu hỏi hỏi kỹ thuật nào giúp biết được cách một số lượng lớn người dùng điều hướng qua trải nghiệm sản phẩm trong giai đoạn Tối ưu hóa (Optimization). **Analytics Review** (phân tích dữ liệu hành vi/lưu lượng) ghi nhận luồng di chuyển thực tế của hàng loạt người dùng trên sản phẩm đang chạy. Ngược lại, Benchmarking chỉ đo điểm chuẩn tổng thể, A/B testing so sánh hai phiên bản theo chỉ số mục tiêu, còn Remote usability testing chỉ quan sát một nhóm mẫu nhỏ.',
   },
   {
     id: 'wdu-m5-q54',
@@ -975,7 +975,7 @@ export const mooc5Questions: Question[] = [
       { id: 'D', text: 'All' },
     ],
     correctOptionIds: ['D'],
-    explanation: '**Đáp án đúng: D** (Tất cả các giai đoạn).',
+    explanation: '**Đáp án đúng: D**. Câu hỏi hỏi nghiên cứu UX quy mô lớn (research at scale) có thể thực hiện ở giai đoạn nào trong vòng đời phát triển sản phẩm. Câu trả lời là **tất cả các giai đoạn (All)**: từ Khám phá (Discovery — khảo sát tìm nhu cầu/cơ hội), Thiết kế & Phát triển (Design/Development — kiểm thử từ xa, đánh giá khái niệm) đến Tối ưu hóa (Optimization — A/B testing và theo dõi analytics).',
   },
   {
     id: 'wdu-m5-q55',
@@ -993,7 +993,7 @@ export const mooc5Questions: Question[] = [
       { id: 'D', text: 'I, III, IV' },
     ],
     correctOptionIds: ['D'],
-    explanation: '**Đáp án đúng: D** (I, III, IV).',
+    explanation: '**Đáp án đúng: D**. Câu hỏi tìm các cách truyền đạt kết quả nghiên cứu hiệu quả tới các bên liên quan. Kể câu chuyện ngắn về khoảnh khắc then chốt (I), mời họ tham dự buổi nghiên cứu (III) và trình chiếu trích dẫn hoặc video những giây phút quan trọng (IV) giúp thông tin sống động và dễ nhớ. Ngược lại, kể lại từng chi tiết vụn vặt của mọi phiên thử nghiệm (II) khiến người nghe bị ngợp và loãng thông điệp chính.',
   },
   {
     id: 'wdu-m5-q56',
@@ -1011,7 +1011,7 @@ export const mooc5Questions: Question[] = [
       { id: 'D', text: 'All' },
     ],
     correctOptionIds: ['D'],
-    explanation: '**Đáp án đúng: D** (All — mọi cấp độ trưởng thành UX đều làm được ở mức phù hợp).',
+    explanation: '**Đáp án đúng: D**. Câu hỏi hỏi nhóm UX ở mức độ trưởng thành nào mới làm được nghiên cứu quy mô lớn (UX research at scale). Thực tế ở **mọi cấp độ (All)** đều triển khai được ở quy mô phù hợp: ngay cả một người làm UX độc lập ("UX team of one") cũng có thể dùng khảo sát trực tuyến, kiểm thử từ xa không người điều phối hay công cụ analytics mà không cần đợi tổ chức đạt mức trưởng thành cao nhất.',
   },
   {
     id: 'wdu-m5-q57',
@@ -1030,7 +1030,7 @@ export const mooc5Questions: Question[] = [
       { id: 'E', text: 'All of the above' },
     ],
     correctOptionIds: ['D'],
-    explanation: '**Đáp án đúng: D** (II và III — cần người tham gia ở nhiều nơi và thời gian gấp).',
+    explanation: '**Đáp án đúng: D**. Câu hỏi hỏi hoàn cảnh nào phù hợp để kiểm thử từ xa (remote testing). Kiểm thử từ xa rất lý tưởng khi cần tuyển người tham gia ở nhiều khu vực địa lý khác nhau (II) và khi thời gian thực hiện gấp rút (III). Ngược lại, nếu sản phẩm khó tiếp cận từ xa (I — như thiết bị phần cứng đặc thù) hoặc yêu cầu nhiều thông tin định danh cá nhân nhạy cảm (PII — IV, dễ gặp rủi ro bảo mật), thì nên kiểm thử trực tiếp thay vì làm từ xa.',
   },
   {
     id: 'wdu-m5-q58',
@@ -1049,7 +1049,7 @@ export const mooc5Questions: Question[] = [
       { id: 'E', text: 'V (None of the above)' },
     ],
     correctOptionIds: ['E'],
-    explanation: '**Đáp án đúng: E** (Tất cả các yếu tố I–IV đều quan trọng).',
+    explanation: '**Đáp án đúng: E**. Câu hỏi hỏi yếu tố nào KHÔNG quan trọng khi chọn nền tảng/công nghệ kiểm thử từ xa. Thực chất **tất cả** các yếu tố đều quan trọng (nên chọn "Không có ý nào ở trên" — mục V): loại chỉ số thu thập được (I), khả năng tiếp cận nguồn người tham gia/panel (II), yêu cầu tốc độ mạng của người dùng (III) và khả năng ghi hình màn hình/âm thanh (IV) đều ảnh hưởng trực tiếp tới chất lượng buổi test.',
   },
   {
     id: 'wdu-m5-q59',
@@ -1068,7 +1068,7 @@ export const mooc5Questions: Question[] = [
       { id: 'E', text: 'All of the above' },
     ],
     correctOptionIds: ['D'],
-    explanation: '**Đáp án đúng: D** (I, III, IV).',
+    explanation: '**Đáp án đúng: D**. Câu hỏi hỏi khi nào phù hợp nhất để làm kiểm thử từ xa *có người điều phối* (remote moderated testing). Hình thức này thích hợp khi cần điều hướng hoặc trao đổi trực tiếp với người dùng (I), khi khó tìm người tham gia ngay tại địa phương (III) và khi muốn quan sát họ trong bối cảnh số tự nhiên của chính họ (IV). Riêng việc người dùng tự làm nhiệm vụ không cần hướng dẫn trực tiếp (II) lại là đặc trưng của kiểm thử *không người điều phối* (unmoderated).',
   },
   {
     id: 'wdu-m5-q60',
@@ -1088,7 +1088,7 @@ export const mooc5Questions: Question[] = [
       { id: 'F', text: 'Set expectations for role of moderator and observer' },
     ],
     correctOptionIds: ['A', 'B', 'C', 'E', 'F'],
-    explanation: '**Đáp án đúng: A, B, C, E, F**. Không được đưa chỉ dẫn từng bước cách hoàn thành task vì sẽ dẫn dắt người dùng.',
+    explanation: '**Đáp án đúng: A, B, C, E, F**. Câu hỏi hỏi kịch bản (script) cho buổi kiểm thử từ xa có người điều phối cần có những phần nào. Một kịch bản chuẩn cần xin phép đồng thuận tham gia (Consent), giới thiệu làm quen, tạo sự thoải mái (rapport), thống nhất kỳ vọng về thời lượng/nội dung và giải thích vai trò của người điều phối cũng như người quan sát. Tuyệt đối không đưa hướng dẫn từng bước cách hoàn thành nhiệm vụ (exact instructions), vì làm vậy sẽ dẫn dắt người dùng và làm mất giá trị kiểm thử.',
   },
   {
     id: 'wdu-m5-q61',
@@ -1107,6 +1107,6 @@ export const mooc5Questions: Question[] = [
       { id: 'E', text: 'All of the above' },
     ],
     correctOptionIds: ['B'],
-    explanation: '**Đáp án đúng: B** (I, III, IV, V — unmoderated không cần người điều phối online sớm 10–15 phút).',
+    explanation: '**Đáp án đúng: B**. Câu hỏi hỏi bước chuẩn bị nào cần làm cho CẢ hai hình thức kiểm thử từ xa có điều phối (moderated) VÀ không điều phối (unmoderated). Cả hai đều cần xem trước các lộ trình thay thế để nhận biết khi nào người dùng hoàn thành hợp lệ (I), xác định trước các chỉ số đo (III), xin chấp thuận tham gia (IV) và tuyển dư người dự phòng cho trường hợp vắng mặt hoặc dữ liệu lỗi (V). Riêng việc online sớm 10–15 phút (II) chỉ áp dụng cho buổi moderated có người điều phối trực tiếp.',
   },
 ];

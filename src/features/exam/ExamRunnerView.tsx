@@ -68,7 +68,7 @@ function hydrateQuestionsFromSession(
 function stripCorrectPrefix(text: string): string {
   return text
     .replace(
-      /^\s*\*{0,2}\s*Đáp án đúng\s*:\s*[^*\n]+?\*{0,2}\s*(?:\([^)]*\))?\s*(?:—|-|:|\.)?\s*/i,
+      /^\s*(?:\*\*Đáp án đúng:[^*]+\*\*|Đáp án đúng:\s*[^\s.(]+)\s*(?:\((?:True|False)\))?\s*(?:[—\-:.]\s*)?/i,
       ''
     )
     .trim();
