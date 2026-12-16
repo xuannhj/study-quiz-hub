@@ -190,12 +190,24 @@ export function SubjectHubView() {
           Danh sách môn học
         </Link>
 
-        <Link
-          to={`/import?subject=${subject.id}`}
-          className="rounded-2xl border border-sage-border bg-paper px-3.5 py-2 text-sm font-medium text-ink hover:bg-sage-tint transition-colors"
-        >
-          + Nạp thêm câu hỏi cho {subject.code}
-        </Link>
+        <div className="flex flex-wrap items-center gap-2">
+          {(subject.id === 'wdu' || subject.id === 'wdu-past') && (
+            <a
+              href="/materials/wdu/WDU203c_Tong_Hop_MOOC_1_5.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="rounded-lg border border-moss/40 bg-moss-soft/60 px-3.5 py-2 text-sm font-semibold text-moss hover:bg-moss-soft transition-colors"
+            >
+              📄 PDF Tổng hợp 5 MOOC (245 câu)
+            </a>
+          )}
+          <Link
+            to={`/import?subject=${subject.id}`}
+            className="rounded-2xl border border-sage-border bg-paper px-3.5 py-2 text-sm font-medium text-ink hover:bg-sage-tint transition-colors"
+          >
+            + Nạp thêm câu hỏi cho {subject.code}
+          </Link>
+        </div>
       </div>
 
       <div className="rounded-3xl border border-sage-border bg-paper p-6 shadow-cozy">
