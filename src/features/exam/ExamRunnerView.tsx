@@ -421,7 +421,10 @@ export function ExamRunnerView() {
       } else if (lowerKey === 'f') {
         toggleFlag();
       } else if (e.key === 'Enter' && session.mode === 'practice') {
-        handleCheckPractice();
+        e.preventDefault();
+        if (!session.checkedQuestionIds.includes(currentQuestion.id)) {
+          handleCheckPractice();
+        }
       }
     };
     window.addEventListener('keydown', onKeyDown);
