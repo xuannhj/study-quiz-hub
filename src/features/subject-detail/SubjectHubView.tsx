@@ -192,14 +192,24 @@ export function SubjectHubView() {
 
         <div className="flex flex-wrap items-center gap-2">
           {(subject.id === 'wdu' || subject.id === 'wdu-past') && (
-            <a
-              href="/materials/wdu/WDU203c_Tong_Hop_MOOC_1_5.pdf"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="rounded-lg border border-moss/40 bg-moss-soft/60 px-3.5 py-2 text-sm font-semibold text-moss hover:bg-moss-soft transition-colors"
-            >
-              📄 PDF Tổng hợp 5 MOOC (245 câu)
-            </a>
+            <>
+              <a
+                href="/materials/wdu/WDU203c_Tong_Hop_MOOC_1_5.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="rounded-lg border border-moss/40 bg-moss-soft/60 px-3.5 py-2 text-sm font-semibold text-moss hover:bg-moss-soft transition-colors"
+              >
+                📄 PDF Tổng hợp 5 MOOC (245 câu)
+              </a>
+              <a
+                href="/materials/wdu/WDU203c_Tong_Hop_4_De_Gan_Nhat.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="rounded-lg border border-moss/40 bg-moss-soft/60 px-3.5 py-2 text-sm font-semibold text-moss hover:bg-moss-soft transition-colors"
+              >
+                📄 PDF 4 Đề FE Gần Nhất (200 câu)
+              </a>
+            </>
           )}
           <Link
             to={`/import?subject=${subject.id}`}
