@@ -51,6 +51,9 @@ describe('RoadmapBoard', () => {
     expect(
       screen.getByText(/khởi tạo project expo mới/i)
     ).toBeInTheDocument();
+    expect(screen.getByText(/các bước code/i)).toBeInTheDocument();
+    expect(screen.getByText(/code mẫu tham khảo/i)).toBeInTheDocument();
+    expect(screen.getByText(/Tuần 5 · T2/i)).toBeInTheDocument();
 
     fireEvent.change(screen.getByLabelText(/link bài tập \/ repo/i), {
       target: { value: 'https://github.com/nhi/mma-m1' },

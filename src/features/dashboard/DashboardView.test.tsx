@@ -3,7 +3,6 @@ import { render, screen, fireEvent } from '@testing-library/react';
 import { MemoryRouter } from 'react-router-dom';
 import { DashboardView } from './DashboardView';
 import { storageService } from '../../services/storage';
-import { STORAGE_KEY } from '../../services/storage/storageService';
 import { mma301Subject } from '../../data/subjects/mma301';
 
 describe('DashboardView multi-term & compact layout', () => {
@@ -11,7 +10,7 @@ describe('DashboardView multi-term & compact layout', () => {
     window.localStorage.clear();
   });
 
-  it('defaults to Kỳ 6 roadmap subjects (MMA301, SDN302) without welcome banner and shows Hoàn thành when mastered', () => {
+  it('defaults to Kỳ 6 roadmap subjects (MMA301, SDN302) without welcome banner or action buttons, and shows Hoàn thành when mastered', () => {
     for (const m of mma301Subject.roadmap!.milestones) {
       storageService.setMilestoneStatus('mma301', m.id, 'mastered');
     }
@@ -24,6 +23,15 @@ describe('DashboardView multi-term & compact layout', () => {
 
     expect(screen.queryByText(/chào mừng em/i)).not.toBeInTheDocument();
     expect(screen.queryByText(/chưa có bài học nào/i)).not.toBeInTheDocument();
+    expect(
+      screen.queryByRole('link', { name: /bắt đầu ôn ngay/i })
+    ).not.toBeInTheDocument();
+    expect(
+      screen.queryByRole('link', { name: /sổ tay câu sai/i })
+    ).not.toBeInTheDocument();
+    expect(
+      screen.queryByRole('button', { name: /thêm môn học/i })
+    ).not.toBeInTheDocument();
 
     expect(screen.getByRole('button', { name: /kỳ 6/i })).toBeInTheDocument();
     expect(screen.getByRole('button', { name: /kỳ 5/i })).toBeInTheDocument();
@@ -37,16 +45,12 @@ describe('DashboardView multi-term & compact layout', () => {
     expect(screen.getByText('HTTP/HTTPS & Node.js Fundamentals')).toBeInTheDocument();
   });
 
-  it('switches to Kỳ 5, opens exam schedule, and creates a new subject', () => {
+  it('switches to Kỳ 5 and opens exam schedule', () => {
     render(
       <MemoryRouter>
         <DashboardView />
       </MemoryRouter>
     );
-
-    expect(
-      screen.getByRole('link', { name: /bắt đầu ôn ngay/i })
-    ).toBeInTheDocument();
 
     // Switch to Kỳ 5
     fireEvent.click(screen.getByRole('button', { name: /kỳ 5/i }));
@@ -61,18 +65,5 @@ describe('DashboardView multi-term & compact layout', () => {
       screen.getByRole('dialog', { name: /lịch thi của xuân nhi/i })
     ).toBeInTheDocument();
     fireEvent.click(screen.getByRole('button', { name: /đóng lịch thi/i }));
-
-    fireEvent.click(screen.getByRole('button', { name: /thêm môn học/i }));
-    fireEvent.change(screen.getByLabelText(/mã môn/i), {
-      target: { value: 'SWP391' },
-    });
-    fireEvent.change(screen.getByLabelText(/tên môn học/i), {
-      target: { value: 'Software Development Project' },
-    });
-    fireEvent.click(screen.getByRole('button', { name: /lưu môn học/i }));
-
-    expect(screen.getByText('SWP391')).toBeInTheDocument();
-    expect(screen.getByText('Software Development Project')).toBeInTheDocument();
-    expect(window.localStorage.getItem(STORAGE_KEY)).toContain('SWP391');
   });
 });

@@ -97,9 +97,12 @@ export interface RoadmapMilestone {
   id: string;
   order: number;
   title: string;
+  weekLabel?: string;
   sessionsLabel: string;
   topics: string[];
   practiceTask: string;
+  codingSteps?: string[];
+  codeExample?: string;
 }
 
 export interface SubjectRoadmapMeta {

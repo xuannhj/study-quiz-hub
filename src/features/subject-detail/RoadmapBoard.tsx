@@ -3,6 +3,7 @@ import {
   Check,
   ChevronDown,
   ChevronUp,
+  Copy,
   ExternalLink,
   FileText,
 } from 'lucide-react';
@@ -54,6 +55,7 @@ export function RoadmapBoard({ subject }: RoadmapBoardProps) {
   const [draftNote, setDraftNote] = useState('');
   const [draftLink, setDraftLink] = useState('');
   const [savedBannerId, setSavedBannerId] = useState<string | null>(null);
+  const [copiedId, setCopiedId] = useState<string | null>(null);
 
   useEffect(() => {
     setProgressMap(storageService.getRoadmapProgress(subject.id));
@@ -115,6 +117,16 @@ export function RoadmapBoard({ subject }: RoadmapBoardProps) {
     });
     setProgressMap(updated);
     setSavedBannerId(milestoneId);
+  };
+
+  const handleCopyCode = async (milestoneId: string, code: string) => {
+    try {
+      await navigator.clipboard.writeText(code);
+      setCopiedId(milestoneId);
+      setTimeout(() => setCopiedId(null), 1500);
+    } catch {
+      // ignore clipboard errors
+    }
   };
 
   return (
@@ -203,6 +215,11 @@ export function RoadmapBoard({ subject }: RoadmapBoardProps) {
                         <span className="font-semibold text-ink">
                           {m.title}
                         </span>
+                        {m.weekLabel && (
+                          <span className="rounded bg-moss-soft/70 px-1.5 py-0.5 text-[11px] font-mono font-semibold text-moss">
+                            {m.weekLabel}
+                          </span>
+                        )}
                         <span className="text-[11px] font-mono text-ink-soft">
                           {m.sessionsLabel}
                         </span>
@@ -258,6 +275,42 @@ export function RoadmapBoard({ subject }: RoadmapBoardProps) {
                             </span>{' '}
                             {m.practiceTask}
                           </div>
+
+                          {m.codingSteps && m.codingSteps.length > 0 && (
+                            <div className="space-y-1">
+                              <div className="text-[11px] font-semibold uppercase tracking-wide text-ink-soft">
+                                Các bước code
+                              </div>
+                              <ol className="list-decimal pl-4 space-y-0.5 text-xs text-ink">
+                                {m.codingSteps.map((step) => (
+                                  <li key={step}>{step}</li>
+                                ))}
+                              </ol>
+                            </div>
+                          )}
+
+                          {m.codeExample && (
+                            <div className="space-y-1">
+                              <div className="flex items-center justify-between">
+                                <span className="text-[11px] font-semibold uppercase tracking-wide text-ink-soft">
+                                  Code mẫu tham khảo
+                                </span>
+                                <button
+                                  type="button"
+                                  onClick={() =>
+                                    handleCopyCode(m.id, m.codeExample!)
+                                  }
+                                  className="inline-flex items-center gap-1 rounded border border-sage-border bg-paper px-2 py-0.5 text-[11px] font-medium text-ink-soft hover:text-ink"
+                                >
+                                  <Copy className="h-3 w-3" />
+                                  {copiedId === m.id ? 'Đã copy' : 'Copy'}
+                                </button>
+                              </div>
+                              <pre className="overflow-x-auto rounded bg-slate-900 p-3 text-[11px] leading-relaxed text-slate-100 font-mono">
+                                <code>{m.codeExample}</code>
+                              </pre>
+                            </div>
+                          )}
 
                           <div className="grid gap-3 sm:grid-cols-2">
                             <div>

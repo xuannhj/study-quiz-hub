@@ -1,11 +1,9 @@
-import { useEffect, useState, type FormEvent } from 'react';
-import { Link, useNavigate } from 'react-router-dom';
-import { AlertCircle, ArrowRight, BookMarked, Play, Plus, Search, X } from 'lucide-react';
+import { useEffect, useState } from 'react';
+import { Link } from 'react-router-dom';
+import { AlertCircle, ArrowRight, Search } from 'lucide-react';
 import { storageService } from '../../services/storage';
 import { CLOUD_SYNC_EVENT } from '../../services/firebase/syncService';
-import { createDynamicExamPack } from '../../services/exam/examEngine';
 import type { Subject } from '../../types/study';
-import type { ExamLaunchState } from '../exam/types';
 import { ExamScheduleWidget } from '../../components/ExamScheduleWidget';
 import {
   COURSE_GROUPS,
@@ -42,7 +40,6 @@ const CODE_BADGE_TONES = [
 ];
 
 export function DashboardView() {
-  const navigate = useNavigate();
   const [subjects, setSubjects] = useState<Subject[]>(() =>
     storageService.getSubjects()
   );
@@ -50,10 +47,6 @@ export function DashboardView() {
   const [query, setQuery] = useState('');
   const [filterMode, setFilterMode] = useState<SubjectFilter>('all');
   const [selectedCourseGroup, setSelectedCourseGroup] = useState<CourseGroup>('all');
-  const [showCreateModal, setShowCreateModal] = useState(false);
-  const [code, setCode] = useState('');
-  const [name, setName] = useState('');
-  const [description, setDescription] = useState('');
 
   useEffect(() => {
     const handleSync = () => {
@@ -151,30 +144,6 @@ export function DashboardView() {
     (item) => item.wrongCount > 0
   ).length;
 
-  const primaryReviewTarget = subjectSummaries.find((s) => s.wrongCount > 0);
-  const fallbackStudyTarget = subjectSummaries[0];
-
-  const handleQuickReview = () => {
-    if (!primaryReviewTarget) return;
-    const { subject, wrongIds } = primaryReviewTarget;
-    const pack = createDynamicExamPack({
-      subjectId: subject.id,
-      category: 'mistake',
-      title: `Ôn nhanh ${wrongIds.length} câu cần nhớ (${subject.code})`,
-      chapterIds: subject.chapters.map((c) => c.id),
-      questionCount: wrongIds.length,
-      durationMinutes: Math.max(5, Math.ceil(wrongIds.length * 1.5)),
-      fixedQuestionIds: wrongIds,
-    });
-    const launchState: ExamLaunchState = {
-      pack,
-      mode: 'practice',
-      shuffleQuestions: true,
-      shuffleOptions: true,
-    };
-    navigate(`/subjects/${subject.id}/exam`, { state: launchState });
-  };
-
   const filtered = subjectSummaries.filter(({ subject, wrongCount }) => {
     if (selectedCourseGroup !== 'all') {
       const grp = getSubjectCourseGroup(subject.id, subject.code);
@@ -191,78 +160,9 @@ export function DashboardView() {
     );
   });
 
-  const handleCreate = (e: FormEvent) => {
-    e.preventDefault();
-    if (!name.trim()) return;
-    storageService.createSubject({
-      code,
-      name,
-      description,
-      termId: selectedTermId,
-    });
-    setSubjects(storageService.getSubjects());
-    setCode('');
-    setName('');
-    setDescription('');
-    setShowCreateModal(false);
-  };
-
-  const isFallbackExamBank = Boolean(
-    fallbackStudyTarget?.subject.id.includes('-past')
-  );
-
-  const quickStudyUrl =
-    fallbackStudyTarget?.nextChapter && !isFallbackExamBank
-      ? `/subjects/${fallbackStudyTarget.subject.id}/study/${fallbackStudyTarget.nextChapter.id}`
-      : fallbackStudyTarget
-        ? `/subjects/${fallbackStudyTarget.subject.id}`
-        : '/';
-
   return (
     <div className="space-y-4">
-      {/* Compact Top Action Bar */}
-      <div className="flex flex-wrap items-center justify-between gap-3">
-        <div className="flex flex-wrap items-center gap-2">
-          {primaryReviewTarget ? (
-            <button
-              type="button"
-              onClick={handleQuickReview}
-              className="inline-flex items-center justify-center gap-1.5 rounded-lg bg-moss px-3.5 py-2 text-xs sm:text-sm font-semibold text-white hover:bg-moss-hover transition-colors"
-            >
-              <Play className="h-3.5 w-3.5 fill-current" />
-              Bắt đầu ôn ngay
-            </button>
-          ) : (
-            <Link
-              to={quickStudyUrl}
-              className="inline-flex items-center justify-center gap-1.5 rounded-lg bg-moss px-3.5 py-2 text-xs sm:text-sm font-semibold text-white hover:bg-moss-hover transition-colors"
-            >
-              <Play className="h-3.5 w-3.5 fill-current" />
-              Bắt đầu ôn ngay
-            </Link>
-          )}
-
-          <Link
-            to="/mistakes"
-            className="inline-flex items-center justify-center gap-1.5 rounded-lg border border-sage-border bg-paper px-3 py-2 text-xs sm:text-sm font-semibold text-ink-soft hover:bg-sage-tint hover:text-ink transition-colors"
-            title="Mở sổ tay câu sai & Flashcard"
-          >
-            <BookMarked className="h-3.5 w-3.5 text-blossom-ink" />
-            <span>Sổ tay câu sai</span>
-          </Link>
-
-          <button
-            type="button"
-            onClick={() => setShowCreateModal(true)}
-            aria-label="Thêm môn học"
-            title="Thêm môn học"
-            className="inline-flex items-center justify-center gap-1.5 rounded-lg border border-sage-border bg-paper px-3 py-2 text-xs sm:text-sm font-medium text-ink-soft hover:bg-sage-tint hover:text-ink transition-colors"
-          >
-            <Plus className="h-3.5 w-3.5" />
-            <span className="hidden sm:inline">Thêm môn</span>
-          </button>
-        </div>
-
+      <div className="flex justify-end">
         <ExamScheduleWidget />
       </div>
 
@@ -493,96 +393,6 @@ export function DashboardView() {
         </div>
       )}
 
-      {/* Add Subject Modal */}
-      {showCreateModal && (
-        <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/50 backdrop-blur-[2px] p-4">
-          <div className="w-full max-w-md rounded-3xl border border-sage-border bg-paper p-6 shadow-xl">
-            <div className="flex items-center justify-between">
-              <h2 className="text-lg font-bold text-ink">
-                Thêm Môn Học Mới
-              </h2>
-              <button
-                type="button"
-                onClick={() => setShowCreateModal(false)}
-                className="rounded-xl p-1.5 text-ink-soft hover:bg-sage-tint hover:text-ink transition-colors"
-              >
-                <X className="h-5 w-5" />
-              </button>
-            </div>
-
-            <form onSubmit={handleCreate} className="mt-4 space-y-4">
-              <div>
-                <label
-                  htmlFor="subject-code"
-                  className="block text-sm font-medium text-ink"
-                >
-                  Mã môn
-                </label>
-                <input
-                  id="subject-code"
-                  type="text"
-                  required
-                  value={code}
-                  onChange={(e) => setCode(e.target.value)}
-                  placeholder="VD: SWP391, PRN212..."
-                  className="mt-1.5 w-full rounded-xl border border-sage-border bg-mist/60 px-3.5 py-2 text-sm text-ink outline-none focus:border-moss focus:bg-paper"
-                />
-              </div>
-
-              <div>
-                <label
-                  htmlFor="subject-name"
-                  className="block text-sm font-medium text-ink"
-                >
-                  Tên môn học
-                </label>
-                <input
-                  id="subject-name"
-                  type="text"
-                  required
-                  value={name}
-                  onChange={(e) => setName(e.target.value)}
-                  placeholder="VD: Software Development Project"
-                  className="mt-1.5 w-full rounded-xl border border-sage-border bg-mist/60 px-3.5 py-2 text-sm text-ink outline-none focus:border-moss focus:bg-paper"
-                />
-              </div>
-
-              <div>
-                <label
-                  htmlFor="subject-desc"
-                  className="block text-sm font-medium text-ink"
-                >
-                  Mô tả ngắn
-                </label>
-                <textarea
-                  id="subject-desc"
-                  rows={2}
-                  value={description}
-                  onChange={(e) => setDescription(e.target.value)}
-                  placeholder="Ghi chú ngắn..."
-                  className="mt-1.5 w-full rounded-xl border border-sage-border bg-mist/60 px-3.5 py-2 text-sm text-ink outline-none focus:border-moss focus:bg-paper"
-                />
-              </div>
-
-              <div className="flex justify-end gap-2 pt-2">
-                <button
-                  type="button"
-                  onClick={() => setShowCreateModal(false)}
-                  className="rounded-xl border border-sage-border bg-paper px-4 py-2 text-sm font-medium text-ink-soft hover:bg-sage-tint"
-                >
-                  Hủy
-                </button>
-                <button
-                  type="submit"
-                  className="rounded-xl bg-moss px-4 py-2 text-sm font-semibold text-white hover:bg-moss-hover"
-                >
-                  Lưu môn học
-                </button>
-              </div>
-            </form>
-          </div>
-        </div>
-      )}
     </div>
   );
 }
