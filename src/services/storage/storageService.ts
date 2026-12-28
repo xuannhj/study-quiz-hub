@@ -5,6 +5,8 @@ import type {
   CustomSubjectInput,
   ExamAttempt,
   ExamPack,
+  MilestoneProgress,
+  MilestoneStatus,
   Question,
   StudyNote,
   Subject,
@@ -30,6 +32,7 @@ function emptyPayload(): AppStoragePayload {
     customSubjects: [],
     subjectExtensions: {},
     progressBySubject: {},
+    roadmapProgressBySubject: {},
     notes: [],
   };
 }
@@ -51,6 +54,11 @@ function safeParsePayload(raw: string | null): AppStoragePayload {
       progressBySubject:
         parsed.progressBySubject && typeof parsed.progressBySubject === 'object'
           ? parsed.progressBySubject
+          : {},
+      roadmapProgressBySubject:
+        parsed.roadmapProgressBySubject &&
+        typeof parsed.roadmapProgressBySubject === 'object'
+          ? parsed.roadmapProgressBySubject
           : {},
       notes: Array.isArray(parsed.notes) ? parsed.notes : [],
     };
@@ -106,6 +114,17 @@ export interface StorageService {
   }): StudyNote;
   deleteNote(noteId: string): void;
   toggleNoteCompleted(noteId: string): StudyNote | undefined;
+  getRoadmapProgress(subjectId: string): Record<string, MilestoneProgress>;
+  setMilestoneStatus(
+    subjectId: string,
+    milestoneId: string,
+    status: MilestoneStatus
+  ): Record<string, MilestoneProgress>;
+  saveMilestoneDetails(
+    subjectId: string,
+    milestoneId: string,
+    details: { note?: string; practiceLink?: string }
+  ): Record<string, MilestoneProgress>;
   exportBackupJson(): string;
   importBackupJson(
     jsonText: string
@@ -225,6 +244,7 @@ export function createStorageService(
         code: input.code.trim().toUpperCase() || 'CUSTOM',
         name: input.name.trim(),
         description: input.description.trim(),
+        ...(input.termId ? { termId: input.termId } : {}),
         chapters: [defaultChapter],
         questions: [],
         examPacks: [defaultQuizPack, defaultFinalPack],
@@ -514,6 +534,60 @@ export function createStorageService(
       payload.notes = notes;
       write(payload);
       return note;
+    },
+
+    getRoadmapProgress(subjectId: string): Record<string, MilestoneProgress> {
+      const payload = read();
+      return payload.roadmapProgressBySubject?.[subjectId] ?? {};
+    },
+
+    setMilestoneStatus(
+      subjectId: string,
+      milestoneId: string,
+      status: MilestoneStatus
+    ): Record<string, MilestoneProgress> {
+      const payload = read();
+      const allRoadmaps = payload.roadmapProgressBySubject ?? {};
+      const subjectMap = { ...(allRoadmaps[subjectId] ?? {}) };
+      const existing = subjectMap[milestoneId];
+      subjectMap[milestoneId] = {
+        status,
+        note: existing?.note ?? '',
+        practiceLink: existing?.practiceLink ?? '',
+        updatedAt: new Date().toISOString(),
+      };
+      payload.roadmapProgressBySubject = {
+        ...allRoadmaps,
+        [subjectId]: subjectMap,
+      };
+      write(payload);
+      return subjectMap;
+    },
+
+    saveMilestoneDetails(
+      subjectId: string,
+      milestoneId: string,
+      details: { note?: string; practiceLink?: string }
+    ): Record<string, MilestoneProgress> {
+      const payload = read();
+      const allRoadmaps = payload.roadmapProgressBySubject ?? {};
+      const subjectMap = { ...(allRoadmaps[subjectId] ?? {}) };
+      const existing = subjectMap[milestoneId];
+      subjectMap[milestoneId] = {
+        status: existing?.status ?? 'not_started',
+        note: details.note !== undefined ? details.note : (existing?.note ?? ''),
+        practiceLink:
+          details.practiceLink !== undefined
+            ? details.practiceLink
+            : (existing?.practiceLink ?? ''),
+        updatedAt: new Date().toISOString(),
+      };
+      payload.roadmapProgressBySubject = {
+        ...allRoadmaps,
+        [subjectId]: subjectMap,
+      };
+      write(payload);
+      return subjectMap;
     },
 
     exportBackupJson(): string {

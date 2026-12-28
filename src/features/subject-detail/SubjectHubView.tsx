@@ -23,6 +23,7 @@ import { PracticalExamView } from '../pe/PracticalExamView';
 import { ExamAnswerBankView } from './ExamAnswerBankView';
 import { SwrExamBankView } from './SwrExamBankView';
 import { SwtExamBankView } from './SwtExamBankView';
+import { RoadmapBoard } from './RoadmapBoard';
 import { FormattedText } from '../../components/FormattedText';
 import { cleanQuestionPrompt } from '../../utils/cleanPrompt';
 
@@ -68,6 +69,42 @@ export function SubjectHubView() {
         >
           Quay về danh sách môn học
         </Link>
+      </div>
+    );
+  }
+
+  const isRoadmapOnly =
+    subject.mode === 'roadmap' && Boolean(subject.roadmap);
+
+  if (isRoadmapOnly) {
+    return (
+      <div className="space-y-4">
+        <div className="flex items-center justify-between gap-3">
+          <Link
+            to="/"
+            className="inline-flex items-center gap-1.5 text-sm font-medium text-ink-soft hover:text-moss transition-colors"
+          >
+            <ArrowLeft className="h-4 w-4" />
+            Danh sách môn học
+          </Link>
+        </div>
+
+        <div className="rounded-lg border border-sage-border bg-paper p-5">
+          <div className="flex flex-wrap items-center gap-2.5">
+            <span className="rounded bg-moss-soft border border-moss/20 px-2.5 py-0.5 text-xs font-mono font-semibold text-moss">
+              {subject.code}
+            </span>
+            <span className="text-xs font-medium text-ink-soft">
+              Roadmap tự học · {subject.roadmap?.milestones.length ?? 0} mốc
+            </span>
+          </div>
+          <h1 className="mt-2 text-xl font-bold text-ink">{subject.name}</h1>
+          <p className="mt-1 text-xs sm:text-sm text-ink-soft">
+            {subject.description}
+          </p>
+        </div>
+
+        <RoadmapBoard subject={subject} />
       </div>
     );
   }

@@ -8,8 +8,12 @@ import { swtSubject } from './swt';
 import { swtPastSubject } from './swt-past';
 import { wduSubject } from './wdu';
 import { wduPastSubject } from './wdu-past';
+import { mma301Subject } from './mma301';
+import { sdn302Subject } from './sdn302';
 
 export const BUILT_IN_SUBJECTS: Subject[] = [
+  mma301Subject,
+  sdn302Subject,
   swrSubject,
   swrPastSubject,
   swrPdfSubject,
@@ -22,6 +26,8 @@ export const BUILT_IN_SUBJECTS: Subject[] = [
 ];
 
 export {
+  mma301Subject,
+  sdn302Subject,
   swrSubject,
   swrPastSubject,
   swtSubject,

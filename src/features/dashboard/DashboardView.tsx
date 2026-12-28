@@ -6,19 +6,31 @@ import { CLOUD_SYNC_EVENT } from '../../services/firebase/syncService';
 import { createDynamicExamPack } from '../../services/exam/examEngine';
 import type { Subject } from '../../types/study';
 import type { ExamLaunchState } from '../exam/types';
-import { FireflyJarCard } from '../../components/FireflyJarCard';
 import { ExamScheduleWidget } from '../../components/ExamScheduleWidget';
-import { useActiveStudyTracker } from '../../components/StudyStreakWidget';
-import { pickSingleMotivationHeadline } from '../../services/studyCompanion';
-import {
-  computeDaysUntilExamDate,
-  getUpcomingPrimaryExams,
-} from '../../data/examSchedule';
 import {
   COURSE_GROUPS,
   getSubjectCourseGroup,
   type CourseGroup,
 } from '../../utils/courseGrouping';
+import {
+  TERMS,
+  getDefaultTermId,
+  getSubjectsForTerm,
+} from '../../data/terms';
+
+const ACTIVE_TERM_STORAGE_KEY = 'study_quiz_hub_active_term';
+
+function readInitialTermId(): string {
+  try {
+    const saved = window.localStorage.getItem(ACTIVE_TERM_STORAGE_KEY);
+    if (saved && TERMS.some((t) => t.id === saved)) {
+      return saved;
+    }
+  } catch {
+    // ignore storage errors
+  }
+  return getDefaultTermId();
+}
 
 type SubjectFilter = 'all' | 'review';
 
@@ -34,6 +46,7 @@ export function DashboardView() {
   const [subjects, setSubjects] = useState<Subject[]>(() =>
     storageService.getSubjects()
   );
+  const [selectedTermId, setSelectedTermId] = useState<string>(readInitialTermId);
   const [query, setQuery] = useState('');
   const [filterMode, setFilterMode] = useState<SubjectFilter>('all');
   const [selectedCourseGroup, setSelectedCourseGroup] = useState<CourseGroup>('all');
@@ -50,16 +63,21 @@ export function DashboardView() {
     return () => window.removeEventListener(CLOUD_SYNC_EVENT, handleSync);
   }, []);
 
-  const stats = useActiveStudyTracker();
-  const upcoming = getUpcomingPrimaryExams();
-  const nearestExamDays =
-    upcoming.length > 0 ? computeDaysUntilExamDate(upcoming[0].date) : null;
+  const handleSelectTerm = (termId: string) => {
+    setSelectedTermId(termId);
+    setSelectedCourseGroup('all');
+    setFilterMode('all');
+    setQuery('');
+    try {
+      window.localStorage.setItem(ACTIVE_TERM_STORAGE_KEY, termId);
+    } catch {
+      // ignore storage errors
+    }
+  };
 
-  const [headline] = useState(() =>
-    pickSingleMotivationHeadline(stats, nearestExamDays)
-  );
+  const termSubjects = getSubjectsForTerm(subjects, selectedTermId);
 
-  const subjectSummaries = subjects.map((subject) => {
+  const subjectSummaries = termSubjects.map((subject) => {
     const progress = storageService.getProgress(subject.id);
     const wrongIds = Object.entries(progress.wrongQuestionStats)
       .filter(([, w]) => !w.mastered)
@@ -71,10 +89,35 @@ export function DashboardView() {
     const finalCount = subject.examPacks.filter(
       (p) => p.category === 'final'
     ).length;
+
+    const isRoadmap = subject.mode === 'roadmap' && Boolean(subject.roadmap);
+    const roadmapMilestones = subject.roadmap?.milestones ?? [];
+    const roadmapProgress = isRoadmap
+      ? storageService.getRoadmapProgress(subject.id)
+      : {};
+    const roadmapTotal = roadmapMilestones.length;
+    const roadmapMastered = roadmapMilestones.filter(
+      (m) => roadmapProgress[m.id]?.status === 'mastered'
+    ).length;
+    const inProgressMilestone = roadmapMilestones.find(
+      (m) => roadmapProgress[m.id]?.status === 'in_progress'
+    );
+    const nextUnfinishedMilestone = roadmapMilestones.find(
+      (m) => roadmapProgress[m.id]?.status !== 'mastered'
+    );
+    const nextMilestoneTitle = isRoadmap
+      ? (inProgressMilestone?.title ??
+        nextUnfinishedMilestone?.title ??
+        'Hoàn thành')
+      : null;
+
     const completedChapters = progress.completedChapterIds.length;
     const totalChapters = subject.chapters.length;
-    const progressPercent =
-      totalChapters > 0
+    const progressPercent = isRoadmap
+      ? roadmapTotal > 0
+        ? Math.round((roadmapMastered / roadmapTotal) * 100)
+        : 0
+      : totalChapters > 0
         ? Math.round((completedChapters / totalChapters) * 100)
         : 0;
     const nextChapter =
@@ -84,6 +127,10 @@ export function DashboardView() {
 
     return {
       subject,
+      isRoadmap,
+      roadmapTotal,
+      roadmapMastered,
+      nextMilestoneTitle,
       wrongIds,
       wrongCount,
       quizCount,
@@ -94,6 +141,11 @@ export function DashboardView() {
       nextChapter,
     };
   });
+
+  const isRoadmapTerm =
+    subjectSummaries.length > 0 &&
+    subjectSummaries.every((item) => item.isRoadmap);
+  const showCourseGroupStrip = selectedTermId === 'term-5';
 
   const subjectsNeedingReview = subjectSummaries.filter(
     (item) => item.wrongCount > 0
@@ -142,7 +194,12 @@ export function DashboardView() {
   const handleCreate = (e: FormEvent) => {
     e.preventDefault();
     if (!name.trim()) return;
-    storageService.createSubject({ code, name, description });
+    storageService.createSubject({
+      code,
+      name,
+      description,
+      termId: selectedTermId,
+    });
     setSubjects(storageService.getSubjects());
     setCode('');
     setName('');
@@ -161,138 +218,156 @@ export function DashboardView() {
         ? `/subjects/${fallbackStudyTarget.subject.id}`
         : '/';
 
-  const subMetaLine = primaryReviewTarget
-    ? `${primaryReviewTarget.wrongCount} câu cần ôn lại · ~${Math.max(
-        1,
-        Math.ceil(primaryReviewTarget.wrongCount * 0.5)
-      )} phút`
-    : fallbackStudyTarget?.nextChapter
-      ? `${fallbackStudyTarget.nextChapter.title} · ~10 phút`
-      : 'Chưa có bài học nào';
-
   return (
-    <div className="space-y-6">
-      {/* Primary Action Card + Compact Exam Timetable (Left) & Daily Goal / Firefly Jar (Right) */}
-      <section className="grid gap-4 lg:grid-cols-3 items-stretch">
-        <div className="lg:col-span-2 rounded-3xl border border-sage-border bg-paper p-6 shadow-cozy flex flex-col justify-between gap-5">
-          <div className="space-y-1.5">
-            <h1 className="text-xl sm:text-2xl font-bold tracking-tight text-ink">
-              {headline}
-            </h1>
-            <p className="text-xs sm:text-sm text-ink-soft">{subMetaLine}</p>
-          </div>
-
-          <ExamScheduleWidget />
-
-          <div className="flex items-center gap-2.5">
-            {primaryReviewTarget ? (
-              <button
-                type="button"
-                onClick={handleQuickReview}
-                className="inline-flex items-center justify-center gap-2 rounded-2xl bg-moss px-5 py-2.5 text-sm font-semibold text-white shadow-sm hover:bg-moss-hover transition-colors"
-              >
-                <Play className="h-4 w-4 fill-current" />
-                Bắt đầu ôn ngay
-              </button>
-            ) : (
-              <Link
-                to={quickStudyUrl}
-                className="inline-flex items-center justify-center gap-2 rounded-2xl bg-moss px-5 py-2.5 text-sm font-semibold text-white shadow-sm hover:bg-moss-hover transition-colors"
-              >
-                <Play className="h-4 w-4 fill-current" />
-                Bắt đầu ôn ngay
-              </Link>
-            )}
-
+    <div className="space-y-4">
+      {/* Compact Top Action Bar */}
+      <div className="flex flex-wrap items-center justify-between gap-3">
+        <div className="flex flex-wrap items-center gap-2">
+          {primaryReviewTarget ? (
+            <button
+              type="button"
+              onClick={handleQuickReview}
+              className="inline-flex items-center justify-center gap-1.5 rounded-lg bg-moss px-3.5 py-2 text-xs sm:text-sm font-semibold text-white hover:bg-moss-hover transition-colors"
+            >
+              <Play className="h-3.5 w-3.5 fill-current" />
+              Bắt đầu ôn ngay
+            </button>
+          ) : (
             <Link
-              to="/mistakes"
-              className="inline-flex items-center justify-center gap-1.5 rounded-2xl border border-sage-border bg-paper px-4 py-2.5 text-sm font-semibold text-ink-soft hover:bg-sage-tint hover:text-ink transition-colors shadow-sm"
-              title="Mở sổ tay câu sai & Flashcard"
+              to={quickStudyUrl}
+              className="inline-flex items-center justify-center gap-1.5 rounded-lg bg-moss px-3.5 py-2 text-xs sm:text-sm font-semibold text-white hover:bg-moss-hover transition-colors"
             >
-              <BookMarked className="h-4 w-4 text-blossom-ink" />
-              <span className="hidden sm:inline">Sổ tay câu sai</span>
+              <Play className="h-3.5 w-3.5 fill-current" />
+              Bắt đầu ôn ngay
             </Link>
-
-            <button
-              type="button"
-              onClick={() => setShowCreateModal(true)}
-              aria-label="Thêm môn học"
-              title="Thêm môn học"
-              className="inline-flex h-10 w-10 items-center justify-center rounded-2xl border border-sage-border bg-paper text-ink-soft hover:bg-sage-tint hover:text-ink transition-colors"
-            >
-              <Plus className="h-4 w-4" />
-            </button>
-          </div>
-        </div>
-
-        <FireflyJarCard stats={stats} />
-      </section>
-
-      {/* Subject Category Tabs — Compact single-line strip */}
-      <div className="flex flex-wrap lg:flex-nowrap items-center justify-between gap-2 pt-1">
-        <div className="flex flex-wrap items-center gap-1 p-1 rounded-lg bg-paper border border-sage-border">
-          {COURSE_GROUPS.map((tab) => {
-            const count =
-              tab.id === 'all'
-                ? subjectSummaries.length
-                : subjectSummaries.filter(
-                    (s) =>
-                      getSubjectCourseGroup(s.subject.id, s.subject.code) === tab.id
-                  ).length;
-            const isActive = selectedCourseGroup === tab.id;
-            return (
-              <button
-                key={tab.id}
-                type="button"
-                onClick={() => setSelectedCourseGroup(tab.id)}
-                className={`inline-flex items-center gap-1 rounded-md px-2.5 py-1 text-xs font-semibold whitespace-nowrap transition-colors ${
-                  isActive
-                    ? 'bg-moss text-white'
-                    : 'text-ink-soft hover:text-ink hover:bg-mist/70'
-                }`}
-              >
-                <span>{tab.label}</span>
-                <span
-                  className={`text-[11px] font-mono ${
-                    isActive ? 'text-white/85' : 'text-ink-soft/80'
-                  }`}
-                >
-                  ({count})
-                </span>
-              </button>
-            );
-          })}
-        </div>
-
-        <div className="flex items-center gap-2 shrink-0">
-          {subjectsNeedingReview > 0 && (
-            <button
-              type="button"
-              onClick={() =>
-                setFilterMode((prev) => (prev === 'review' ? 'all' : 'review'))
-              }
-              className={`rounded-lg px-3 py-1.5 text-xs font-semibold whitespace-nowrap shrink-0 transition-colors inline-flex items-center gap-1.5 ${
-                filterMode === 'review'
-                  ? 'bg-firefly text-ink'
-                  : 'border border-sage-border bg-paper text-ink-soft hover:bg-sage-tint'
-              }`}
-            >
-              <AlertCircle className="h-3.5 w-3.5 text-wood shrink-0" />
-              <span>Cần ôn lại ({subjectsNeedingReview})</span>
-            </button>
           )}
 
-          <div className="relative w-44 sm:w-48">
-            <Search className="h-3.5 w-3.5 text-ink-soft/70 absolute left-2.5 top-1/2 -translate-y-1/2" />
-            <input
-              type="text"
-              value={query}
-              onChange={(e) => setQuery(e.target.value)}
-              placeholder="Tìm nhanh môn..."
-              className="w-full rounded-lg border border-sage-border bg-paper pl-8 pr-3 py-1.5 text-xs text-ink placeholder:text-ink-soft/60 outline-none focus:border-moss transition-colors"
-            />
+          <Link
+            to="/mistakes"
+            className="inline-flex items-center justify-center gap-1.5 rounded-lg border border-sage-border bg-paper px-3 py-2 text-xs sm:text-sm font-semibold text-ink-soft hover:bg-sage-tint hover:text-ink transition-colors"
+            title="Mở sổ tay câu sai & Flashcard"
+          >
+            <BookMarked className="h-3.5 w-3.5 text-blossom-ink" />
+            <span>Sổ tay câu sai</span>
+          </Link>
+
+          <button
+            type="button"
+            onClick={() => setShowCreateModal(true)}
+            aria-label="Thêm môn học"
+            title="Thêm môn học"
+            className="inline-flex items-center justify-center gap-1.5 rounded-lg border border-sage-border bg-paper px-3 py-2 text-xs sm:text-sm font-medium text-ink-soft hover:bg-sage-tint hover:text-ink transition-colors"
+          >
+            <Plus className="h-3.5 w-3.5" />
+            <span className="hidden sm:inline">Thêm môn</span>
+          </button>
+        </div>
+
+        <ExamScheduleWidget />
+      </div>
+
+      {/* Multi-Term Switcher + Subject Filters */}
+      <div className="space-y-2.5 pt-1">
+        <div className="flex flex-wrap items-center justify-between gap-2">
+          <div
+            role="tablist"
+            aria-label="Chọn kỳ học"
+            className="inline-flex flex-wrap items-center gap-1 p-1 rounded-lg bg-paper border border-sage-border"
+          >
+            {TERMS.map((term) => {
+              const isSelected = selectedTermId === term.id;
+              const termCount = getSubjectsForTerm(subjects, term.id).length;
+              return (
+                <button
+                  key={term.id}
+                  type="button"
+                  onClick={() => handleSelectTerm(term.id)}
+                  className={`inline-flex items-center gap-1.5 rounded-md px-3 py-1.5 text-xs font-semibold whitespace-nowrap transition-colors ${
+                    isSelected
+                      ? 'bg-moss text-white'
+                      : 'text-ink-soft hover:text-ink hover:bg-mist/70'
+                  }`}
+                >
+                  <span>{term.label}</span>
+                  <span
+                    className={`text-[11px] font-mono ${
+                      isSelected ? 'text-white/85' : 'text-ink-soft/80'
+                    }`}
+                  >
+                    ({termCount})
+                  </span>
+                </button>
+              );
+            })}
+          </div>
+
+          <div className="flex items-center gap-2 shrink-0">
+            {subjectsNeedingReview > 0 && (
+              <button
+                type="button"
+                onClick={() =>
+                  setFilterMode((prev) => (prev === 'review' ? 'all' : 'review'))
+                }
+                className={`rounded-lg px-3 py-1.5 text-xs font-semibold whitespace-nowrap shrink-0 transition-colors inline-flex items-center gap-1.5 ${
+                  filterMode === 'review'
+                    ? 'bg-firefly text-ink'
+                    : 'border border-sage-border bg-paper text-ink-soft hover:bg-sage-tint'
+                }`}
+              >
+                <AlertCircle className="h-3.5 w-3.5 text-wood shrink-0" />
+                <span>Cần ôn lại ({subjectsNeedingReview})</span>
+              </button>
+            )}
+
+            <div className="relative w-44 sm:w-48">
+              <Search className="h-3.5 w-3.5 text-ink-soft/70 absolute left-2.5 top-1/2 -translate-y-1/2" />
+              <input
+                type="text"
+                value={query}
+                onChange={(e) => setQuery(e.target.value)}
+                placeholder="Tìm nhanh môn..."
+                className="w-full rounded-lg border border-sage-border bg-paper pl-8 pr-3 py-1.5 text-xs text-ink placeholder:text-ink-soft/60 outline-none focus:border-moss transition-colors"
+              />
+            </div>
           </div>
         </div>
+
+        {showCourseGroupStrip && (
+          <div className="flex flex-wrap items-center gap-1 p-1 rounded-lg bg-paper border border-sage-border w-fit">
+            {COURSE_GROUPS.map((tab) => {
+              const count =
+                tab.id === 'all'
+                  ? subjectSummaries.length
+                  : subjectSummaries.filter(
+                      (s) =>
+                        getSubjectCourseGroup(s.subject.id, s.subject.code) ===
+                        tab.id
+                    ).length;
+              const isActive = selectedCourseGroup === tab.id;
+              return (
+                <button
+                  key={tab.id}
+                  type="button"
+                  onClick={() => setSelectedCourseGroup(tab.id)}
+                  className={`inline-flex items-center gap-1 rounded-md px-2.5 py-1 text-xs font-semibold whitespace-nowrap transition-colors ${
+                    isActive
+                      ? 'bg-moss text-white'
+                      : 'text-ink-soft hover:text-ink hover:bg-mist/70'
+                  }`}
+                >
+                  <span>{tab.label}</span>
+                  <span
+                    className={`text-[11px] font-mono ${
+                      isActive ? 'text-white/85' : 'text-ink-soft/80'
+                    }`}
+                  >
+                    ({count})
+                  </span>
+                </button>
+              );
+            })}
+          </div>
+        )}
       </div>
 
       {/* Minimal Subject Table */}
@@ -310,7 +385,9 @@ export function DashboardView() {
                 <th className="w-28 px-3 py-2.5">Mã môn</th>
                 <th className="px-3 py-2.5">Tên môn học</th>
                 <th className="hidden sm:table-cell w-44 px-3 py-2.5">Tiến độ</th>
-                <th className="hidden md:table-cell w-32 px-3 py-2.5 text-center">Cần ôn</th>
+                <th className="hidden md:table-cell px-3 py-2.5">
+                  {isRoadmapTerm ? 'Tiếp theo' : 'Cần ôn'}
+                </th>
                 <th className="w-28 px-3 py-2.5 text-right">Thao tác</th>
               </tr>
             </thead>
@@ -319,6 +396,10 @@ export function DashboardView() {
                 (
                   {
                     subject,
+                    isRoadmap,
+                    roadmapTotal,
+                    roadmapMastered,
+                    nextMilestoneTitle,
                     wrongCount,
                     quizCount,
                     finalCount,
@@ -330,7 +411,9 @@ export function DashboardView() {
                 ) => {
                   const badgeTone =
                     CODE_BADGE_TONES[idx % CODE_BADGE_TONES.length];
-                  const hoverSummary = `${subject.questions.length} câu hỏi · ${quizCount} bài Quiz · ${finalCount} đề Thi thử`;
+                  const hoverSummary = isRoadmap
+                    ? `${roadmapMastered}/${roadmapTotal} milestone đã nắm`
+                    : `${subject.questions.length} câu hỏi · ${quizCount} bài Quiz · ${finalCount} đề Thi thử`;
 
                   return (
                     <tr
@@ -364,13 +447,25 @@ export function DashboardView() {
                             />
                           </div>
                           <span className="text-xs font-mono text-ink-soft shrink-0">
-                            {completedChapters}/{totalChapters}
+                            {isRoadmap
+                              ? `${roadmapMastered}/${roadmapTotal} mốc`
+                              : `${completedChapters}/${totalChapters}`}
                           </span>
                         </div>
                       </td>
 
-                      <td className="hidden md:table-cell px-3 py-2.5 text-center whitespace-nowrap">
-                        {wrongCount > 0 ? (
+                      <td className="hidden md:table-cell px-3 py-2.5">
+                        {isRoadmap ? (
+                          <span
+                            className={`text-xs ${
+                              nextMilestoneTitle === 'Hoàn thành'
+                                ? 'font-semibold text-moss'
+                                : 'text-ink-soft'
+                            }`}
+                          >
+                            {nextMilestoneTitle}
+                          </span>
+                        ) : wrongCount > 0 ? (
                           <span className="inline-flex items-center gap-1 rounded bg-firefly-soft border border-firefly/30 px-2 py-0.5 text-[11px] font-medium text-wood">
                             <AlertCircle className="h-3 w-3 text-firefly" />
                             {wrongCount} câu

@@ -76,11 +76,55 @@ export interface PracticalExam {
   solutionTips?: string[];
 }
 
+export type TermStatus = 'active' | 'archived' | 'upcoming';
+
+export interface TermConfig {
+  id: string;
+  label: string;
+  shortLabel: string;
+  status: TermStatus;
+  order: number;
+}
+
+export type SubjectMode = 'quiz' | 'roadmap' | 'hybrid';
+
+export interface RoadmapResourceLink {
+  label: string;
+  url: string;
+}
+
+export interface RoadmapMilestone {
+  id: string;
+  order: number;
+  title: string;
+  sessionsLabel: string;
+  topics: string[];
+  practiceTask: string;
+}
+
+export interface SubjectRoadmapMeta {
+  assessmentSummary: string;
+  resources: RoadmapResourceLink[];
+  milestones: RoadmapMilestone[];
+}
+
+export type MilestoneStatus = 'not_started' | 'in_progress' | 'mastered';
+
+export interface MilestoneProgress {
+  status: MilestoneStatus;
+  note: string;
+  practiceLink: string;
+  updatedAt: string;
+}
+
 export interface Subject {
   id: string;
   code: string;
   name: string;
   description: string;
+  termId?: string;
+  mode?: SubjectMode;
+  roadmap?: SubjectRoadmapMeta;
   chapters: Chapter[];
   questions: Question[];
   examPacks: ExamPack[];
@@ -155,6 +199,7 @@ export interface CustomSubjectInput {
   code: string;
   name: string;
   description: string;
+  termId?: string;
 }
 
 export interface SubjectExtensionData {
@@ -179,5 +224,6 @@ export interface AppStoragePayload {
   customSubjects: Subject[];
   subjectExtensions: Record<string, SubjectExtensionData>;
   progressBySubject: Record<string, UserSubjectProgress>;
+  roadmapProgressBySubject?: Record<string, Record<string, MilestoneProgress>>;
   notes?: StudyNote[];
 }
